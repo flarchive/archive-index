@@ -1,0 +1,84 @@
+{
+    "package": "mrcaspan/flarum2-email-editor",
+    "upstream": "https://github.com/MrCaspan/flarum2-email-editor",
+    "archive_repo": "mrcaspan-flarum2-email-editor",
+    "archive_repo_url": "https://github.com/flarchive/mrcaspan-flarum2-email-editor",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null,
+    "packagistUrl": "https://packagist.org/packages/mrcaspan/flarum2-email-editor",
+    "versions": [
+        {
+            "version": "v1.0.0",
+            "tag": "archive/v1.0.0",
+            "upstream_commit": "dace8a0c50b3b5426d7f82469cbda534597d528d",
+            "archive_commit": "b562abe75c53bf8d50edefe265c4395afaf48a1f",
+            "released": "2026-11-24T19:23:23+00:00",
+            "archived": "2026-11-26",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
+        },
+        {
+            "version": "v1.1.0",
+            "tag": "archive/v1.1.0",
+            "upstream_commit": "dace8a0c50b3b5426d7f82469cbda534597d528d",
+            "archive_commit": "71d6a4d2e49f04d594ca1881dad1f1eb4c096ef0",
+            "released": "2026-11-24T19:23:23+00:00",
+            "archived": "2026-11-26",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
+        },
+        {
+            "version": "v1.1.1",
+            "tag": "archive/v1.1.1",
+            "upstream_commit": "43826e2ec5cfe76b64d21c3e2f809c9a7de258ae",
+            "archive_commit": "1d515d18c6467750b036488521b61530b87adb8d",
+            "released": "2026-11-25T16:54:24+00:00",
+            "archived": "2026-11-26",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
+        },
+        {
+            "version": "v1.2.0",
+            "tag": "archive/v1.2.0",
+            "upstream_commit": "76945e1c91d6301fe3d2ca5ba6deb5ac4fab9109",
+            "archive_commit": "88232560b997394fb6bb7eaa27f750d390f7c040",
+            "released": "2026-11-25T17:23:25+00:00",
+            "archived": "2026-11-26",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
+        },
+        {
+            "version": "v1.3.0",
+            "tag": "archive/v1.3.0",
+            "upstream_commit": "0811ece3fe84c856e0ef267378cc5a00e854aa9e",
+            "archive_commit": "679a0055206f39e2933b719ef038abf4275c4a8a",
+            "released": "2026-11-25T20:40:10+00:00",
+            "archived": "2026-11-26",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
+        },
+        {
+            "version": "v1.3.1",
+            "tag": "archive/v1.3.1",
+            "upstream_commit": "08d352c715be59c7b8a9e602f84f24962f1c36af",
+            "archive_commit": "54c88ee7a3f8d6b76b0f582eacd2ad349877a986",
+            "released": "2026-11-25T20:50:29+00:00",
+            "archived": "2026-11-26",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
+        }
+    ]
+}

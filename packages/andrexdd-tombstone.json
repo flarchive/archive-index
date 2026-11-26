@@ -1,0 +1,24 @@
+{
+    "package": "andrexdd/tombstone",
+    "upstream": "https://github.com/andrexdd/flarum-tombstone",
+    "archive_repo": "andrexdd-flarum-tombstone",
+    "archive_repo_url": "https://github.com/flarchive/andrexdd-flarum-tombstone",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null,
+    "packagistUrl": "https://packagist.org/packages/andrexdd/tombstone",
+    "versions": [
+        {
+            "version": "v1.0.0",
+            "tag": "archive/v1.0.0",
+            "upstream_commit": "f1ada4862d873213f0253ef7ea4336595fd38257",
+            "archive_commit": "705880a4a3d4f2022ab48ac750441f6cd563c844",
+            "released": "2026-11-24T23:51:56+00:00",
+            "archived": "2026-11-26",
+            "license": "MIT",
+            "flarum": "^2.0.0",
+            "source": "archived",
+            "status": "ok"
+        }
+    ]
+}

@@ -1,0 +1,84 @@
+{
+    "package": "mrcaspan/flarum2-events-calendar",
+    "upstream": "https://github.com/MrCaspan/flarum2-events-calendar",
+    "archive_repo": "mrcaspan-flarum2-events-calendar",
+    "archive_repo_url": "https://github.com/flarchive/mrcaspan-flarum2-events-calendar",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null,
+    "packagistUrl": "https://packagist.org/packages/mrcaspan/flarum2-events-calendar",
+    "versions": [
+        {
+            "version": "v1.0.0",
+            "tag": "archive/v1.0.0",
+            "upstream_commit": "9f828b6f263898479725e29517e70d45b8d9fe65",
+            "archive_commit": "5bbfef48a758ed88bfe56db7c7f5423f6526ad1b",
+            "released": "2026-11-24T20:36:24+00:00",
+            "archived": "2026-11-26",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
+        },
+        {
+            "version": "v1.1.0",
+            "tag": "archive/v1.1.0",
+            "upstream_commit": "8857618f9eb4a0d857b23110ea5e9438a5008d77",
+            "archive_commit": "40db763bd0deac169cf661b592b89ca2ba030a0f",
+            "released": "2026-11-24T20:54:57+00:00",
+            "archived": "2026-11-26",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
+        },
+        {
+            "version": "v1.2.0",
+            "tag": "archive/v1.2.0",
+            "upstream_commit": "624cac540321e3f78e5b346f20ac017170d557d3",
+            "archive_commit": "6a0ed58172be9dd10da0c922a779134a7a49d6d8",
+            "released": "2026-11-24T21:24:56+00:00",
+            "archived": "2026-11-26",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
+        },
+        {
+            "version": "v1.2.1",
+            "tag": "archive/v1.2.1",
+            "upstream_commit": "847929dc0293d8dd2a814477fb6970132dd46b0c",
+            "archive_commit": "042d5573300cb84da1144797c8d1c54f554e1ee4",
+            "released": "2026-11-24T21:27:49+00:00",
+            "archived": "2026-11-26",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
+        },
+        {
+            "version": "v1.3.0",
+            "tag": "archive/v1.3.0",
+            "upstream_commit": "18c9ee29773aa94071144b8dd8659fc8dda2bfc9",
+            "archive_commit": "e3c3d3b81fa42647983a874d660f4f67bdda8dff",
+            "released": "2026-11-24T21:51:10+00:00",
+            "archived": "2026-11-26",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
+        },
+        {
+            "version": "v1.3.1",
+            "tag": "archive/v1.3.1",
+            "upstream_commit": "daa2f3bf076ef9b2f172ad9ec7913bfdc586a52a",
+            "archive_commit": "20d2a8cbd71fd851ae439f7b8717daaf876721dc",
+            "released": "2026-11-24T22:00:29+00:00",
+            "archived": "2026-11-26",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
+        }
+    ]
+}

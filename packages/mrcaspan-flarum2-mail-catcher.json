@@ -1,0 +1,60 @@
+{
+    "package": "mrcaspan/flarum2-mail-catcher",
+    "upstream": "https://github.com/MrCaspan/flarum2-mail-catcher",
+    "archive_repo": "mrcaspan-flarum2-mail-catcher",
+    "archive_repo_url": "https://github.com/flarchive/mrcaspan-flarum2-mail-catcher",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null,
+    "packagistUrl": "https://packagist.org/packages/mrcaspan/flarum2-mail-catcher",
+    "versions": [
+        {
+            "version": "v1.0.0",
+            "tag": "archive/v1.0.0",
+            "upstream_commit": "b2ee1b472442232b6b5b1271d763cadf78b5e380",
+            "archive_commit": "ddc8fce106b43aba43fbe0a2a293fd31fc5caf5f",
+            "released": "2026-11-24T17:44:18+00:00",
+            "archived": "2026-11-26",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
+        },
+        {
+            "version": "v1.1.0",
+            "tag": "archive/v1.1.0",
+            "upstream_commit": "cd65f4d4703c82fc85bde34da0ca32f7c568592a",
+            "archive_commit": "6f5d1d7996bb14f250ffeb2d7d791f16a8404b35",
+            "released": "2026-11-24T19:29:56+00:00",
+            "archived": "2026-11-26",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
+        },
+        {
+            "version": "v1.2.0",
+            "tag": "archive/v1.2.0",
+            "upstream_commit": "82b34e9e1edb9af30531dbeb2649debd166d8e3a",
+            "archive_commit": "a8900554d4f0fe7a760a9cf5b517fa0cfda687be",
+            "released": "2026-11-25T04:14:39+00:00",
+            "archived": "2026-11-26",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
+        },
+        {
+            "version": "v1.3.0",
+            "tag": "archive/v1.3.0",
+            "upstream_commit": "8667ddca0119c5fbe5e33e5513a74b053ade9f7b",
+            "archive_commit": "72d2ba28a95761c1563510e3ca3edc4ba56e7f0e",
+            "released": "2026-11-25T04:21:19+00:00",
+            "archived": "2026-11-26",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
+        }
+    ]
+}
