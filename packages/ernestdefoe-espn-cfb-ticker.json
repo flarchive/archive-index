@@ -218,6 +218,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "v2.2.0",
+            "tag": "archive/v2.2.0",
+            "upstream_commit": "ce4873913337c317b2d3e30b3f486849c9c4e95c",
+            "archive_commit": "3ccc4fad2c65bf062133138696e3fbaee18095eb",
+            "released": "2026-11-26T18:22:13+00:00",
+            "archived": "2026-11-26",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ernestdefoe-espn-cfb-ticker",
