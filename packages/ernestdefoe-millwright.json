@@ -854,6 +854,42 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "v1.25.7",
+            "tag": "archive/v1.25.7",
+            "upstream_commit": "305d82b3e6debda539df28126a26f5ed529e0876",
+            "archive_commit": "fa52f61ec4470d6b11a6ed1c2c9d09048b3e9f72",
+            "released": "2026-11-24T13:12:25+00:00",
+            "archived": "2026-11-26",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
+        },
+        {
+            "version": "v1.25.8",
+            "tag": "archive/v1.25.8",
+            "upstream_commit": "a937c9bf47dfa214313021aec9310ca8b0fbe0c5",
+            "archive_commit": "b41a43b5b3aa440833544e9857f9b99a7b99528f",
+            "released": "2026-11-24T15:51:11+00:00",
+            "archived": "2026-11-26",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
+        },
+        {
+            "version": "v1.25.9",
+            "tag": "archive/v1.25.9",
+            "upstream_commit": "0d22b64385f870af7cbee769aefe540e82547c1d",
+            "archive_commit": "26b1c3abea1450bd0144826e49bcc7f83ebf1d8f",
+            "released": "2026-11-26T17:42:45+00:00",
+            "archived": "2026-11-26",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ernestdefoe-millwright",
