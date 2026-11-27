@@ -1,0 +1,24 @@
+{
+    "package": "walsgit/flarum-custom-heroes",
+    "upstream": "https://github.com/WalsGit/flarum-custom-heroes",
+    "archive_repo": "walsgit-flarum-custom-heroes",
+    "archive_repo_url": "https://github.com/flarchive/walsgit-flarum-custom-heroes",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null,
+    "packagistUrl": "https://packagist.org/packages/walsgit/flarum-custom-heroes",
+    "versions": [
+        {
+            "version": "1.0.0",
+            "tag": "archive/v1.0.0",
+            "upstream_commit": "2129c698708dd16f10e50f179e744e94c2f0b2b5",
+            "archive_commit": "ac0e4b4ffe12662ab24e5dfcae83da1780934a35",
+            "released": "2026-11-27T14:27:16+00:00",
+            "archived": "2026-11-27",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
+        }
+    ]
+}
