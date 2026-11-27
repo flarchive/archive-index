@@ -1886,6 +1886,30 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "1.25.40",
+            "tag": "archive/v1.25.40",
+            "upstream_commit": "dcfe565fd6806d3996b945381defb1094660cfd9",
+            "archive_commit": "55b72938dad479b20c488076092ac18cbb37cf41",
+            "released": "2026-11-27T10:13:40+00:00",
+            "archived": "2026-11-27",
+            "license": "MIT",
+            "flarum": "^1.0",
+            "source": "archived",
+            "status": "ok"
+        },
+        {
+            "version": "2.0.35",
+            "tag": "archive/v2.0.35",
+            "upstream_commit": "e110d9b60a5fa08b83e123a0e483eff6efc2bd17",
+            "archive_commit": "6669b484c0b48fc493c5cc5876c455ca29bafbbb",
+            "released": "2026-11-24T22:53:16+00:00",
+            "archived": "2026-11-27",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "kakifrucht-flarum-de",
