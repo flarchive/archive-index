@@ -110,6 +110,18 @@
             "flarum": "^1.2",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "2.0.0",
+            "tag": "archive/v2.0.0",
+            "upstream_commit": "5d0df12bc31fcba322d9f60748d422829d61a558",
+            "archive_commit": "315da95857d0b43145719603d95f1c93dbfade8a",
+            "released": "2026-11-27T20:23:49+00:00",
+            "archived": "2026-11-27",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "clarkwinkelmann-flarum-ext-circle-groups",
