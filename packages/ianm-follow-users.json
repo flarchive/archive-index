@@ -518,6 +518,18 @@
             "flarum": "^2.0.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "2.1.0",
+            "tag": "archive/v2.1.0",
+            "upstream_commit": "170ef942160a1f6d6af46a3739bcfa27c81847fb",
+            "archive_commit": "f0055d48e16dcd32a3eb406abc130cc003e3abc8",
+            "released": "2026-11-27T07:48:18+00:00",
+            "archived": "2026-11-27",
+            "license": "MIT",
+            "flarum": "^2.1.0-beta.1",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "imorland-follow-users",

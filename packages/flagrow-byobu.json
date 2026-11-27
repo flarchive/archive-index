@@ -1370,6 +1370,18 @@
             "flarum": "^2.0.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "2.1.0",
+            "tag": "archive/v2.1.0",
+            "upstream_commit": "3c2936bf8ea112e79c3556084f2b07627d485c8f",
+            "archive_commit": "3a12fd4951e8ee1bab11d2a1a4fd5f8db2d7f65d",
+            "released": "2026-11-27T07:44:34+00:00",
+            "archived": "2026-11-27",
+            "license": "MIT",
+            "flarum": "^2.1.0-beta.1",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "friendsofflarum-byobu",
