@@ -530,6 +530,42 @@
             "flarum": "^2.1.0-beta.1",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "1.5.2",
+            "tag": "archive/v1.5.2",
+            "upstream_commit": "8790e87df4afdaacb007296feb01fd0d154ed56c",
+            "archive_commit": "9a40a98491660a82c322320c7e43dd5208915c95",
+            "released": "2026-11-28T07:18:34+00:00",
+            "archived": "2026-11-28",
+            "license": "MIT",
+            "flarum": "^1.8.3",
+            "source": "archived",
+            "status": "ok"
+        },
+        {
+            "version": "2.0.2",
+            "tag": "archive/v2.0.2",
+            "upstream_commit": "96be8ee8cdaca51e5d01a5fb2be050af7593328e",
+            "archive_commit": "fec0fd7be732ff0fd17b3802a88c38176aee8e66",
+            "released": "2026-11-28T07:08:40+00:00",
+            "archived": "2026-11-28",
+            "license": "MIT",
+            "flarum": "^2.0.0",
+            "source": "archived",
+            "status": "ok"
+        },
+        {
+            "version": "2.1.1",
+            "tag": "archive/v2.1.1",
+            "upstream_commit": "11765bf576129a0f5ae6cb1ddc159ca6e849ea95",
+            "archive_commit": "7f74996b0d95221011afd191ce02538de66f5002",
+            "released": "2026-11-28T07:08:40+00:00",
+            "archived": "2026-11-28",
+            "license": "MIT",
+            "flarum": "^2.1.0-beta.1",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "imorland-follow-users",
