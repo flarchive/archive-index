@@ -1,0 +1,24 @@
+{
+    "package": "ernestdefoe/astrolabe",
+    "upstream": "https://github.com/ernestdefoe/astrolabe",
+    "archive_repo": "ernestdefoe-astrolabe",
+    "archive_repo_url": "https://github.com/flarchive/ernestdefoe-astrolabe",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null,
+    "packagistUrl": "https://packagist.org/packages/ernestdefoe/astrolabe",
+    "versions": [
+        {
+            "version": "1.0.0",
+            "tag": "archive/v1.0.0",
+            "upstream_commit": "292cf0928a25da1d810e05ef70aaf9e6bbfa2514",
+            "archive_commit": "6fcc6af7f4c4ece45662237131c8b996c7fd0b05",
+            "released": "2026-11-28T16:07:19+00:00",
+            "archived": "2026-11-28",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
+        }
+    ]
+}
