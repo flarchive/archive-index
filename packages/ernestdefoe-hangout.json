@@ -67,6 +67,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "1.2.0",
+            "tag": "archive/v1.2.0",
+            "upstream_commit": "d9307d7be454294f4afa4374b5165b3d77f0b205",
+            "archive_commit": "cb488c0ac617ca835b8388c79f3f2077ef64d821",
+            "released": "2026-11-28T17:26:39+00:00",
+            "archived": "2026-11-28",
+            "license": "GPL-2.0-or-later",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ]
 }

@@ -2702,6 +2702,30 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "1.10.21",
+            "tag": "archive/v1.10.21",
+            "upstream_commit": "4a166ba769f11323d806281e51ca8e6e694c059b",
+            "archive_commit": "290d0d53c1e5ba8af9f6c3a321bc4cd3a7a56c1d",
+            "released": "2026-11-28T17:42:38+00:00",
+            "archived": "2026-11-28",
+            "license": "MIT",
+            "flarum": "^1.3",
+            "source": "archived",
+            "status": "ok"
+        },
+        {
+            "version": "2.0.15",
+            "tag": "archive/v2.0.15",
+            "upstream_commit": "9f12f594b79c4acbdb3f89bd01650f3b2ff5beee",
+            "archive_commit": "70fd4a938404ae00e47883e8c92268c328623c62",
+            "released": "2026-11-28T17:43:58+00:00",
+            "archived": "2026-11-28",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "flarum-lang-polish",

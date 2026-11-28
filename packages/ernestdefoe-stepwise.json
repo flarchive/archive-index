@@ -1,0 +1,24 @@
+{
+    "package": "ernestdefoe/stepwise",
+    "upstream": "https://github.com/ernestdefoe/stepwise",
+    "archive_repo": "ernestdefoe-stepwise",
+    "archive_repo_url": "https://github.com/flarchive/ernestdefoe-stepwise",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null,
+    "packagistUrl": "https://packagist.org/packages/ernestdefoe/stepwise",
+    "versions": [
+        {
+            "version": "1.0.0",
+            "tag": "archive/v1.0.0",
+            "upstream_commit": "d7bdb4015e2b6fdd426bbf920d065362edd1b324",
+            "archive_commit": "298f5c222e17af102e2c46ab2484d7725f4b3154",
+            "released": "2026-11-28T17:34:15+00:00",
+            "archived": "2026-11-28",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
+        }
+    ]
+}
