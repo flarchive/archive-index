@@ -290,6 +290,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "v0.10.0",
+            "tag": "archive/v0.10.0",
+            "upstream_commit": "933d73f12ccd62504960bf582787aec1373257c1",
+            "archive_commit": "1e5b50877f6999cebf81146063b3583b384a1f34",
+            "released": "2026-11-28T20:42:19+00:00",
+            "archived": "2026-11-28",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ernestdefoe-giveaways",
