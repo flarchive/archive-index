@@ -1,0 +1,24 @@
+{
+    "package": "ernestdefoe/mayfly",
+    "upstream": "https://github.com/ernestdefoe/mayfly",
+    "archive_repo": "ernestdefoe-mayfly",
+    "archive_repo_url": "https://github.com/flarchive/ernestdefoe-mayfly",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null,
+    "packagistUrl": "https://packagist.org/packages/ernestdefoe/mayfly",
+    "versions": [
+        {
+            "version": "1.0.0",
+            "tag": "archive/v1.0.0",
+            "upstream_commit": "d897f3d2602bcb50215ec6df3c24e1523bb71846",
+            "archive_commit": "6997636bb869235a90cd57a1bd9117b40869a3df",
+            "released": "2026-11-28T17:05:42+00:00",
+            "archived": "2026-11-28",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
+        }
+    ]
+}
