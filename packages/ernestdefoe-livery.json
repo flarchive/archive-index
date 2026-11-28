@@ -1,0 +1,24 @@
+{
+    "package": "ernestdefoe/livery",
+    "upstream": "https://github.com/ernestdefoe/livery",
+    "archive_repo": "ernestdefoe-livery",
+    "archive_repo_url": "https://github.com/flarchive/ernestdefoe-livery",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null,
+    "packagistUrl": "https://packagist.org/packages/ernestdefoe/livery",
+    "versions": [
+        {
+            "version": "1.0.0",
+            "tag": "archive/v1.0.0",
+            "upstream_commit": "f91665470738961b52fe1eced80496860f611cda",
+            "archive_commit": "b72a101a9f2a87ce6415b8762fa9ccf92af03fa1",
+            "released": "2026-11-28T17:06:30+00:00",
+            "archived": "2026-11-28",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
+        }
+    ]
+}
