@@ -1,0 +1,24 @@
+{
+    "package": "ernestdefoe/rosette",
+    "upstream": "https://github.com/ernestdefoe/rosette",
+    "archive_repo": "ernestdefoe-rosette",
+    "archive_repo_url": "https://github.com/flarchive/ernestdefoe-rosette",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null,
+    "packagistUrl": "https://packagist.org/packages/ernestdefoe/rosette",
+    "versions": [
+        {
+            "version": "1.0.0",
+            "tag": "archive/v1.0.0",
+            "upstream_commit": "9231a7167918377093ffa49a1f0e4feb08b81e3c",
+            "archive_commit": "309e74112f55a3aa0de2a151b291b9843555b6c3",
+            "released": "2026-11-28T18:03:42+00:00",
+            "archived": "2026-11-28",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
+        }
+    ]
+}
