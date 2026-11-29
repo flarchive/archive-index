@@ -38,6 +38,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "1.0.3",
+            "tag": "archive/v1.0.3",
+            "upstream_commit": "03c55b066a21f738af43bd6d139370d765553387",
+            "archive_commit": "1a8f43ff40e62ae5403e83f9e0ff83ede9ee55a2",
+            "released": "2026-11-29T04:13:25+00:00",
+            "archived": "2026-11-29",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ernestdefoe-greeter",
