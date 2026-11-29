@@ -50,6 +50,18 @@
             "flarum": "^2.0.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "v1.1.1",
+            "tag": "archive/v1.1.1",
+            "upstream_commit": "4f5e652e21f053eac973b0c561ed2ba63470e996",
+            "archive_commit": "3d818503d27988b553d9c0a1ce954133ea118162",
+            "released": "2026-11-29T21:22:04+00:00",
+            "archived": "2026-11-29",
+            "license": "MIT",
+            "flarum": "^2.0.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "captcha-la-captchala-flarum",
