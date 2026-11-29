@@ -1,0 +1,24 @@
+{
+    "package": "andrexdd/discussion-export",
+    "upstream": "https://github.com/andrexdd/flarum-discussion-export",
+    "archive_repo": "andrexdd-flarum-discussion-export",
+    "archive_repo_url": "https://github.com/flarchive/andrexdd-flarum-discussion-export",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null,
+    "packagistUrl": "https://packagist.org/packages/andrexdd/discussion-export",
+    "versions": [
+        {
+            "version": "v1.0.0",
+            "tag": "archive/v1.0.0",
+            "upstream_commit": "8a6ce67cf5ea6a291e7c44c022c6016ae473bc0e",
+            "archive_commit": "ac4a24cc32a74c573072ab8433bd08d6c2fe7cf1",
+            "released": "2026-11-29T13:37:27+00:00",
+            "archived": "2026-11-29",
+            "license": "MIT",
+            "flarum": "^2.0.0",
+            "source": "archived",
+            "status": "ok"
+        }
+    ]
+}
