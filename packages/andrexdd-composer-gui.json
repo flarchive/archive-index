@@ -1,0 +1,24 @@
+{
+    "package": "andrexdd/composer-gui",
+    "upstream": "https://github.com/andrexdd/flarum-composer-gui",
+    "archive_repo": "andrexdd-flarum-composer-gui",
+    "archive_repo_url": "https://github.com/flarchive/andrexdd-flarum-composer-gui",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null,
+    "packagistUrl": "https://packagist.org/packages/andrexdd/composer-gui",
+    "versions": [
+        {
+            "version": "v1.0.0",
+            "tag": "archive/v1.0.0",
+            "upstream_commit": "16edae36b7327af8689dfd1455372c4aed84aac9",
+            "archive_commit": "6d9889f0e9f9bcd8e56b0f3c64d4a75b41f63208",
+            "released": "2026-11-29T19:19:36+00:00",
+            "archived": "2026-11-29",
+            "license": "MIT",
+            "flarum": "^2.0.0",
+            "source": "archived",
+            "status": "ok"
+        }
+    ]
+}
