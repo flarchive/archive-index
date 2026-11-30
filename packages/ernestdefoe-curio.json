@@ -578,6 +578,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "v1.28.0",
+            "tag": "archive/v1.28.0",
+            "upstream_commit": "303d81f78abf72d0b5ed1b60588b8ada398e3c2f",
+            "archive_commit": "b133b979494ceaa4d0377a446b3ba8d7eec3a11d",
+            "released": "2026-11-30T13:50:02+00:00",
+            "archived": "2026-11-30",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ernestdefoe-curio",
