@@ -1190,6 +1190,18 @@
             "flarum": "^1.8",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "5.0.21",
+            "tag": "archive/v5.0.21",
+            "upstream_commit": "e302839170c4ed4a832646832ac8e1189af40fa9",
+            "archive_commit": "f95738fbc983c60bfd9ca5041c38a95539d0699e",
+            "released": "2026-11-30T15:41:49+00:00",
+            "archived": "2026-11-30",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "flarum-lang-french",
