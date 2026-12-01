@@ -26,6 +26,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "1.0.2",
+            "tag": "archive/v1.0.2",
+            "upstream_commit": "5b1cd20358572c5461120b35cff707bbeaa34e6d",
+            "archive_commit": "159a09bca0077d2359372578c4aed174c74feef9",
+            "released": "2026-12-01T15:20:02+00:00",
+            "archived": "2026-12-01",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ernestdefoe-backdrop",
