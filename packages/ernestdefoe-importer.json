@@ -278,6 +278,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "v0.9.1",
+            "tag": "archive/v0.9.1",
+            "upstream_commit": "4badd7504b761dac9c9d6006a5db27304ffcca86",
+            "archive_commit": "fa95a01a425c437d73216789b60fefb6df94de5c",
+            "released": "2026-12-01T16:38:49+00:00",
+            "archived": "2026-12-01",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ernestdefoe-importer",
