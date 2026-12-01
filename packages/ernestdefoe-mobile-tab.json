@@ -62,6 +62,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "2.0.5",
+            "tag": "archive/v2.0.5",
+            "upstream_commit": "9f86cc6dcf6e47e13d4a24625edf9167c390159c",
+            "archive_commit": "fbd47b6846d20b6dfe2fc20f065d0cf49739e2a3",
+            "released": "2026-12-01T05:15:42+00:00",
+            "archived": "2026-12-01",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ernestdefoe-mobiletab",
