@@ -158,6 +158,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "1.2.1",
+            "tag": "archive/v1.2.1",
+            "upstream_commit": "90000bbfe3be9a727446d13027055346955af01d",
+            "archive_commit": "cf830af32f2510d04ef7d631ee6a4112bc6b96dc",
+            "released": "2026-12-01T16:42:16+00:00",
+            "archived": "2026-12-01",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ernestdefoe-logo-manager",

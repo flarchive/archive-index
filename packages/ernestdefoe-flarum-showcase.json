@@ -86,6 +86,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "2.0.7",
+            "tag": "archive/v2.0.7",
+            "upstream_commit": "dfed7afbfad7af46ce4cea0d99ec02a507c22e74",
+            "archive_commit": "5088c54ef8435c395755a9c62a1f9cfd811906b8",
+            "released": "2026-12-01T16:41:15+00:00",
+            "archived": "2026-12-01",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ernestdefoe-flarum-showcase",

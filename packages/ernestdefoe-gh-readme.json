@@ -146,6 +146,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "v2.0.12",
+            "tag": "archive/v2.0.12",
+            "upstream_commit": "561e0ebfff74c3fdcaa786be9cc7ad47dc2ac045",
+            "archive_commit": "647cc1584f3bb4bfb64967e86a5cbf73f6bb0ea1",
+            "released": "2026-12-01T16:41:18+00:00",
+            "archived": "2026-12-01",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ernestdefoe-gh-readme",
