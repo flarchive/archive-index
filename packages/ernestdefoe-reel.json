@@ -14,6 +14,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "1.0.1",
+            "tag": "archive/v1.0.1",
+            "upstream_commit": "e2abacae955dee56749c9a9241a35366d2705d7f",
+            "archive_commit": "a8111be464dea9fd53a838614a30ef4081bf8ee6",
+            "released": "2026-12-01T16:43:53+00:00",
+            "archived": "2026-12-01",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ernestdefoe-reel",

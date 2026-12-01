@@ -26,6 +26,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "0.1.2",
+            "tag": "archive/v0.1.2",
+            "upstream_commit": "c48503ab231e59f237d4d6c33ad8eaa43f07948d",
+            "archive_commit": "54493302d99203cddf0012f56197ddac24405c0d",
+            "released": "2026-12-01T16:44:06+00:00",
+            "archived": "2026-12-01",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ernestdefoe-sonic",
