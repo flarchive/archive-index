@@ -1,0 +1,24 @@
+{
+    "package": "andrexdd/read-time",
+    "upstream": "https://github.com/andrexdd/flarum-read-time",
+    "archive_repo": "andrexdd-flarum-read-time",
+    "archive_repo_url": "https://github.com/flarchive/andrexdd-flarum-read-time",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null,
+    "packagistUrl": "https://packagist.org/packages/andrexdd/read-time",
+    "versions": [
+        {
+            "version": "v1.0.0",
+            "tag": "archive/v1.0.0",
+            "upstream_commit": "5ad28e2ebce8d92bd414431173ed8a4f319e8409",
+            "archive_commit": "32ff25359120d72f6a2f295c3cdc9151e4b2413b",
+            "released": "2026-12-01T09:20:19+00:00",
+            "archived": "2026-12-01",
+            "license": "MIT",
+            "flarum": "^2.0.0",
+            "source": "archived",
+            "status": "ok"
+        }
+    ]
+}
