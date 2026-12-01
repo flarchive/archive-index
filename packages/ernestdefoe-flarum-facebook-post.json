@@ -302,6 +302,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "v2.1.11",
+            "tag": "archive/v2.1.11",
+            "upstream_commit": "7775fcdc8df4e5bc14c3a8dd26c659e2eed2674a",
+            "archive_commit": "e373bfc9011e10f5990e4b94b6b7f0549ce91f4f",
+            "released": "2026-12-01T16:41:13+00:00",
+            "archived": "2026-12-01",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ernestdefoe-flarum-facebook-post",

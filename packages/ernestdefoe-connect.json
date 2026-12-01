@@ -98,6 +98,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "v1.1.1",
+            "tag": "archive/v1.1.1",
+            "upstream_commit": "6765281e118653714c2fafe733f9e831f0e94bcd",
+            "archive_commit": "b6a42c99cfa839fd7702c3ac84184e0e5826ea5d",
+            "released": "2026-12-01T16:41:04+00:00",
+            "archived": "2026-12-01",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ernestdefoe-connect",
