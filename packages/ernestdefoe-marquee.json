@@ -614,6 +614,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "v1.26.2",
+            "tag": "archive/v1.26.2",
+            "upstream_commit": "f718a33101cbff32e4a1c8cc8db14376e843807a",
+            "archive_commit": "0c305cf015d70ea9e10fde390912392380791bab",
+            "released": "2026-12-01T13:56:19+00:00",
+            "archived": "2026-12-01",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ernestdefoe-marquee",
