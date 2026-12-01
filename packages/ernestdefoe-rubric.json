@@ -38,6 +38,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "1.0.3",
+            "tag": "archive/v1.0.3",
+            "upstream_commit": "c2e51322cb0df8cbd4628a0a26b5e7b37191bb26",
+            "archive_commit": "fecb2240544a68bb0d9573d774c58931acd38aef",
+            "released": "2026-12-01T15:20:45+00:00",
+            "archived": "2026-12-01",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ernestdefoe-rubric",
