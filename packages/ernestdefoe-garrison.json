@@ -230,6 +230,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "v1.6.6",
+            "tag": "archive/v1.6.6",
+            "upstream_commit": "92bf0ede291a5dd777cff1ef1674143872d5ccd6",
+            "archive_commit": "9c0a1179444c807e7aad22a854cc59294eded887",
+            "released": "2026-12-01T16:38:49+00:00",
+            "archived": "2026-12-01",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ernestdefoe-garrison",
