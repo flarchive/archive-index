@@ -314,6 +314,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "1.11.3",
+            "tag": "archive/v1.11.3",
+            "upstream_commit": "4cde5af931cb3d94df8dd44e548d54b422f7084e",
+            "archive_commit": "23e2329930d5a794e71d56e97976edf54a5ba0bb",
+            "released": "2026-12-01T20:27:35+00:00",
+            "archived": "2026-12-01",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ernestdefoe-parley",
