@@ -218,6 +218,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "2.3.0",
+            "tag": "archive/v2.3.0",
+            "upstream_commit": "0ad57f4c03cc9030ad43f059483caf729bbf7d3d",
+            "archive_commit": "5d0df9788ab8210426d9da4d7772772f2dc5cdeb",
+            "released": "2026-12-01T02:35:33+00:00",
+            "archived": "2026-12-01",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ernestdefoe-digest-mail",
