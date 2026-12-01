@@ -134,6 +134,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "v1.1.7",
+            "tag": "archive/v1.1.7",
+            "upstream_commit": "083f9071d54a0e7064f7a080d2c4dc8b3e79c721",
+            "archive_commit": "67d24cda70e2d6e0ae10c4a7473186587b2eb9be",
+            "released": "2026-12-01T16:06:03+00:00",
+            "archived": "2026-12-01",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ernestdefoe-wardrobe",
