@@ -950,6 +950,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "3.4.11",
+            "tag": "archive/v3.4.11",
+            "upstream_commit": "57a290c789c819227207e742bf3b94efd8776077",
+            "archive_commit": "9605d9d7a4fd92816216e7fcdaa5882bb2806434",
+            "released": "2026-12-01T16:42:25+00:00",
+            "archived": "2026-12-01",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ernestdefoe-mosaic",

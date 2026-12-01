@@ -134,6 +134,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "v2.0.11",
+            "tag": "archive/v2.0.11",
+            "upstream_commit": "4a51364ca2a3485531b8c305068b6b732138cd7c",
+            "archive_commit": "58dfd459c32768bdb5f7c37e985ca7a010d85187",
+            "released": "2026-12-01T16:42:29+00:00",
+            "archived": "2026-12-01",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ernestdefoe-og-image",

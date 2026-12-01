@@ -38,6 +38,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "0.1.3",
+            "tag": "archive/v0.1.3",
+            "upstream_commit": "0765f60c626bac391ad69702ff012b362a259a56",
+            "archive_commit": "a30782ba62c0acf22ad31aeb570ffd67dbd9612c",
+            "released": "2026-12-01T16:42:18+00:00",
+            "archived": "2026-12-01",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ernestdefoe-manticore",
