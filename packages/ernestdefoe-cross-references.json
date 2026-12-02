@@ -146,6 +146,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "3.2.2",
+            "tag": "archive/v3.2.2",
+            "upstream_commit": "5b6119a3bdb9639a72ee75122b6460439a85213d",
+            "archive_commit": "51f7c9d1dc289ff9330917cf405c95033f7b42fa",
+            "released": "2026-12-01T18:48:03+00:00",
+            "archived": "2026-12-02",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ernestdefoe-cross-references",
