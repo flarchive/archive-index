@@ -1,0 +1,24 @@
+{
+    "package": "gautambjain/autolink",
+    "upstream": "https://github.com/gautambjain/autolink",
+    "archive_repo": "gautambjain-autolink",
+    "archive_repo_url": "https://github.com/flarchive/gautambjain-autolink",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null,
+    "packagistUrl": "https://packagist.org/packages/gautambjain/autolink",
+    "versions": [
+        {
+            "version": "1.0",
+            "tag": "archive/v1.0",
+            "upstream_commit": "5ac06ed3484a3ea225cc5a0df79f025c26858a3d",
+            "archive_commit": "ec47b312b95ae1ee8926846dc2f1a02a253e07d6",
+            "released": "2026-12-02T16:01:32+00:00",
+            "archived": "2026-12-02",
+            "license": "MIT",
+            "flarum": "^2.0.0",
+            "source": "archived",
+            "status": "ok"
+        }
+    ]
+}
