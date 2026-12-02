@@ -38,6 +38,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "v1.0.3",
+            "tag": "archive/v1.0.3",
+            "upstream_commit": "ff72b2578895cc8c50f1cc7c50c7abb87bbfe1ea",
+            "archive_commit": "f1a7a9e855bd129be8372f1102920db53f20f270",
+            "released": "2026-12-01T15:28:41+00:00",
+            "archived": "2026-12-02",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ernestdefoe-club",
