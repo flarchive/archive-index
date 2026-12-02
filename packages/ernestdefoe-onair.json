@@ -170,6 +170,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "v0.1.15",
+            "tag": "archive/v0.1.15",
+            "upstream_commit": "e054ca85fac8ba56c62d20e75f213ad50505b79f",
+            "archive_commit": "8f9b121cc9a4017a9fcda6ac2f48c946cda13e7d",
+            "released": "2026-12-01T20:30:54+00:00",
+            "archived": "2026-12-02",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ernestdefoe-onair",

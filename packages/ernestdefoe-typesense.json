@@ -110,6 +110,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "v0.2.7",
+            "tag": "archive/v0.2.7",
+            "upstream_commit": "3b3a50d410f9365dc65c385e88007db4a01d5558",
+            "archive_commit": "63b4ebf7b27e32b5ca57b584ef5b5bd3a5e4b8a9",
+            "released": "2026-12-01T16:44:13+00:00",
+            "archived": "2026-12-02",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ernestdefoe-typesense",

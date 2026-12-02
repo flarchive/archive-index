@@ -110,6 +110,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "1.6.1",
+            "tag": "archive/v1.6.1",
+            "upstream_commit": "57238460e6c92406734fce75d75d5ef2a7e737e8",
+            "archive_commit": "f484910a0528a3aaf6697726ae4067a5b51b1d27",
+            "released": "2026-12-01T16:44:14+00:00",
+            "archived": "2026-12-02",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ernestdefoe-waymark",
