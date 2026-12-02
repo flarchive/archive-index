@@ -631,6 +631,30 @@
             "flarum": "^2.0.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "v2.14.1",
+            "tag": "archive/v2.14.1",
+            "upstream_commit": "fc3a03d8be53b4747817d261e8b6375f3180f430",
+            "archive_commit": "c667afb5448f4e954e69d2213fb62eed2f40671e",
+            "released": "2026-12-02T09:18:41+00:00",
+            "archived": "2026-12-02",
+            "license": "MIT",
+            "flarum": "^2.0.0",
+            "source": "archived",
+            "status": "ok"
+        },
+        {
+            "version": "v2.15.0",
+            "tag": "archive/v2.15.0",
+            "upstream_commit": "649d39db662b61c6fea4eaaa096ab01f29237022",
+            "archive_commit": "7c2062efcddabface84fe8ad30f863d0ff57fe54",
+            "released": "2026-12-02T09:23:37+00:00",
+            "archived": "2026-12-02",
+            "license": "MIT",
+            "flarum": "^2.0.0",
+            "source": "archived",
+            "status": "ok"
         }
     ]
 }
