@@ -1382,6 +1382,18 @@
             "flarum": "^1.0.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "2.0.5",
+            "tag": "archive/v2.0.5",
+            "upstream_commit": "d72faf718f6600b9465b09eb4f537b1f90aae90d",
+            "archive_commit": "0aa3091ea57e7cfc07da6d4e31d4ba15fa4950c6",
+            "released": "2026-12-02T11:51:00+00:00",
+            "archived": "2026-12-02",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "flarum-lang-chinese-simplified",
