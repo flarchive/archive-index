@@ -1,0 +1,24 @@
+{
+    "package": "silexlabs/flarum-mailing-list",
+    "upstream": "https://github.com/silexlabs/flarum-mailing-list",
+    "archive_repo": "silexlabs-flarum-mailing-list",
+    "archive_repo_url": "https://github.com/flarchive/silexlabs-flarum-mailing-list",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null,
+    "packagistUrl": "https://packagist.org/packages/silexlabs/flarum-mailing-list",
+    "versions": [
+        {
+            "version": "v0.1.0",
+            "tag": "archive/v0.1.0",
+            "upstream_commit": "928b6aaef897e398694fdb58655c263d942d056f",
+            "archive_commit": "bf11c1abb36d6af43f734266ef4b58c852bea5ca",
+            "released": "2026-12-02T22:30:09+00:00",
+            "archived": "2026-12-03",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
+        }
+    ]
+}
