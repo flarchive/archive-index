@@ -74,6 +74,18 @@
             "flarum": "^1.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "v2.0.0",
+            "tag": "archive/v2.0.0",
+            "upstream_commit": "f90c7fa2b846044f440361f9a0ee14fb915786fa",
+            "archive_commit": "2f4e2486b9986a529ff0c50d70eff20d1ef16d6a",
+            "released": "2026-12-03T07:34:18+00:00",
+            "archived": "2026-12-03",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "fastchen-flarum-ext-fancybox",
