@@ -278,6 +278,54 @@
             "flarum": "^1.8 || ^2.0.0-rc.5",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "v1.4.7",
+            "tag": "archive/v1.4.7",
+            "upstream_commit": "0297e9104048b91f8166023051af24f78ddda44e",
+            "archive_commit": "a11689dea961b54a8bd15ab20703f0778d722cb8",
+            "released": "2026-11-24T04:37:33+00:00",
+            "archived": "2026-12-03",
+            "license": "GPL-2.0-or-later",
+            "flarum": "^1.8 || ^2.0.0-rc.5",
+            "source": "archived",
+            "status": "ok"
+        },
+        {
+            "version": "v1.4.10",
+            "tag": "archive/v1.4.10",
+            "upstream_commit": "42e11600e5c2daa5c110835058af30389fd6b5ef",
+            "archive_commit": "3c988ac864be9d26368e0be3375c80e01b5e09f4",
+            "released": "2026-11-25T03:40:43+00:00",
+            "archived": "2026-12-03",
+            "license": "GPL-2.0-or-later",
+            "flarum": "^1.8 || ^2.0.0-rc.5",
+            "source": "archived",
+            "status": "ok"
+        },
+        {
+            "version": "v1.4.11",
+            "tag": "archive/v1.4.11",
+            "upstream_commit": "28acdf56acfa02f254b73b57a27ca77e07af2080",
+            "archive_commit": "039dd339022560e95098e823f75ea0f77042e072",
+            "released": "2026-12-03T10:47:18+00:00",
+            "archived": "2026-12-03",
+            "license": "GPL-2.0-or-later",
+            "flarum": "^1.8 || ^2.0.0-rc.5",
+            "source": "archived",
+            "status": "ok"
+        },
+        {
+            "version": "v1.4.9",
+            "tag": "archive/v1.4.9",
+            "upstream_commit": "36699166a72eaba51d387aa4cb4ac6415ec0928a",
+            "archive_commit": "2a9859dfb42ee768317849c88e9a99a3b47a63f0",
+            "released": "2026-11-24T20:31:03+00:00",
+            "archived": "2026-12-03",
+            "license": "GPL-2.0-or-later",
+            "flarum": "^1.8 || ^2.0.0-rc.5",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "forum-fortress-flarum",
