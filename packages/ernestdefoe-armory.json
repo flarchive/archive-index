@@ -434,6 +434,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "v0.16.0",
+            "tag": "archive/v0.16.0",
+            "upstream_commit": "d904053a83ff0d9306f24b561c20bf43b4a82e47",
+            "archive_commit": "c75eee79d847e6cdc854bc7c70fa4769f5506e13",
+            "released": "2026-12-03T15:27:03+00:00",
+            "archived": "2026-12-03",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ernestdefoe-armory",
