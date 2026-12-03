@@ -902,6 +902,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "v1.25.11",
+            "tag": "archive/v1.25.11",
+            "upstream_commit": "809f7ff9c08d95c7515ee456e1743054207399fc",
+            "archive_commit": "c5094c81d707d9a00f1f2c07acbed9f0ad24dbf4",
+            "released": "2026-12-03T15:44:08+00:00",
+            "archived": "2026-12-03",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ernestdefoe-millwright",
