@@ -194,6 +194,18 @@
             "flarum": "^2.0.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "2.0.0",
+            "tag": "archive/v2.0.0",
+            "upstream_commit": "074916d9b41139f4cd2ed7768868e4d095fcaf13",
+            "archive_commit": "f9570ac9b979a721631af0447e980b351f7ce8ec",
+            "released": "2026-12-04T17:37:46+00:00",
+            "archived": "2026-12-04",
+            "license": "MIT",
+            "flarum": "^2.0.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "reflar-cookie-consent",
