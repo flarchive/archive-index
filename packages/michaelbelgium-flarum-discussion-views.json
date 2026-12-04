@@ -470,6 +470,18 @@
             "flarum": "^2.0.0-rc.1",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "v8.2.0",
+            "tag": "archive/v8.2.0",
+            "upstream_commit": "9d262106a35e93e98e88db1e61493219af1d2cab",
+            "archive_commit": "a84f5697cbd1fefeb995fba440334d8b92255f10",
+            "released": "2026-12-04T14:43:32+00:00",
+            "archived": "2026-12-04",
+            "license": "MIT",
+            "flarum": "^2.0.0-rc.1",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "michaelbelgium-flarum-discussion-views",
