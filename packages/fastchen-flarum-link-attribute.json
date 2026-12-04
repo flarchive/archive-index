@@ -14,6 +14,18 @@
             "flarum": "^1.0 || ^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "v1.1.0",
+            "tag": "archive/v1.1.0",
+            "upstream_commit": "a64dec69d068651a1a7103ee5841c289980aa848",
+            "archive_commit": "d6615e405b033b8f2eee09b75813b885e99a4c28",
+            "released": "2026-12-04T00:57:44+00:00",
+            "archived": "2026-12-04",
+            "license": "MIT",
+            "flarum": "^1.0 || ^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "fastchen-flarum-ext-link-attribute",
