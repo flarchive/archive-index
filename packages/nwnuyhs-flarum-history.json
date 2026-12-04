@@ -1,0 +1,24 @@
+{
+    "package": "nwnuyhs/flarum-history",
+    "upstream": "https://github.com/nwnuyhs/flarum-history",
+    "archive_repo": "nwnuyhs-flarum-history",
+    "archive_repo_url": "https://github.com/flarchive/nwnuyhs-flarum-history",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null,
+    "packagistUrl": "https://packagist.org/packages/nwnuyhs/flarum-history",
+    "versions": [
+        {
+            "version": "v1.0.0",
+            "tag": "archive/v1.0.0",
+            "upstream_commit": "9e984bd904608a9703e4fbf8fbef562733e1c37b",
+            "archive_commit": "73de538cc0720711b0157e7b481b5adaea93032b",
+            "released": "2026-12-04T08:45:44+00:00",
+            "archived": "2026-12-04",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
+        }
+    ]
+}
