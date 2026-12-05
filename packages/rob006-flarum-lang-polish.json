@@ -2726,6 +2726,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "2.0.16",
+            "tag": "archive/v2.0.16",
+            "upstream_commit": "bc8af3d4949a9313bfce06de9e73c47eb9e1ea5c",
+            "archive_commit": "45e2b1b674fd3e704e88e626a392edffe1924464",
+            "released": "2026-12-05T21:24:18+00:00",
+            "archived": "2026-12-05",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "flarum-lang-polish",
