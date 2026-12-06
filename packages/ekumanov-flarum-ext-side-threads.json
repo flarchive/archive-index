@@ -1,0 +1,24 @@
+{
+    "package": "ekumanov/flarum-ext-side-threads",
+    "upstream": "https://github.com/ekumanov/flarum-ext-side-threads",
+    "archive_repo": "ekumanov-flarum-ext-side-threads",
+    "archive_repo_url": "https://github.com/flarchive/ekumanov-flarum-ext-side-threads",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null,
+    "packagistUrl": "https://packagist.org/packages/ekumanov/flarum-ext-side-threads",
+    "versions": [
+        {
+            "version": "v1.0.0",
+            "tag": "archive/v1.0.0",
+            "upstream_commit": "c2f0c538a507e35232ca47a1ce89e47053bca06d",
+            "archive_commit": "6bae99017a3756b58c9a1f813873336aef603a1d",
+            "released": "2026-12-06T09:34:59+00:00",
+            "archived": "2026-12-06",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
+        }
+    ]
+}
