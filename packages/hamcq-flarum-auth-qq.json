@@ -326,6 +326,18 @@
             "flarum": "*",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "2.5",
+            "tag": "archive/v2.5",
+            "upstream_commit": "76559a0034208876cc2ae68e2de6a5da6e9506fb",
+            "archive_commit": "896d8951339650e78460316b3f7d8fbe60ef0c79",
+            "released": "2026-12-06T18:07:06+00:00",
+            "archived": "2026-12-06",
+            "license": "MIT",
+            "flarum": "*",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "hamcq-flarum-auth-qq",
