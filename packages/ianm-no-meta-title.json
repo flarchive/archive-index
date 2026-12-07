@@ -50,6 +50,30 @@
             "flarum": "^1.2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "1.2.0",
+            "tag": "archive/v1.2.0",
+            "upstream_commit": "d136878afe46101b7a6cd89c42bbfb1192800145",
+            "archive_commit": "5f7273e51c417ad6cbd0a29c17160a0e181a20ce",
+            "released": "2026-12-07T13:17:34+00:00",
+            "archived": "2026-12-07",
+            "license": "MIT",
+            "flarum": "^1.8.0",
+            "source": "archived",
+            "status": "ok"
+        },
+        {
+            "version": "2.0.0",
+            "tag": "archive/v2.0.0",
+            "upstream_commit": "9b3fa3bbc8a17e5fe39cbfa40161dfa82de7d00d",
+            "archive_commit": "57799def920948d41b219c50be02364c4f5da61f",
+            "released": "2026-12-07T13:17:47+00:00",
+            "archived": "2026-12-07",
+            "license": "MIT",
+            "flarum": "^2.0.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "imorland-no-meta-title",
