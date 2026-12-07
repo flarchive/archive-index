@@ -158,6 +158,30 @@
             "flarum": "^2.0.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "1.0.7",
+            "tag": "archive/v1.0.7",
+            "upstream_commit": "e6c79d4a60bbdb9bc93b441d6ba9e86bfd9955c2",
+            "archive_commit": "1f5fedd7e17958b8f76b8bd1935541101b14af80",
+            "released": "2026-11-11T14:08:33+00:00",
+            "archived": "2026-12-07",
+            "license": "MIT",
+            "flarum": "^1.2.0",
+            "source": "archived",
+            "status": "ok"
+        },
+        {
+            "version": "2.0.1",
+            "tag": "archive/v2.0.1",
+            "upstream_commit": "a75b07cf631cbdc8852b2b9348e51a221ef82f77",
+            "archive_commit": "979c1dcdfe171e0c482d7f05ecad759e5745113c",
+            "released": "2026-12-07T14:40:24+00:00",
+            "archived": "2026-12-07",
+            "license": "MIT",
+            "flarum": "^2.0.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "huoxin233-flarum-ext-auto-image-dimensions",
