@@ -1,0 +1,24 @@
+{
+    "package": "el-choco/feed-relay",
+    "upstream": "https://github.com/el-choco/feed-relay",
+    "archive_repo": "el-choco-feed-relay",
+    "archive_repo_url": "https://github.com/flarchive/el-choco-feed-relay",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null,
+    "packagistUrl": "https://packagist.org/packages/el-choco/feed-relay",
+    "versions": [
+        {
+            "version": "v0.1.0-beta.3",
+            "tag": "archive/v0.1.0-beta.3",
+            "upstream_commit": "12cb2880d7b649f202549bef7023eadbc56d1a75",
+            "archive_commit": "58f651b764290b15ed5121b4a5579a9cb069e548",
+            "released": "2026-12-07T09:33:13+00:00",
+            "archived": "2026-12-07",
+            "license": "MIT",
+            "flarum": "^2.0.2",
+            "source": "archived",
+            "status": "ok"
+        }
+    ]
+}

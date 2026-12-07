@@ -1,0 +1,24 @@
+{
+    "package": "tlders/domain-prices",
+    "upstream": "https://github.com/TLDers/tlders-flarum",
+    "archive_repo": "tlders-tlders-flarum",
+    "archive_repo_url": "https://github.com/flarchive/tlders-tlders-flarum",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null,
+    "packagistUrl": "https://packagist.org/packages/tlders/domain-prices",
+    "versions": [
+        {
+            "version": "v1.0.0",
+            "tag": "archive/v1.0.0",
+            "upstream_commit": "cb12b8101280abb0ee77d9df8c63d1613c74f9b4",
+            "archive_commit": "899b87567d0be3ec34d2d549e9bc3dd2a159f985",
+            "released": "2026-12-07T09:39:24+00:00",
+            "archived": "2026-12-07",
+            "license": "GPL-2.0-only",
+            "flarum": "^1.8.0 || ^2.0",
+            "source": "archived",
+            "status": "ok"
+        }
+    ]
+}
