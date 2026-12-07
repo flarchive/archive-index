@@ -434,6 +434,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "2.2.11",
+            "tag": "archive/v2.2.11",
+            "upstream_commit": "b4e12c1d3bcd36b35321115a0cabdf2050faf3b2",
+            "archive_commit": "cfd72474245b38e4be285c6c08d8288fa30213ac",
+            "released": "2026-12-07T23:30:02+00:00",
+            "archived": "2026-12-07",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ram0ng1-mybb-migrator",
