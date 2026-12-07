@@ -650,6 +650,30 @@
             "flarum": "^1.8 || ^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "4.0.0",
+            "tag": "archive/v4.0.0",
+            "upstream_commit": "138d8611376d6f7c7541c5295cbfdda2d54e6c08",
+            "archive_commit": "c4dd9efcead773e99c2f60dda483bc9d20cdeada",
+            "released": "2026-11-24T06:23:03+00:00",
+            "archived": "2026-12-07",
+            "license": "Apache-2.0",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
+        },
+        {
+            "version": "4.0.1",
+            "tag": "archive/v4.0.1",
+            "upstream_commit": "5240858b25ad3ebf693840065e8de578fa93239e",
+            "archive_commit": "388f12adb9929012f0337f80af9b2cf8cbfe3a77",
+            "released": "2026-12-07T23:05:34+00:00",
+            "archived": "2026-12-07",
+            "license": "Apache-2.0",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "peopleinside-fla-powcaptcha",
