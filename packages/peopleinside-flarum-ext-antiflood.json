@@ -261,6 +261,18 @@
             "upstream_commit": "e2a64aeea8555f59c0b30cd301e7e858cec5543e",
             "archive_commit": "84db2b4c5001dc7716623de5f397153b14fcf848",
             "released": "2026-12-07T20:54:33+00:00",
+            "archived": "2026-12-08",
+            "license": "Apache-2.0",
+            "flarum": "^1.0 || ^2.0",
+            "source": "archived",
+            "status": "ok"
+        },
+        {
+            "version": "2.0.7",
+            "tag": "archive/v2.0.7",
+            "upstream_commit": "3d4eb8cc2b6834efe38bb5edee92d97a4232eaa7",
+            "archive_commit": "5e0356c4e53a805aaa3efda775aa32a134ad92e2",
+            "released": "2026-12-07T21:00:36+00:00",
             "archived": "2026-12-07",
             "license": "Apache-2.0",
             "flarum": "^1.0 || ^2.0",
