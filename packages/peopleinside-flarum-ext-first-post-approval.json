@@ -326,6 +326,18 @@
             "flarum": "^1.0 || ^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "2.2.7",
+            "tag": "archive/v2.2.7",
+            "upstream_commit": "147d3d06da7cf2e9e54cd056f9fad133c08bc518",
+            "archive_commit": "82963b30c00e9661eea6d3a54965d8c2e07a93e5",
+            "released": "2026-12-07T22:19:53+00:00",
+            "archived": "2026-12-07",
+            "license": "Apache-2.0",
+            "flarum": "^1.0 || ^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "peopleinside-flarum-ext-first-post-approval",
