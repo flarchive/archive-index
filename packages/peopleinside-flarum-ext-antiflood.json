@@ -254,6 +254,18 @@
             "flarum": "^1.0 || ^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "2.0.6",
+            "tag": "archive/v2.0.6",
+            "upstream_commit": "e2a64aeea8555f59c0b30cd301e7e858cec5543e",
+            "archive_commit": "84db2b4c5001dc7716623de5f397153b14fcf848",
+            "released": "2026-12-07T20:54:33+00:00",
+            "archived": "2026-12-07",
+            "license": "Apache-2.0",
+            "flarum": "^1.0 || ^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "peopleinside-flarum-ext-antiflood",
