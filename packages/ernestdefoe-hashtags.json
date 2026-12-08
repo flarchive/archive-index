@@ -158,6 +158,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "2.2.2",
+            "tag": "archive/v2.2.2",
+            "upstream_commit": "b975b65287ce9a08d17fe724fc79de2ae59f296f",
+            "archive_commit": "c2419c1294ef1a9e53d1825cdd533c6291f1e4dd",
+            "released": "2026-12-08T15:37:37+00:00",
+            "archived": "2026-12-08",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ernestdefoe-hashtags",
