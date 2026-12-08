@@ -1,0 +1,24 @@
+{
+    "package": "ernestdefoe/teaser",
+    "upstream": "https://github.com/ernestdefoe/teaser",
+    "archive_repo": "ernestdefoe-teaser",
+    "archive_repo_url": "https://github.com/flarchive/ernestdefoe-teaser",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null,
+    "packagistUrl": "https://packagist.org/packages/ernestdefoe/teaser",
+    "versions": [
+        {
+            "version": "1.0.0",
+            "tag": "archive/v1.0.0",
+            "upstream_commit": "a548db5ba54f5b8e687a9ff9b35cfa5c1d192caf",
+            "archive_commit": "7862381ecf367d3d4564812b4b08c12b52fd10bf",
+            "released": "2026-12-08T03:10:28+00:00",
+            "archived": "2026-12-08",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
+        }
+    ]
+}
