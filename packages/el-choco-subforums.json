@@ -1,0 +1,24 @@
+{
+    "package": "el-choco/subforums",
+    "upstream": "https://github.com/el-choco/subforums",
+    "archive_repo": "el-choco-subforums",
+    "archive_repo_url": "https://github.com/flarchive/el-choco-subforums",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null,
+    "packagistUrl": "https://packagist.org/packages/el-choco/subforums",
+    "versions": [
+        {
+            "version": "0.1.0-beta.1",
+            "tag": "archive/v0.1.0-beta.1",
+            "upstream_commit": "a778afd02cbc3f99bf9e83fcf8100105da62b5d5",
+            "archive_commit": "dfa20682d932fd8faa8a8f2627d109c5eab84a64",
+            "released": "2026-12-08T18:06:36+00:00",
+            "archived": "2026-12-08",
+            "license": "MIT",
+            "flarum": "^2.0.2",
+            "source": "archived",
+            "status": "ok"
+        }
+    ]
+}
