@@ -62,6 +62,30 @@
             "flarum": "^2.0.0-rc.6",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "1.0.5",
+            "tag": "archive/v1.0.5",
+            "upstream_commit": "ec8e3e8866d70631f9fcccafb621527957eb2827",
+            "archive_commit": "625ee7eee122730e44bbc70d36843cccf140a169",
+            "released": "2026-12-08T16:46:00+00:00",
+            "archived": "2026-12-08",
+            "license": "MIT",
+            "flarum": "^2.0.0-rc.6",
+            "source": "archived",
+            "status": "ok"
+        },
+        {
+            "version": "1.0.6",
+            "tag": "archive/v1.0.6",
+            "upstream_commit": "6640e8e2173a91184eec98e6533610f8aec64207",
+            "archive_commit": "5c4e6f93948939e6cf13ac657f48e89fdd81962b",
+            "released": "2026-12-08T16:47:41+00:00",
+            "archived": "2026-12-08",
+            "license": "MIT",
+            "flarum": "^2.0.0-rc.6",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "peopleinside-flarum-ext-admin-css",
