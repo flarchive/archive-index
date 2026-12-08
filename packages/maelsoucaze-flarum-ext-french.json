@@ -1202,6 +1202,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "5.0.22",
+            "tag": "archive/v5.0.22",
+            "upstream_commit": "b72b0916c70b1a76b3433845e04c589b774ecf29",
+            "archive_commit": "64e99bf02b39d72c14729fd5f188b620f9fa036a",
+            "released": "2026-12-08T20:32:02+00:00",
+            "archived": "2026-12-08",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "flarum-lang-french",
