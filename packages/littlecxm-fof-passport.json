@@ -98,6 +98,30 @@
             "flarum": "^1.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "1.0.1",
+            "tag": "archive/v1.0.1",
+            "upstream_commit": "94a543a2df860aed9a826bf3f948a7a1e26a445f",
+            "archive_commit": "662ce13c8a0fb17e6816d67bc9e02ee80f8db29b",
+            "released": "2024-08-20T03:35:58+00:00",
+            "archived": "2026-12-09",
+            "license": "MIT",
+            "flarum": "^1.2.0",
+            "source": "archived",
+            "status": "ok"
+        },
+        {
+            "version": "1.0.2",
+            "tag": "archive/v1.0.2",
+            "upstream_commit": "8464438ba0e38045b8051be22860b27d9435907c",
+            "archive_commit": "a967937b013d8c229510ad111bb468f634078590",
+            "released": "2026-12-09T03:56:32+00:00",
+            "archived": "2026-12-09",
+            "license": "MIT",
+            "flarum": "^1.2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "littlecxm-fof-passport",
