@@ -1,0 +1,24 @@
+{
+    "package": "ernestdefoe/encore",
+    "upstream": "https://github.com/ernestdefoe/encore",
+    "archive_repo": "ernestdefoe-encore",
+    "archive_repo_url": "https://github.com/flarchive/ernestdefoe-encore",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null,
+    "packagistUrl": "https://packagist.org/packages/ernestdefoe/encore",
+    "versions": [
+        {
+            "version": "1.0.0",
+            "tag": "archive/v1.0.0",
+            "upstream_commit": "deaf1003d550e3efda4fd3db7d80ccc428ca971a",
+            "archive_commit": "6243b698d79d733c7616af067ba859dc581f7186",
+            "released": "2026-12-09T00:01:49+00:00",
+            "archived": "2026-12-09",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
+        }
+    ]
+}
