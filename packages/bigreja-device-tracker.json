@@ -182,6 +182,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "2.1",
+            "tag": "archive/v2.1",
+            "upstream_commit": "b95807395083c804da4d46958f70b408076afda4",
+            "archive_commit": "9d062f55ad42ca5122c8dc2419ac720d7a0a912a",
+            "released": "2026-12-09T17:23:58+00:00",
+            "archived": "2026-12-09",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "bigreja-devicetracker",
