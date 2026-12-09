@@ -1,0 +1,24 @@
+{
+    "package": "ernestdefoe/pacer",
+    "upstream": "https://github.com/ernestdefoe/pacer",
+    "archive_repo": "ernestdefoe-pacer",
+    "archive_repo_url": "https://github.com/flarchive/ernestdefoe-pacer",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null,
+    "packagistUrl": "https://packagist.org/packages/ernestdefoe/pacer",
+    "versions": [
+        {
+            "version": "1.0.0",
+            "tag": "archive/v1.0.0",
+            "upstream_commit": "1c09ad181e6be85fa2cb8c61dd845a3820ebd5de",
+            "archive_commit": "78a0e45be00efe7a3d19d22c84adc824cbc8f110",
+            "released": "2026-12-09T00:05:22+00:00",
+            "archived": "2026-12-09",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
+        }
+    ]
+}
