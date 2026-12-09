@@ -1,0 +1,24 @@
+{
+    "package": "coworkingview/flarum-coworkingview",
+    "upstream": "https://github.com/coworkingview/flarum-coworkingview",
+    "archive_repo": "coworkingview-flarum-coworkingview",
+    "archive_repo_url": "https://github.com/flarchive/coworkingview-flarum-coworkingview",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null,
+    "packagistUrl": "https://packagist.org/packages/coworkingview/flarum-coworkingview",
+    "versions": [
+        {
+            "version": "v0.1.0",
+            "tag": "archive/v0.1.0",
+            "upstream_commit": "e71c49c0ca90b80d03f08353f56d12b20622970a",
+            "archive_commit": "c3527d97b690964aa7f8c875a2e836079a279c55",
+            "released": "2026-12-09T15:05:23+00:00",
+            "archived": "2026-12-09",
+            "license": "MIT",
+            "flarum": "^1.8",
+            "source": "archived",
+            "status": "ok"
+        }
+    ]
+}
