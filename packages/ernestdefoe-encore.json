@@ -19,6 +19,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "1.0.1",
+            "tag": "archive/v1.0.1",
+            "upstream_commit": "9c59929562ea2588162f67dd37836854904961f6",
+            "archive_commit": "3f8bfce300836798b15b81b6e84dbd7024627468",
+            "released": "2026-12-10T03:37:36+00:00",
+            "archived": "2026-12-10",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ]
 }
