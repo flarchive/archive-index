@@ -74,6 +74,18 @@
             "flarum": "^2.0.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "2.0.1",
+            "tag": "archive/v2.0.1",
+            "upstream_commit": "3d0addfe1ff3c537572f7a9533527fade576bbee",
+            "archive_commit": "4268614914f9e76f6b61b5187f15b3043785d666",
+            "released": "2026-12-11T07:12:28+00:00",
+            "archived": "2026-12-11",
+            "license": "MIT",
+            "flarum": "^2.1.0-beta.4",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "imorland-gravatar",
