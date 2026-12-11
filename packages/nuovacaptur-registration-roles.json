@@ -1,0 +1,24 @@
+{
+    "package": "nuovacaptur/registration-roles",
+    "upstream": "https://github.com/Dom-9494/registration-roles",
+    "archive_repo": "dom-9494-registration-roles",
+    "archive_repo_url": "https://github.com/flarchive/dom-9494-registration-roles",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null,
+    "packagistUrl": "https://packagist.org/packages/nuovacaptur/registration-roles",
+    "versions": [
+        {
+            "version": "v1.0.0",
+            "tag": "archive/v1.0.0",
+            "upstream_commit": "9e68b0bcbbbd7a412ae7f6fd7b4af6c44ddaa94d",
+            "archive_commit": "2415482529d268bea558028221c62594e499ed1e",
+            "released": "2026-12-11T13:38:34+00:00",
+            "archived": "2026-12-11",
+            "license": "MIT",
+            "flarum": "~2.0.2",
+            "source": "archived",
+            "status": "ok"
+        }
+    ]
+}
