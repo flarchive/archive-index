@@ -1154,6 +1154,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "v3.10.2",
+            "tag": "archive/v3.10.2",
+            "upstream_commit": "fce5e2ab2b4526565b6c16419748a666163df673",
+            "archive_commit": "624d68bf9b1192c502433d27eac33e4600f0b583",
+            "released": "2026-12-10T09:12:45+00:00",
+            "archived": "2026-12-11",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "project1537-flarumbs",
