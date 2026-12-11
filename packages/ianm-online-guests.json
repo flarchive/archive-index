@@ -50,6 +50,18 @@
             "flarum": "^2.0.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "2.0.1",
+            "tag": "archive/v2.0.1",
+            "upstream_commit": "96055691f6d6b9f3022cd647481466d4cb97091e",
+            "archive_commit": "40a9a9e430a64ff2cc21c67b5dd2347ec1a3eabd",
+            "released": "2026-12-11T12:15:34+00:00",
+            "archived": "2026-12-11",
+            "license": "MIT",
+            "flarum": "^2.0.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "imorland-flarum-ext-online-guests-widget",
