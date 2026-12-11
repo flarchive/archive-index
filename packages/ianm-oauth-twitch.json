@@ -26,6 +26,18 @@
             "flarum": "^1.2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "2.0.0",
+            "tag": "archive/v2.0.0",
+            "upstream_commit": "ecaf37eec1d1ac7b5b54badfdd03052af2e79d95",
+            "archive_commit": "32f056a70aab2d4f80d1d8787fe7823d04e9aa39",
+            "released": "2026-12-11T08:44:48+00:00",
+            "archived": "2026-12-11",
+            "license": "MIT",
+            "flarum": "^2.0.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "imorland-flarum-ext-oauth-twitch",
