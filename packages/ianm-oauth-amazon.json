@@ -38,6 +38,18 @@
             "flarum": "^1.2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "2.0.0",
+            "tag": "archive/v2.0.0",
+            "upstream_commit": "b28c6ca1cb338788bc01cf0f72f5f6e71f3b7793",
+            "archive_commit": "517952ad31a04f7f802e6142d1ebb7d55c579480",
+            "released": "2026-12-11T08:26:33+00:00",
+            "archived": "2026-12-11",
+            "license": "MIT",
+            "flarum": "^2.0.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "imorland-flarum-ext-oauth-amazon",
