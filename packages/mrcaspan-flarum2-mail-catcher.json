@@ -55,6 +55,54 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "v1.4.0",
+            "tag": "archive/v1.4.0",
+            "upstream_commit": "45b7c8e915f9223abd0eb6a22c0f13e3d0c5dc45",
+            "archive_commit": "7649e30b196d76a1fb0959061773a069f83bd456",
+            "released": "2026-12-11T21:31:32+00:00",
+            "archived": "2026-12-11",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
+        },
+        {
+            "version": "v1.5.0",
+            "tag": "archive/v1.5.0",
+            "upstream_commit": "9b2f1f7d93393790bdfb63386ce5c9c2a94f819a",
+            "archive_commit": "a09904041c6b5c7f183bc28568d6be30e1439fe9",
+            "released": "2026-12-11T21:37:25+00:00",
+            "archived": "2026-12-11",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
+        },
+        {
+            "version": "v1.5.1",
+            "tag": "archive/v1.5.1",
+            "upstream_commit": "55582f37a22ef4f00fa63685bab8483e3e528584",
+            "archive_commit": "73ecd03cbe77d8b06d0d0ed825dd24b7543eb73b",
+            "released": "2026-12-11T21:40:08+00:00",
+            "archived": "2026-12-11",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
+        },
+        {
+            "version": "v1.5.2",
+            "tag": "archive/v1.5.2",
+            "upstream_commit": "538c2534f31e0fb4ed850aebdd5d5efd5a036b6b",
+            "archive_commit": "5cd9df7049462a175d9b9b0fd064962fb3b10ecb",
+            "released": "2026-12-11T21:42:11+00:00",
+            "archived": "2026-12-11",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ]
 }
