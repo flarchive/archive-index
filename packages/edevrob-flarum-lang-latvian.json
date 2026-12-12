@@ -134,6 +134,18 @@
             "flarum": "^1.3",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "2.0.3",
+            "tag": "archive/v2.0.3",
+            "upstream_commit": "18df16b9708395669b4a6e362ccc4af6982b4d18",
+            "archive_commit": "cc817a0327391f886837dc8b9e5cf4f4abac5314",
+            "released": "2026-12-12T20:12:04+00:00",
+            "archived": "2026-12-12",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "flarum-lang-latvian",

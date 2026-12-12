@@ -146,6 +146,18 @@
             "flarum": "^1.4",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "2.0.3",
+            "tag": "archive/v2.0.3",
+            "upstream_commit": "3528ffb4682e0488364df83b279a4a6c3fc8d8ec",
+            "archive_commit": "5b8ea3643f191eb71bbaf7dfd27d03b4133a41a1",
+            "released": "2026-12-12T20:13:08+00:00",
+            "archived": "2026-12-12",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "flarum-lang-romanian",
