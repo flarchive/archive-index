@@ -1,13 +1,86 @@
 {
     "package": "tohsakarat/fancybox-plus",
-    "upstream": "",
+    "upstream": "https://github.com/tohsakarat/fancybox-plus",
     "packagistUrl": "https://packagist.org/packages/tohsakarat/fancybox-plus",
     "archive_status": "dev_only",
     "archive_notice": "No tagged releases published on Packagist (development branch only). Code archiving requires tagged releases.",
-    "versions": [],
+    "versions": [
+        {
+            "version": "1.0.0",
+            "tag": "archive/v1.0.0",
+            "upstream_commit": "4a7c6ab7a6ce38614cae1bf39246344023166eef",
+            "archive_commit": "8349ab80de8e068333326ee522ce820e686712cd",
+            "released": "2023-05-30T09:23:02+00:00",
+            "archived": "2026-12-12",
+            "license": "MIT",
+            "flarum": "^1.2.0",
+            "source": "archived",
+            "status": "ok"
+        },
+        {
+            "version": "1.0.1",
+            "tag": "archive/v1.0.1",
+            "upstream_commit": "f600d2439604254ff86fa4354218683aa46591cb",
+            "archive_commit": "0a91343881caff18871f3a27d6d684dd1a0af710",
+            "released": "2023-05-30T09:32:10+00:00",
+            "archived": "2026-12-12",
+            "license": "MIT",
+            "flarum": "^1.2.0",
+            "source": "archived",
+            "status": "ok"
+        },
+        {
+            "version": "1.0.2",
+            "tag": "archive/v1.0.2",
+            "upstream_commit": "ebd642d65ab9100af450016ec77e9f2515d9ecce",
+            "archive_commit": "8298fec6d7b9aa4c86207ae47d63dd090979435a",
+            "released": "2023-06-06T18:39:33+00:00",
+            "archived": "2026-12-12",
+            "license": "MIT",
+            "flarum": "^1.2.0",
+            "source": "archived",
+            "status": "ok"
+        },
+        {
+            "version": "1.0.21",
+            "tag": "archive/v1.0.21",
+            "upstream_commit": "4fcff59a60a02e2ff286eba101a0b860c8f46fe5",
+            "archive_commit": "250e936546793e63425043ed7ea4dc0a0f749829",
+            "released": "2023-06-06T18:50:58+00:00",
+            "archived": "2026-12-12",
+            "license": "MIT",
+            "flarum": "^1.2.0",
+            "source": "archived",
+            "status": "ok"
+        },
+        {
+            "version": "1.0.3",
+            "tag": "archive/v1.0.3",
+            "upstream_commit": "20ae8f0d88e61601976777ad183d05506d523a74",
+            "archive_commit": "0a154f2c091b9bf7bc799c8be8602476f14a5a53",
+            "released": "2023-10-22T15:06:06+00:00",
+            "archived": "2026-12-12",
+            "license": "MIT",
+            "flarum": "^1.2.0",
+            "source": "archived",
+            "status": "ok"
+        },
+        {
+            "version": "1.0.4",
+            "tag": "archive/v1.0.4",
+            "upstream_commit": "81b89d4daaaa2c572ff2b95d857f80003d0e9e4c",
+            "archive_commit": "c868efce9525b9d2b10cd9dea8339d93afaf3ab1",
+            "released": "2024-05-15T16:30:49+00:00",
+            "archived": "2026-12-12",
+            "license": "MIT",
+            "flarum": "^1.2.0",
+            "source": "archived",
+            "status": "ok"
+        }
+    ],
     "archive_repo": "tohsakarat-fancybox-plus",
     "archive_repo_url": "https://github.com/flarchive/tohsakarat-fancybox-plus",
     "is_fork": false,
     "fork_parent": null,
-    "abandoned": "1"
+    "abandoned": "true"
 }
