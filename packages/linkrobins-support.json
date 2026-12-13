@@ -482,6 +482,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "v1.15.1",
+            "tag": "archive/v1.15.1",
+            "upstream_commit": "df104921d20e8d3747934e8452d844655d0bb6ff",
+            "archive_commit": "b6d09138c53da79acc356f4f60fb39181ce10281",
+            "released": "2026-12-13T20:35:22+00:00",
+            "archived": "2026-12-13",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "linkrobins-support",
