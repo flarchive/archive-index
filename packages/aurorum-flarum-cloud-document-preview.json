@@ -1,0 +1,48 @@
+{
+    "package": "aurorum/flarum-cloud-document-preview",
+    "upstream": "https://github.com/Aurorum-Studio/flarum-cloud-document-preview",
+    "archive_repo": "aurorum-studio-flarum-cloud-document-preview",
+    "archive_repo_url": "https://github.com/flarchive/aurorum-studio-flarum-cloud-document-preview",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null,
+    "packagistUrl": "https://packagist.org/packages/aurorum/flarum-cloud-document-preview",
+    "versions": [
+        {
+            "version": "v0.1.0",
+            "tag": "archive/v0.1.0",
+            "upstream_commit": "45c53737480ad25d08bcf374636e2a68c4e6f237",
+            "archive_commit": "0b0263042da911c769c2708dd8a24190ebf580fc",
+            "released": "2026-12-09T19:04:15+00:00",
+            "archived": "2026-12-13",
+            "license": "MIT",
+            "flarum": "^2.0.2",
+            "source": "archived",
+            "status": "ok"
+        },
+        {
+            "version": "v0.1.2",
+            "tag": "archive/v0.1.2",
+            "upstream_commit": "ce51dfff62c425933937b9ff109684fdc0413c51",
+            "archive_commit": "0509ee91e1ff0ee5639bd3e926011f058eb520a0",
+            "released": "2026-12-13T04:42:58+00:00",
+            "archived": "2026-12-13",
+            "license": "MIT",
+            "flarum": "^2.0.2",
+            "source": "archived",
+            "status": "ok"
+        },
+        {
+            "version": "v0.1.3",
+            "tag": "archive/v0.1.3",
+            "upstream_commit": "7d3db0410503b0366896506dbb35f75569cc781f",
+            "archive_commit": "b0abb8345f8c6cecccc09e5522954b034a39ca0f",
+            "released": "2026-12-13T09:08:57+00:00",
+            "archived": "2026-12-13",
+            "license": "MIT",
+            "flarum": "^2.0.2",
+            "source": "archived",
+            "status": "ok"
+        }
+    ]
+}
