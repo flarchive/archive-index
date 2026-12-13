@@ -266,6 +266,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "v1.6.2",
+            "tag": "archive/v1.6.2",
+            "upstream_commit": "a5778d55a72a5fcb330c0268e4a25c21152b79e5",
+            "archive_commit": "dfd6c48b702df1bce64accf634b1dae1f48c3c95",
+            "released": "2026-12-13T03:26:29+00:00",
+            "archived": "2026-12-13",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ernestdefoe-depot",
