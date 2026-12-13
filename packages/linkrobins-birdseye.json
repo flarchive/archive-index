@@ -362,6 +362,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "v2.8.0",
+            "tag": "archive/v2.8.0",
+            "upstream_commit": "1b9dc34b0ab88533aacc21378d72b764cb23be80",
+            "archive_commit": "18c9b16becadefa9972bceff601e09ef19d3b3bc",
+            "released": "2026-12-13T18:32:04+00:00",
+            "archived": "2026-12-13",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "linkrobins-birdseye",
