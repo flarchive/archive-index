@@ -1,0 +1,24 @@
+{
+    "package": "ernestdefoe/redline",
+    "upstream": "https://github.com/ernestdefoe/redline",
+    "archive_repo": "ernestdefoe-redline",
+    "archive_repo_url": "https://github.com/flarchive/ernestdefoe-redline",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null,
+    "packagistUrl": "https://packagist.org/packages/ernestdefoe/redline",
+    "versions": [
+        {
+            "version": "1.0.0",
+            "tag": "archive/v1.0.0",
+            "upstream_commit": "de9b155db90a06776b8d584ec2565078802f72d0",
+            "archive_commit": "a8aed59297fd452db85b180667af69c3422285c1",
+            "released": "2026-12-13T01:54:34+00:00",
+            "archived": "2026-12-13",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
+        }
+    ]
+}
