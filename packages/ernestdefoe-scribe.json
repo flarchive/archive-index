@@ -410,6 +410,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "1.6.6",
+            "tag": "archive/v1.6.6",
+            "upstream_commit": "c022a7cc69f1b60312e714fe16662f2cec140031",
+            "archive_commit": "03be42262e3ae5eb0f248845d655ea3d9be6960a",
+            "released": "2026-12-13T01:35:09+00:00",
+            "archived": "2026-12-13",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ernestdefoe-scribe",
