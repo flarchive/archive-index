@@ -1,0 +1,24 @@
+{
+    "package": "ernestdefoe/wintertide",
+    "upstream": "https://github.com/ernestdefoe/wintertide",
+    "archive_repo": "ernestdefoe-wintertide",
+    "archive_repo_url": "https://github.com/flarchive/ernestdefoe-wintertide",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null,
+    "packagistUrl": "https://packagist.org/packages/ernestdefoe/wintertide",
+    "versions": [
+        {
+            "version": "1.0.0",
+            "tag": "archive/v1.0.0",
+            "upstream_commit": "f09ebab2939a5d7de3dfaa668672fbc6db157687",
+            "archive_commit": "b2ab3448e16bf42c61a56a359ae5b44a93217d2d",
+            "released": "2026-12-13T01:55:19+00:00",
+            "archived": "2026-12-13",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
+        }
+    ]
+}
