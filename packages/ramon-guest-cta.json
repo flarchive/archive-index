@@ -62,6 +62,18 @@
             "flarum": "^2.0.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "2.0.4",
+            "tag": "archive/v2.0.4",
+            "upstream_commit": "ecd61e571f9069d86c8d3decbafc3976500e7a22",
+            "archive_commit": "bf04b62ceceea66ebe6491c1fc3effdafd9ab8c6",
+            "released": "2026-12-13T23:24:57+00:00",
+            "archived": "2026-12-13",
+            "license": "MIT",
+            "flarum": "^2.0.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ram0ng1-guest-cta",
