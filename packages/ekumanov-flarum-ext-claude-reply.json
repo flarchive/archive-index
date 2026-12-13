@@ -206,6 +206,30 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "v1.6.1",
+            "tag": "archive/v1.6.1",
+            "upstream_commit": "96532c61b11128a315e130138926159bb5e19d0d",
+            "archive_commit": "382496db10dd2007253ac5009e101510a2204cc2",
+            "released": "2026-12-13T16:18:47+00:00",
+            "archived": "2026-12-13",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
+        },
+        {
+            "version": "v1.6.2",
+            "tag": "archive/v1.6.2",
+            "upstream_commit": "433a0119240ae727da1e6396395c95523ef056f3",
+            "archive_commit": "10e77950a437035deed4481d29c02c2c7bd37fef",
+            "released": "2026-12-13T16:20:55+00:00",
+            "archived": "2026-12-13",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ekumanov-flarum-ext-claude-reply",
