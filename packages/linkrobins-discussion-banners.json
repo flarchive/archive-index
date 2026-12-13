@@ -134,6 +134,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "v2.2.1",
+            "tag": "archive/v2.2.1",
+            "upstream_commit": "62c5403472a189eb2267ff85cf9287b87550b35b",
+            "archive_commit": "96362901c95fdc26d39813bcf62178cccee06fd5",
+            "released": "2026-12-13T21:52:55+00:00",
+            "archived": "2026-12-13",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "linkrobins-flarum-discussion-banners",
