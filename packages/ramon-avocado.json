@@ -734,6 +734,18 @@
             "flarum": "^2.0.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "v2.2.17",
+            "tag": "archive/v2.2.17",
+            "upstream_commit": "acfb6a7d81592a21022216eaa33dce5b5d7f016a",
+            "archive_commit": "ce418b8ccb967ccae43741f10f191374446b6a20",
+            "released": "2026-12-14T22:35:20+00:00",
+            "archived": "2026-12-14",
+            "license": "MIT",
+            "flarum": "^2.0.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ram0ng1-avocado",
