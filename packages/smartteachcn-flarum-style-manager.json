@@ -1,0 +1,24 @@
+{
+    "package": "smartteachcn/flarum-style-manager",
+    "upstream": "https://github.com/SmartTeachCN/flarum-style-manager",
+    "archive_repo": "smartteachcn-flarum-style-manager",
+    "archive_repo_url": "https://github.com/flarchive/smartteachcn-flarum-style-manager",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null,
+    "packagistUrl": "https://packagist.org/packages/smartteachcn/flarum-style-manager",
+    "versions": [
+        {
+            "version": "v0.1.0",
+            "tag": "archive/v0.1.0",
+            "upstream_commit": "3cc784494779940ee6b456b9ecc7a108e14247bf",
+            "archive_commit": "a075f5fb8c184476bb56c0e5c6e68c377f3c0104",
+            "released": "2026-12-14T08:34:09+00:00",
+            "archived": "2026-12-14",
+            "license": "MIT",
+            "flarum": "^1.8.0",
+            "source": "archived",
+            "status": "ok"
+        }
+    ]
+}
