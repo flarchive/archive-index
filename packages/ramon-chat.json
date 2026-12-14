@@ -470,6 +470,18 @@
             "flarum": "^2.0.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "v0.5.1",
+            "tag": "archive/v0.5.1",
+            "upstream_commit": "381bdf44e9f4e5b984f2ad63ec998f5c70451cb1",
+            "archive_commit": "dd17925ed0181683db09b52edef071eb05edab75",
+            "released": "2026-12-13T23:47:48+00:00",
+            "archived": "2026-12-14",
+            "license": "MIT",
+            "flarum": "^2.0.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ram0ng1-chat",
