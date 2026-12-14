@@ -1,0 +1,24 @@
+{
+    "package": "ekumanov/flarum-ext-grouped-notifications",
+    "upstream": "https://github.com/ekumanov/flarum-ext-grouped-notifications",
+    "archive_repo": "ekumanov-flarum-ext-grouped-notifications",
+    "archive_repo_url": "https://github.com/flarchive/ekumanov-flarum-ext-grouped-notifications",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null,
+    "packagistUrl": "https://packagist.org/packages/ekumanov/flarum-ext-grouped-notifications",
+    "versions": [
+        {
+            "version": "v1.0.0",
+            "tag": "archive/v1.0.0",
+            "upstream_commit": "4986fb7ba9ae3f09abf9da20e2e8c3d7a097ae4e",
+            "archive_commit": "51e2ac3ba2bf66aa77bf4fc4e1965911fbf4fdd2",
+            "released": "2026-12-14T15:08:23+00:00",
+            "archived": "2026-12-14",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
+        }
+    ]
+}

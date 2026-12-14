@@ -1,0 +1,24 @@
+{
+    "package": "ekumanov/flarum-ext-menu-dot",
+    "upstream": "https://github.com/ekumanov/flarum-ext-menu-dot",
+    "archive_repo": "ekumanov-flarum-ext-menu-dot",
+    "archive_repo_url": "https://github.com/flarchive/ekumanov-flarum-ext-menu-dot",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null,
+    "packagistUrl": "https://packagist.org/packages/ekumanov/flarum-ext-menu-dot",
+    "versions": [
+        {
+            "version": "v1.0.0",
+            "tag": "archive/v1.0.0",
+            "upstream_commit": "e7538c3d9caaa9ce6c056e6d8b99f03c262b4d0a",
+            "archive_commit": "da2e456381e54d84ffd5725fad787f29a3474352",
+            "released": "2026-12-14T15:01:48+00:00",
+            "archived": "2026-12-14",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
+        }
+    ]
+}
