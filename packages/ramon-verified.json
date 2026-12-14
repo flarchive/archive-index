@@ -590,6 +590,18 @@
             "flarum": "^2.0.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "v2.3.0",
+            "tag": "archive/v2.3.0",
+            "upstream_commit": "437d33990063261bb96be187a61253d1bbc21603",
+            "archive_commit": "614b614a40fdcdab38d7828db8669281fdced6e3",
+            "released": "2026-12-14T00:56:30+00:00",
+            "archived": "2026-12-14",
+            "license": "MIT",
+            "flarum": "^2.0.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ram0ng1-verified",
