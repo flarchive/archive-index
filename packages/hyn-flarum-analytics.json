@@ -218,6 +218,66 @@
             "flarum": "^1.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "1.1.0",
+            "tag": "archive/v1.1.0",
+            "upstream_commit": "d5484c204a3a11b890dce3778bb65c468c814a78",
+            "archive_commit": "b1a686d70fd6cd1f3cb75288afee1b89dc1738bd",
+            "released": "2022-08-15T03:38:09+00:00",
+            "archived": "2026-12-15",
+            "license": "MIT",
+            "flarum": "^1.2.0",
+            "source": "archived",
+            "status": "ok"
+        },
+        {
+            "version": "2.0.0",
+            "tag": "archive/v2.0.0",
+            "upstream_commit": "60f617b6cb1ca831fe93c0e97594d8a85e5e5767",
+            "archive_commit": "562d37b0da574f43fa885274a725c9bce8a0e66e",
+            "released": "2026-10-03T07:38:26+00:00",
+            "archived": "2026-12-15",
+            "license": "MIT",
+            "flarum": "^2.0.0",
+            "source": "archived",
+            "status": "ok"
+        },
+        {
+            "version": "2.0.0-beta.1",
+            "tag": "archive/v2.0.0-beta.1",
+            "upstream_commit": "6aee6eb53edbea17aba34331b2a2d26dcfac7bca",
+            "archive_commit": "51f9a5da093fe743f94f3b68b65ee03c13448a61",
+            "released": "2025-10-19T07:10:08+00:00",
+            "archived": "2026-12-15",
+            "license": "MIT",
+            "flarum": "^2.0.0-beta",
+            "source": "archived",
+            "status": "ok"
+        },
+        {
+            "version": "2.0.0-beta.2",
+            "tag": "archive/v2.0.0-beta.2",
+            "upstream_commit": "0cd4a8bf0fbd2265b681c0c24c05924fe10de6a9",
+            "archive_commit": "c4bd697f36d4917e5e967688aea694da679e4565",
+            "released": "2026-08-27T20:14:06+00:00",
+            "archived": "2026-12-15",
+            "license": "MIT",
+            "flarum": "^2.0.0",
+            "source": "archived",
+            "status": "ok"
+        },
+        {
+            "version": "2.0.1",
+            "tag": "archive/v2.0.1",
+            "upstream_commit": "ec577ba29cbdcd0d3f3be302a6b84701cb125a8d",
+            "archive_commit": "bbfa9a0622cb3265673961787a7192b2c3beb6e6",
+            "released": "2026-10-23T10:42:58+00:00",
+            "archived": "2026-12-15",
+            "license": "MIT",
+            "flarum": "^2.0.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "friendsofflarum-analytics",
