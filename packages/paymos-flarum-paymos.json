@@ -1,0 +1,24 @@
+{
+    "package": "paymos/flarum-paymos",
+    "upstream": "https://github.com/Paymos-labs/flarum-paymos",
+    "archive_repo": "paymos-labs-flarum-paymos",
+    "archive_repo_url": "https://github.com/flarchive/paymos-labs-flarum-paymos",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null,
+    "packagistUrl": "https://packagist.org/packages/paymos/flarum-paymos",
+    "versions": [
+        {
+            "version": "v1.0.0",
+            "tag": "archive/v1.0.0",
+            "upstream_commit": "8ce8150399bc9ad83cb3c93dff87f08f340abf04",
+            "archive_commit": "68456a7bc4e5dc765663424394172171a43d6825",
+            "released": "2026-12-15T23:08:53+00:00",
+            "archived": "2026-12-15",
+            "license": "MIT",
+            "flarum": "^1.8",
+            "source": "archived",
+            "status": "ok"
+        }
+    ]
+}
