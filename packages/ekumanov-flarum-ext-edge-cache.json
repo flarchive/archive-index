@@ -134,6 +134,18 @@
             "flarum": "^2.0.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "v0.5.6",
+            "tag": "archive/v0.5.6",
+            "upstream_commit": "2626b3e10030220f6504585561df3a4d89062550",
+            "archive_commit": "c5ce93ed52dd3d4e808223fbde4bacb2b1288aa9",
+            "released": "2026-12-15T20:19:46+00:00",
+            "archived": "2026-12-15",
+            "license": "MIT",
+            "flarum": "^2.0.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ekumanov-flarum-ext-edge-cache",
