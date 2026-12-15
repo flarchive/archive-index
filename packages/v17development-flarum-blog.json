@@ -518,6 +518,30 @@
             "flarum": "^2.1.0-beta.1",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "1.0.3",
+            "tag": "archive/v1.0.3",
+            "upstream_commit": "4398e7ca9820b92beaef161eab4d57b1696b50ab",
+            "archive_commit": "a67e9608ceb65b991f713256f52756c925396cde",
+            "released": "2026-12-15T11:42:58+00:00",
+            "archived": "2026-12-15",
+            "license": "MIT",
+            "flarum": "^1.8.0",
+            "source": "archived",
+            "status": "ok"
+        },
+        {
+            "version": "2.1.1",
+            "tag": "archive/v2.1.1",
+            "upstream_commit": "6bae17ca62b1f58cbe7b33510f68519595a36304",
+            "archive_commit": "4610e3390e24022f7e5e57502cd944ecaf29dde0",
+            "released": "2026-12-15T11:42:43+00:00",
+            "archived": "2026-12-15",
+            "license": "MIT",
+            "flarum": "^2.1.0-beta.1",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "friendsofflarum-blog",
