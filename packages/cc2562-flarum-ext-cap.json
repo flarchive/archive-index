@@ -1,0 +1,24 @@
+{
+    "package": "cc2562/flarum-ext-cap",
+    "upstream": "https://github.com/cc2562/flarum-ext-cap",
+    "archive_repo": "cc2562-flarum-ext-cap",
+    "archive_repo_url": "https://github.com/flarchive/cc2562-flarum-ext-cap",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null,
+    "packagistUrl": "https://packagist.org/packages/cc2562/flarum-ext-cap",
+    "versions": [
+        {
+            "version": "v1.0.0",
+            "tag": "archive/v1.0.0",
+            "upstream_commit": "fe53ff8caaefdca20c37cae6e0a2244c1a3e9f19",
+            "archive_commit": "5f25faea1f91cc6839b24f880ac214e7c60d4083",
+            "released": "2026-12-15T12:02:19+00:00",
+            "archived": "2026-12-15",
+            "license": "MIT",
+            "flarum": "^2.0.0",
+            "source": "archived",
+            "status": "ok"
+        }
+    ]
+}
