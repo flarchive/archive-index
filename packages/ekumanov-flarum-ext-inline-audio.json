@@ -422,6 +422,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "v2.10.5",
+            "tag": "archive/v2.10.5",
+            "upstream_commit": "bca81b459eee0e3ac3bf888a29eb71e972297c2e",
+            "archive_commit": "8da147925d946679cc1d1e0e7c3da345f906fd33",
+            "released": "2026-12-15T20:47:11+00:00",
+            "archived": "2026-12-15",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ekumanov-flarum-ext-inline-audio",
