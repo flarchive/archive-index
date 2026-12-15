@@ -1,6 +1,6 @@
 {
     "package": "flagrow/flarum-ext-split",
-    "upstream": "https://github.com/flagrow/split",
+    "upstream": "https://github.com/FriendsOfFlarum/split",
     "packagistUrl": "https://packagist.org/packages/flagrow/flarum-ext-split",
     "versions": [
         {
@@ -182,10 +182,106 @@
             "flarum": "^1.0.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "1.1.0",
+            "tag": "archive/v1.1.0",
+            "upstream_commit": "efc5a3b9ca47643d64cd7dfb6033a01adbef2340",
+            "archive_commit": "7cd7592dcc7b2d8662d195aa5e3608389fa5b82c",
+            "released": "2022-07-01T11:09:44+00:00",
+            "archived": "2026-12-15",
+            "license": "MIT",
+            "flarum": "^1.2.0",
+            "source": "archived",
+            "status": "ok"
+        },
+        {
+            "version": "1.1.1",
+            "tag": "archive/v1.1.1",
+            "upstream_commit": "7a35a2924ed618160ea74b3972ccaa8a3e1f7ac0",
+            "archive_commit": "d898ceb8955ddb472b3c7668960f03b62eae577f",
+            "released": "2023-11-12T10:15:32+00:00",
+            "archived": "2026-12-15",
+            "license": "MIT",
+            "flarum": "^1.2.0",
+            "source": "archived",
+            "status": "ok"
+        },
+        {
+            "version": "2.0.0",
+            "tag": "archive/v2.0.0",
+            "upstream_commit": "dcd9bacd13785696260d426c6dfbf5c84d8f5123",
+            "archive_commit": "8c35e3a69fea308efd5db60aeb348e45a9737269",
+            "released": "2026-10-17T15:23:53+00:00",
+            "archived": "2026-12-15",
+            "license": "MIT",
+            "flarum": "^2.0.0",
+            "source": "archived",
+            "status": "ok"
+        },
+        {
+            "version": "2.0.0-beta.1",
+            "tag": "archive/v2.0.0-beta.1",
+            "upstream_commit": "84c7b8fe99f4a29af9e6e10a20ca4e80ff2f759a",
+            "archive_commit": "3b03f476cedd54e6a9cf87e41cc818bcc477da22",
+            "released": "2025-10-16T16:14:15+00:00",
+            "archived": "2026-12-15",
+            "license": "MIT",
+            "flarum": "^2.0.0-beta",
+            "source": "archived",
+            "status": "ok"
+        },
+        {
+            "version": "2.0.0-beta.2",
+            "tag": "archive/v2.0.0-beta.2",
+            "upstream_commit": "52aa77aa15165385bc26e724c44e5522f52c0386",
+            "archive_commit": "3c99c994ad1e6590c78e00d1cc04dbdcca317433",
+            "released": "2026-01-03T09:44:28+00:00",
+            "archived": "2026-12-15",
+            "license": "MIT",
+            "flarum": "^2.0.0",
+            "source": "archived",
+            "status": "ok"
+        },
+        {
+            "version": "2.0.0-beta.3",
+            "tag": "archive/v2.0.0-beta.3",
+            "upstream_commit": "3de08cbe3c288c8eaedd43860aa908a0e72fe47f",
+            "archive_commit": "1af3b758d3a9d6420cae9c4ccc40ac9b1a1c4a9c",
+            "released": "2026-01-03T10:18:04+00:00",
+            "archived": "2026-12-15",
+            "license": "MIT",
+            "flarum": "^2.0.0",
+            "source": "archived",
+            "status": "ok"
+        },
+        {
+            "version": "2.0.0-beta.4",
+            "tag": "archive/v2.0.0-beta.4",
+            "upstream_commit": "dd0719a2115f647a8f10678e107a5e0a9f91bc38",
+            "archive_commit": "869e45cbec4300f13f3b9beaf945ef706251d8f9",
+            "released": "2026-07-08T15:58:53+00:00",
+            "archived": "2026-12-15",
+            "license": "MIT",
+            "flarum": "^2.0.0",
+            "source": "archived",
+            "status": "ok"
+        },
+        {
+            "version": "2.0.1",
+            "tag": "archive/v2.0.1",
+            "upstream_commit": "ff34d3460b5566f05132a224cb9fed45ae049cac",
+            "archive_commit": "e4c3751b10d4974c44e6c009236f20fd438d5f14",
+            "released": "2026-10-23T08:49:08+00:00",
+            "archived": "2026-12-15",
+            "license": "MIT",
+            "flarum": "^2.0.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
-    "archive_repo": "flagrow-split",
-    "archive_repo_url": "https://github.com/flarchive/flagrow-split",
+    "archive_repo": "friendsofflarum-split",
+    "archive_repo_url": "https://github.com/flarchive/friendsofflarum-split",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": "flagrow/split"
