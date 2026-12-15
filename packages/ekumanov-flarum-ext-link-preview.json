@@ -218,6 +218,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "v1.11.3",
+            "tag": "archive/v1.11.3",
+            "upstream_commit": "15e2834ccf842572002f631bda9cb5ab998c97f5",
+            "archive_commit": "55fcfa07546977d9a90b57f35257dab2d9d7c891",
+            "released": "2026-12-15T20:35:00+00:00",
+            "archived": "2026-12-15",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ekumanov-flarum-ext-link-preview",
