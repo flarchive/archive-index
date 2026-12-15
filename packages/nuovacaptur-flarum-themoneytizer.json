@@ -1,0 +1,24 @@
+{
+    "package": "nuovacaptur/flarum-themoneytizer",
+    "upstream": "https://github.com/Dom-9494/flarum-themoneytizer",
+    "archive_repo": "dom-9494-flarum-themoneytizer",
+    "archive_repo_url": "https://github.com/flarchive/dom-9494-flarum-themoneytizer",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null,
+    "packagistUrl": "https://packagist.org/packages/nuovacaptur/flarum-themoneytizer",
+    "versions": [
+        {
+            "version": "v1.0.0",
+            "tag": "archive/v1.0.0",
+            "upstream_commit": "c5aec843cceaf01294c4ae47174c7884379898db",
+            "archive_commit": "f41819ae64ce0ee26543ce67624b3c0ea2a300aa",
+            "released": "2026-12-15T08:13:21+00:00",
+            "archived": "2026-12-15",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
+        }
+    ]
+}

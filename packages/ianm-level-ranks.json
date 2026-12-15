@@ -38,6 +38,18 @@
             "flarum": "^1.2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "1.1.2",
+            "tag": "archive/v1.1.2",
+            "upstream_commit": "112c93e745536696961c04517ce3e91242e9ef20",
+            "archive_commit": "0a68df4e2090863d5a2e7b28d0780376825eabb0",
+            "released": "2026-12-11T12:32:43+00:00",
+            "archived": "2026-12-15",
+            "license": "MIT",
+            "flarum": "^1.2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "imorland-level-ranks",
