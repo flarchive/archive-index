@@ -1,0 +1,24 @@
+{
+    "package": "huoxin/money-reward",
+    "upstream": "https://github.com/huoxin233/flarum-ext-money-reward",
+    "archive_repo": "huoxin233-flarum-ext-money-reward",
+    "archive_repo_url": "https://github.com/flarchive/huoxin233-flarum-ext-money-reward",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null,
+    "packagistUrl": "https://packagist.org/packages/huoxin/money-reward",
+    "versions": [
+        {
+            "version": "1.0.0",
+            "tag": "archive/v1.0.0",
+            "upstream_commit": "17c6e80015e20cb009ebc7621888d1bbd2f731c6",
+            "archive_commit": "bed0d0eea8aa50288234e6dced77d5544e381abc",
+            "released": "2026-12-14T15:59:17+00:00",
+            "archived": "2026-12-16",
+            "license": "MIT",
+            "flarum": "^1.2.0",
+            "source": "archived",
+            "status": "ok"
+        }
+    ]
+}
