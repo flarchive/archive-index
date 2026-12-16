@@ -1,12 +1,25 @@
 {
     "package": "ianm/ai-chatterbox",
-    "upstream": "",
+    "upstream": "https://github.com/imorland/flarum-ext-ai-chatterbox",
     "packagistUrl": "https://packagist.org/packages/ianm/ai-chatterbox",
     "archive_status": "dev_only",
     "archive_notice": "No tagged releases published on Packagist (development branch only). Code archiving requires tagged releases.",
-    "versions": [],
-    "archive_repo": "ianm-ai-chatterbox",
-    "archive_repo_url": "https://github.com/flarchive/ianm-ai-chatterbox",
+    "versions": [
+        {
+            "version": "1.0.0",
+            "tag": "archive/v1.0.0",
+            "upstream_commit": "14f4d518f8cf18504525d99f66aa05156472cb8d",
+            "archive_commit": "faa666d8a832ff074a6d3d4d547e6d7f9236af54",
+            "released": "2026-07-01T11:51:55+00:00",
+            "archived": "2026-12-16",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
+        }
+    ],
+    "archive_repo": "imorland-flarum-ext-ai-chatterbox",
+    "archive_repo_url": "https://github.com/flarchive/imorland-flarum-ext-ai-chatterbox",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null
