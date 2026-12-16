@@ -1,6 +1,6 @@
 {
     "package": "flagrow/passport",
-    "upstream": "https://github.com/flagrow/passport",
+    "upstream": "https://github.com/FriendsOfFlarum/passport",
     "packagistUrl": "https://packagist.org/packages/flagrow/passport",
     "versions": [
         {
@@ -26,10 +26,106 @@
             "flarum": "^0.1.0-beta.8",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "0.3.0",
+            "tag": "archive/v0.3.0",
+            "upstream_commit": "e9235d315431010fe6ad679f555f664c81661afa",
+            "archive_commit": "44be3ce7f9c1990706252319e3cd0d7280318e54",
+            "released": "2020-03-23T02:25:26+00:00",
+            "archived": "2026-12-16",
+            "license": "MIT",
+            "flarum": ">=0.1.0-beta.12 <0.1.0-beta.14",
+            "source": "archived",
+            "status": "ok"
+        },
+        {
+            "version": "0.4.0",
+            "tag": "archive/v0.4.0",
+            "upstream_commit": "3dd242c6655ab73fa485c4b43c73e10a1a4803fe",
+            "archive_commit": "8edf2b4e172e7849c0517f8287fc90dd3bd334ce",
+            "released": "2020-11-07T19:05:34+00:00",
+            "archived": "2026-12-16",
+            "license": "MIT",
+            "flarum": "^0.1.0-beta.14",
+            "source": "archived",
+            "status": "ok"
+        },
+        {
+            "version": "0.5.0",
+            "tag": "archive/v0.5.0",
+            "upstream_commit": "1584285c7c77256dee7c025af1df8f50a33a0960",
+            "archive_commit": "c34b509cbadcafd4de10a0e279ca2cc1d06809be",
+            "released": "2020-12-16T10:14:11+00:00",
+            "archived": "2026-12-16",
+            "license": "MIT",
+            "flarum": "^0.1.0-beta.15",
+            "source": "archived",
+            "status": "ok"
+        },
+        {
+            "version": "0.5.1",
+            "tag": "archive/v0.5.1",
+            "upstream_commit": "62667e2ad7bea0ef790530e68e85f0be3b9db71c",
+            "archive_commit": "0dc3175f3a8f6fdf6f9978f3ba090c109c6f0455",
+            "released": "2021-02-24T13:08:01+00:00",
+            "archived": "2026-12-16",
+            "license": "MIT",
+            "flarum": "^0.1.0-beta.15",
+            "source": "archived",
+            "status": "ok"
+        },
+        {
+            "version": "0.6.0",
+            "tag": "archive/v0.6.0",
+            "upstream_commit": "29a809ce08a167a2d1d674c128ef3fde5052c6b3",
+            "archive_commit": "299ccfd8a122cbdc9f08ce8bb3de520381d3e5ca",
+            "released": "2021-04-05T01:22:02+00:00",
+            "archived": "2026-12-16",
+            "license": "MIT",
+            "flarum": "^0.1.0-beta.16",
+            "source": "archived",
+            "status": "ok"
+        },
+        {
+            "version": "1.0.0",
+            "tag": "archive/v1.0.0",
+            "upstream_commit": "d8712f5c32f6f5b932a310c0885af6db47ba4e15",
+            "archive_commit": "456ea17248be928e18c41c21ec350f19996d1b6f",
+            "released": "2021-06-03T15:19:27+00:00",
+            "archived": "2026-12-16",
+            "license": "MIT",
+            "flarum": "^1.0",
+            "source": "archived",
+            "status": "ok"
+        },
+        {
+            "version": "1.1.0",
+            "tag": "archive/v1.1.0",
+            "upstream_commit": "150f64bb61560fc35c29caafe2c8693dd124fc0e",
+            "archive_commit": "a2348c1a0b3afdc3c3e9054f4fc78cecde129eb6",
+            "released": "2023-03-15T12:24:52+00:00",
+            "archived": "2026-12-16",
+            "license": "MIT",
+            "flarum": "^1.2.0",
+            "source": "archived",
+            "status": "ok"
+        },
+        {
+            "version": "1.1.1",
+            "tag": "archive/v1.1.1",
+            "upstream_commit": "ae442f5d1d4f8dcf368ce1a8c0864868c0c83718",
+            "archive_commit": "b968082d706f02c6b53182a131dbdfbf34498cb2",
+            "released": "2023-11-12T12:46:23+00:00",
+            "archived": "2026-12-16",
+            "license": "MIT",
+            "flarum": "^1.2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
-    "archive_repo": "flagrow-passport",
-    "archive_repo_url": "https://github.com/flarchive/flagrow-passport",
+    "archive_repo": "friendsofflarum-passport",
+    "archive_repo_url": "https://github.com/flarchive/friendsofflarum-passport",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": "fof/passport"
