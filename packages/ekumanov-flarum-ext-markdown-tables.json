@@ -62,6 +62,18 @@
             "flarum": "^2.0@beta",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "v1.0.5",
+            "tag": "archive/v1.0.5",
+            "upstream_commit": "a2db8f2b46a19985f7306f0484dd203537c3218c",
+            "archive_commit": "9e44788bdfbba6698e4ffac106f3b06d943c1258",
+            "released": "2026-12-16T08:25:58+00:00",
+            "archived": "2026-12-16",
+            "license": "MIT",
+            "flarum": "^2.0@beta",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ekumanov-flarum-ext-markdown-tables",
