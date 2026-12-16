@@ -14,6 +14,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "v1.0.1",
+            "tag": "archive/v1.0.1",
+            "upstream_commit": "fb119d273452d9a732cc1887412e458eb82eb736",
+            "archive_commit": "0bc41cf339e41b06d493476d7a3c352d81aedcb3",
+            "released": "2026-12-16T08:14:49+00:00",
+            "archived": "2026-12-16",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ekumanov-flarum-ext-spam-alerts",

@@ -62,6 +62,18 @@
             "flarum": "^2.0@beta",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "v1.4.1",
+            "tag": "archive/v1.4.1",
+            "upstream_commit": "dcd486fcac1d5b4ea94cb04c7abda282c884a267",
+            "archive_commit": "509c03106febc5b7d8e9598bd9b2392172e2bb88",
+            "released": "2026-12-16T08:14:15+00:00",
+            "archived": "2026-12-16",
+            "license": "MIT",
+            "flarum": "^2.0@beta",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ekumanov-flarum-ext-auto-promote",
