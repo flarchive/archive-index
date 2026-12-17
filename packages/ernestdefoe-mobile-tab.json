@@ -74,6 +74,30 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "2.1.0",
+            "tag": "archive/v2.1.0",
+            "upstream_commit": "fc41ef52ef1ff06b52b3213566700c3b2fd22bdc",
+            "archive_commit": "0b561425c2e6983388d47caf42c683239920e7ea",
+            "released": "2026-12-17T23:31:09+00:00",
+            "archived": "2026-12-17",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
+        },
+        {
+            "version": "2.1.1",
+            "tag": "archive/v2.1.1",
+            "upstream_commit": "088742471ede3bbc78670d38c40aedf966f40d8a",
+            "archive_commit": "018d36f56e5c52c1e9cd4eb565ce592cd9b286f6",
+            "released": "2026-12-17T23:39:01+00:00",
+            "archived": "2026-12-17",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ernestdefoe-mobiletab",
