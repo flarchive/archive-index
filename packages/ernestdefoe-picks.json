@@ -638,6 +638,18 @@
             "flarum": "^2.0.0-beta.8",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "2.16.8",
+            "tag": "archive/v2.16.8",
+            "upstream_commit": "359599907b4e428c1095334dd78f25032bce98db",
+            "archive_commit": "492dde81ee2533d570579211251c17855a8ff35a",
+            "released": "2026-12-17T12:19:30+00:00",
+            "archived": "2026-12-17",
+            "license": "MIT",
+            "flarum": "^2.0.0-beta.8",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ernestdefoe-picks",
