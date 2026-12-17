@@ -1,0 +1,24 @@
+{
+    "package": "ernestdefoe/quote-to-message",
+    "upstream": "https://github.com/ernestdefoe/quote-to-message",
+    "archive_repo": "ernestdefoe-quote-to-message",
+    "archive_repo_url": "https://github.com/flarchive/ernestdefoe-quote-to-message",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null,
+    "packagistUrl": "https://packagist.org/packages/ernestdefoe/quote-to-message",
+    "versions": [
+        {
+            "version": "1.0.0",
+            "tag": "archive/v1.0.0",
+            "upstream_commit": "992382b9b73da56f3405da09901acfc8fc9de6d6",
+            "archive_commit": "acab6284b25df6471d0650ab69b2ea1af1b7fa72",
+            "released": "2026-12-17T15:53:53+00:00",
+            "archived": "2026-12-17",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
+        }
+    ]
+}
