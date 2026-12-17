@@ -1670,6 +1670,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "v2.11.1",
+            "tag": "archive/v2.11.1",
+            "upstream_commit": "f6b4029d3e9c4bf6f9822e697ca4b63c5b301d3e",
+            "archive_commit": "67dcf0b8bd63ef884535320883e2d3a2f428c0c8",
+            "released": "2026-12-17T14:28:45+00:00",
+            "archived": "2026-12-17",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ernestdefoe-social-groups",
