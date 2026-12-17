@@ -1,0 +1,24 @@
+{
+    "package": "ernestdefoe/hot-seat",
+    "upstream": "https://github.com/ernestdefoe/hot-seat",
+    "archive_repo": "ernestdefoe-hot-seat",
+    "archive_repo_url": "https://github.com/flarchive/ernestdefoe-hot-seat",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null,
+    "packagistUrl": "https://packagist.org/packages/ernestdefoe/hot-seat",
+    "versions": [
+        {
+            "version": "1.0.0",
+            "tag": "archive/v1.0.0",
+            "upstream_commit": "4e54cb3a383406a700e970291347843147a26cca",
+            "archive_commit": "c54794a42cdd838c78734d75e9b5a4c84eadf18d",
+            "released": "2026-12-17T16:52:04+00:00",
+            "archived": "2026-12-17",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
+        }
+    ]
+}
