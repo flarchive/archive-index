@@ -638,6 +638,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "2.3.18",
+            "tag": "archive/v2.3.18",
+            "upstream_commit": "6cc7b6b0cd0c7e26255a42a0fbb0b8522487243d",
+            "archive_commit": "ee57ac178971f105abc9a309e1419ba5dec7473e",
+            "released": "2026-12-17T12:04:39+00:00",
+            "archived": "2026-12-17",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ernestdefoe-gridiron-nation",
