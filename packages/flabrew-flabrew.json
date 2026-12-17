@@ -1,6 +1,6 @@
 {
     "package": "flabrew/flabrew",
-    "upstream": "https://github.com/icecore2/Flarum-hebrew",
+    "upstream": "https://github.com/flarum-lang/hebrew",
     "packagistUrl": "https://packagist.org/packages/flabrew/flabrew",
     "versions": [
         {
@@ -278,10 +278,130 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "2.7.3",
+            "tag": "archive/v2.7.3",
+            "upstream_commit": "0ca5a3fd38032c53cdbc243f73350f794506cfc9",
+            "archive_commit": "6c56c9a68b0f9ffa923dce8ddfbf7313c8a8700c",
+            "released": "2026-11-16T01:39:16+00:00",
+            "archived": "2026-12-17",
+            "license": "MIT",
+            "flarum": "^1.3",
+            "source": "archived",
+            "status": "ok"
+        },
+        {
+            "version": "3.0.10",
+            "tag": "archive/v3.0.10",
+            "upstream_commit": "7d7b490b9f0af0c786c498667c4d02e749dbae01",
+            "archive_commit": "80fc5321f3a7d9797a1f5f7e475a187baf2e8a13",
+            "released": "2026-12-06T20:35:38+00:00",
+            "archived": "2026-12-17",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
+        },
+        {
+            "version": "3.0.11",
+            "tag": "archive/v3.0.11",
+            "upstream_commit": "cb92fe046db1ee8ee6ab714f2a99284577671874",
+            "archive_commit": "32bd3f4de1167aa4277fd92734d3189b518f0c9a",
+            "released": "2026-12-12T18:29:35+00:00",
+            "archived": "2026-12-17",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
+        },
+        {
+            "version": "3.0.12",
+            "tag": "archive/v3.0.12",
+            "upstream_commit": "3352a275d008dae3d61dea7adda56d9d7cdb61bd",
+            "archive_commit": "cfa16637aa7bb5574f0b599dc08815d607508f98",
+            "released": "2026-12-14T18:35:56+00:00",
+            "archived": "2026-12-17",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
+        },
+        {
+            "version": "3.0.13",
+            "tag": "archive/v3.0.13",
+            "upstream_commit": "3e699afe3c650014b383e487859b10b65f57e688",
+            "archive_commit": "cd8b35aca2f718039b948a304acdacfd3c5b3542",
+            "released": "2026-12-15T22:09:21+00:00",
+            "archived": "2026-12-17",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
+        },
+        {
+            "version": "3.0.5",
+            "tag": "archive/v3.0.5",
+            "upstream_commit": "d5f18e01bbb68e517cbcdfe800e76a94ca6cd2a0",
+            "archive_commit": "fe5e4be921fe0ea206494061e8e9739c50759b6f",
+            "released": "2026-11-16T01:38:56+00:00",
+            "archived": "2026-12-17",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
+        },
+        {
+            "version": "3.0.6",
+            "tag": "archive/v3.0.6",
+            "upstream_commit": "4a8fe124d4e3a3542fae6c61b0f0f25c5784a93f",
+            "archive_commit": "f6cad0a83a610ed8ef6c96871656c3daf7105bd2",
+            "released": "2026-11-24T14:56:05+00:00",
+            "archived": "2026-12-17",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
+        },
+        {
+            "version": "3.0.7",
+            "tag": "archive/v3.0.7",
+            "upstream_commit": "d1150367320b7d3118cf2393d869338e42cb0a28",
+            "archive_commit": "ea5fbe7f9e7c4fb8c6698f010eaed37dd2c415fc",
+            "released": "2026-12-04T12:27:30+00:00",
+            "archived": "2026-12-17",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
+        },
+        {
+            "version": "3.0.8",
+            "tag": "archive/v3.0.8",
+            "upstream_commit": "4489ee3cc4598ce6c5cc9849a7fe466e17e9091d",
+            "archive_commit": "dccdf6f737418411cd04a0706ef189ded6b46489",
+            "released": "2026-12-04T19:15:25+00:00",
+            "archived": "2026-12-17",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
+        },
+        {
+            "version": "3.0.9",
+            "tag": "archive/v3.0.9",
+            "upstream_commit": "dd4aa3941416e69670812f7e21562e6174df2852",
+            "archive_commit": "cea465dfed03bf5fba4f7f6cf20a1614d6bede95",
+            "released": "2026-12-05T16:48:04+00:00",
+            "archived": "2026-12-17",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
-    "archive_repo": "icecore2-flarum-hebrew",
-    "archive_repo_url": "https://github.com/flarchive/icecore2-flarum-hebrew",
+    "archive_repo": "flarum-lang-hebrew",
+    "archive_repo_url": "https://github.com/flarchive/flarum-lang-hebrew",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null
