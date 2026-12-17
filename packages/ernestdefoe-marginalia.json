@@ -74,6 +74,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "v1.1.0",
+            "tag": "archive/v1.1.0",
+            "upstream_commit": "7c1a90e09ea753ee402b7c7cd8b5a4261cc651fb",
+            "archive_commit": "df8f9f87f5b397ce29d00f1f6895f181679f1a31",
+            "released": "2026-12-17T16:41:03+00:00",
+            "archived": "2026-12-17",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ernestdefoe-marginalia",
