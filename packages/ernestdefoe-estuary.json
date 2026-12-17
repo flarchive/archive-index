@@ -1,0 +1,24 @@
+{
+    "package": "ernestdefoe/estuary",
+    "upstream": "https://github.com/ernestdefoe/estuary",
+    "archive_repo": "ernestdefoe-estuary",
+    "archive_repo_url": "https://github.com/flarchive/ernestdefoe-estuary",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null,
+    "packagistUrl": "https://packagist.org/packages/ernestdefoe/estuary",
+    "versions": [
+        {
+            "version": "1.0.0",
+            "tag": "archive/v1.0.0",
+            "upstream_commit": "43211fb5644e22b2b4b8318f86d0f8f232ad9ae7",
+            "archive_commit": "15eb89c712cde74bd68cd24b9db84d4c3b544bf0",
+            "released": "2026-12-17T14:14:27+00:00",
+            "archived": "2026-12-17",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
+        }
+    ]
+}
