@@ -1,6 +1,6 @@
 {
     "package": "zaptech/cookie-consent",
-    "upstream": "https://github.com/ReFlar/cookie-consent",
+    "upstream": "https://github.com/FriendsOfFlarum/cookie-consent",
     "packagistUrl": "https://packagist.org/packages/zaptech/cookie-consent",
     "versions": [
         {
@@ -206,10 +206,22 @@
             "flarum": "^2.0.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "2.0.1",
+            "tag": "archive/v2.0.1",
+            "upstream_commit": "dc7a3d469b7a3c341d643eaed24e1ffe0b41d4e2",
+            "archive_commit": "e748205983ebd430aee04b4c97f4571e30bc582c",
+            "released": "2026-12-18T17:09:42+00:00",
+            "archived": "2026-12-18",
+            "license": "MIT",
+            "flarum": "^2.0.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
-    "archive_repo": "reflar-cookie-consent",
-    "archive_repo_url": "https://github.com/flarchive/reflar-cookie-consent",
+    "archive_repo": "friendsofflarum-cookie-consent",
+    "archive_repo_url": "https://github.com/flarchive/friendsofflarum-cookie-consent",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null
