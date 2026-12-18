@@ -170,6 +170,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "v1.1.13",
+            "tag": "archive/v1.1.13",
+            "upstream_commit": "4011c67e8e5068cba5412ddbdbcd18b528613690",
+            "archive_commit": "d8efdb57a0b5aec0095e756a2874d048e1b3e78a",
+            "released": "2026-12-18T22:09:28+00:00",
+            "archived": "2026-12-18",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ernestdefoe-roleplay",
