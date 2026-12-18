@@ -465,6 +465,18 @@
             "upstream_commit": "c87af23db0efaac3f88c4a1ad744fdd75cb35e6c",
             "archive_commit": "d945a9c200dfc157cdb2a30a4508e2d2cc2c06bb",
             "released": "2026-12-18T20:46:55+00:00",
+            "archived": "2026-12-19",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
+        },
+        {
+            "version": "1.6.11",
+            "tag": "archive/v1.6.11",
+            "upstream_commit": "877330149d15c381182c5e46f3ff7662fb3ee0d2",
+            "archive_commit": "aabd9e970e75fcf330734eebe6cf39c6253e2304",
+            "released": "2026-12-18T21:31:14+00:00",
             "archived": "2026-12-18",
             "license": "MIT",
             "flarum": "^2.0",
