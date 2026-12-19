@@ -20,5 +20,5 @@
     "archive_repo_url": "https://github.com/flarchive/linkrobins-auto-lock",
     "is_fork": false,
     "fork_parent": null,
-    "abandoned": null
+    "abandoned": "kbexit/auto-lock"
 }
