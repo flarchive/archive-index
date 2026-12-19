@@ -722,6 +722,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "4.0.17",
+            "tag": "archive/v4.0.17",
+            "upstream_commit": "e0dfed220995e1b0cf43f2ab6c25b39a2fdee2fa",
+            "archive_commit": "a3316744d9af42959c7f751bc181189b9fab2bc6",
+            "released": "2026-12-19T10:45:23+00:00",
+            "archived": "2026-12-19",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "flarum-lang-japanese",
