@@ -74,6 +74,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "1.0.6",
+            "tag": "archive/v1.0.6",
+            "upstream_commit": "18f7ce896339d1b4d785c77c553e7c69e75246d4",
+            "archive_commit": "191e011b2e00b2fdb7a2d198076c1868665331e8",
+            "released": "2026-12-19T20:15:48+00:00",
+            "archived": "2026-12-19",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ernestdefoe-lobby",
