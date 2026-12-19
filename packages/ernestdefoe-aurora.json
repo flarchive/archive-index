@@ -146,6 +146,18 @@
             "flarum": "^2.0.0-beta",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "3.0.6",
+            "tag": "archive/v3.0.6",
+            "upstream_commit": "7fb6206ee8ee4172f24b2d2852ff86ded1ceb23c",
+            "archive_commit": "508c07a466a7c1fe1abf3aef27a4b327e15cc5ca",
+            "released": "2026-12-19T17:36:50+00:00",
+            "archived": "2026-12-19",
+            "license": "MIT",
+            "flarum": "^2.0.0-beta",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ernestdefoe-aurora",
