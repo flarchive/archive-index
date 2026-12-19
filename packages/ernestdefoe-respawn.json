@@ -110,6 +110,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "3.0.8",
+            "tag": "archive/v3.0.8",
+            "upstream_commit": "0b77718cce1382bf4293d08bd9ad1c0ec23a74cb",
+            "archive_commit": "f83ec145890194d4daba81598efb6d879930043d",
+            "released": "2026-12-19T17:36:51+00:00",
+            "archived": "2026-12-19",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ernestdefoe-respawn",
