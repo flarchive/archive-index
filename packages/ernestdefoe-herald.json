@@ -98,6 +98,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "2.1.2",
+            "tag": "archive/v2.1.2",
+            "upstream_commit": "ea57ec4b7ed1a841b158f92b4e97543a14f2b295",
+            "archive_commit": "9e0fe08cd2d73ef46a10170181fecbf61abb4de0",
+            "released": "2026-12-19T17:19:03+00:00",
+            "archived": "2026-12-19",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ernestdefoe-herald",
