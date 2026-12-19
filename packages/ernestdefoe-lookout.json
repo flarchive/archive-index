@@ -1,0 +1,24 @@
+{
+    "package": "ernestdefoe/lookout",
+    "upstream": "https://github.com/ernestdefoe/lookout",
+    "archive_repo": "ernestdefoe-lookout",
+    "archive_repo_url": "https://github.com/flarchive/ernestdefoe-lookout",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null,
+    "packagistUrl": "https://packagist.org/packages/ernestdefoe/lookout",
+    "versions": [
+        {
+            "version": "1.0.0",
+            "tag": "archive/v1.0.0",
+            "upstream_commit": "de89dbe27625259b5140436f39f80ad3971e68d9",
+            "archive_commit": "f9207d333b143cb6c7a661ca8796382e176b044d",
+            "released": "2026-12-18T23:48:13+00:00",
+            "archived": "2026-12-19",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
+        }
+    ]
+}
