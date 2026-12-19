@@ -98,6 +98,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "v1.0.8",
+            "tag": "archive/v1.0.8",
+            "upstream_commit": "b6fc414b625c97d78c4de475392a0f38acce68e9",
+            "archive_commit": "5a752e63435004ee88c9c9d2384354d67702984f",
+            "released": "2026-12-19T17:22:24+00:00",
+            "archived": "2026-12-19",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ernestdefoe-warren",
