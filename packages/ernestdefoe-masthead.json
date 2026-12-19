@@ -290,6 +290,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "1.9.7",
+            "tag": "archive/v1.9.7",
+            "upstream_commit": "f5493ba0707b72468e8fce7892db0d6d1f938707",
+            "archive_commit": "611a766c18665d23c037711d62acd9e358006682",
+            "released": "2026-12-19T17:17:52+00:00",
+            "archived": "2026-12-19",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ernestdefoe-masthead",
