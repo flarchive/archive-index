@@ -1,0 +1,24 @@
+{
+    "package": "dlbb/user-list-status",
+    "upstream": "https://github.com/thedlbbteam/user-list-status",
+    "archive_repo": "thedlbbteam-user-list-status",
+    "archive_repo_url": "https://github.com/flarchive/thedlbbteam-user-list-status",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null,
+    "packagistUrl": "https://packagist.org/packages/dlbb/user-list-status",
+    "versions": [
+        {
+            "version": "v1.0.0",
+            "tag": "archive/v1.0.0",
+            "upstream_commit": "efa23db6069ffc3ba09d0b12e401625ae9396496",
+            "archive_commit": "efd4175a4c1280039e067baac3bace6ed92f2d1d",
+            "released": "2026-12-20T22:03:40+00:00",
+            "archived": "2026-12-20",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
+        }
+    ]
+}

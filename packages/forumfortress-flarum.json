@@ -326,6 +326,18 @@
             "flarum": "^1.8 || ^2.0.0-rc.5",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "v1.4.12",
+            "tag": "archive/v1.4.12",
+            "upstream_commit": "e8f66dfd2cbe455932aa4d73bf33f180df656cc7",
+            "archive_commit": "97c1b381ff33ebee16b8473fd0af6a02f49acb33",
+            "released": "2026-12-20T22:33:31+00:00",
+            "archived": "2026-12-20",
+            "license": "GPL-2.0-or-later",
+            "flarum": "^1.8 || ^2.0.0-rc.5",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "forum-fortress-flarum",
