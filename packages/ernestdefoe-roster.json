@@ -122,6 +122,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "1.3.2",
+            "tag": "archive/v1.3.2",
+            "upstream_commit": "0cec50dd6d132a913b350623becbbdb07bcac343",
+            "archive_commit": "5938acdf7bd41ead9e806fc13c83727c6805a08b",
+            "released": "2026-12-20T02:14:36+00:00",
+            "archived": "2026-12-20",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ernestdefoe-roster",
