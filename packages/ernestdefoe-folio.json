@@ -62,6 +62,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "1.0.5",
+            "tag": "archive/v1.0.5",
+            "upstream_commit": "15e84a9753576f62ce07b6f014e2a9be92f272e5",
+            "archive_commit": "3ad543999cd63d920e137061324eca64af1a42ec",
+            "released": "2026-12-20T11:56:23+00:00",
+            "archived": "2026-12-20",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ernestdefoe-folio",
