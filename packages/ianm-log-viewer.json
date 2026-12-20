@@ -98,6 +98,18 @@
             "flarum": "^1.2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "2.1.1",
+            "tag": "archive/v2.1.1",
+            "upstream_commit": "805aed8d22c5ff398558a7d4accd60db107185d5",
+            "archive_commit": "a076a404b65c1b5df41efe85f2e3a62326218cf0",
+            "released": "2026-12-20T21:45:32+00:00",
+            "archived": "2026-12-20",
+            "license": "MIT",
+            "flarum": "^2.1.0-beta.1",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "imorland-flarum-ext-log-viewer",
