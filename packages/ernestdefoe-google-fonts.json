@@ -110,6 +110,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "0.2.8",
+            "tag": "archive/v0.2.8",
+            "upstream_commit": "5fb9e3ad3668add5a59b89a044ffdd754512897f",
+            "archive_commit": "3c95c7c0a386ac322e7a9760d11786096d499db9",
+            "released": "2026-12-20T07:26:05+00:00",
+            "archived": "2026-12-20",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ernestdefoe-google-fonts",
