@@ -122,6 +122,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "1.2.1",
+            "tag": "archive/v1.2.1",
+            "upstream_commit": "bda4be9f199b8243d9fb2d7a438e01033b50f334",
+            "archive_commit": "1e11a11d793a98ad8c659e8346e149a59724aec7",
+            "released": "2026-12-20T07:26:05+00:00",
+            "archived": "2026-12-20",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ernestdefoe-nameplate",
