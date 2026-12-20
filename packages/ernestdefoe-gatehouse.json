@@ -146,6 +146,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "1.5.4",
+            "tag": "archive/v1.5.4",
+            "upstream_commit": "b67942b41f82731c236d06436e2127ac4d29e13e",
+            "archive_commit": "adb717ed97ae739e68baa39b8069f3bdb173d7f3",
+            "released": "2026-12-20T07:43:34+00:00",
+            "archived": "2026-12-20",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ernestdefoe-gatehouse",
