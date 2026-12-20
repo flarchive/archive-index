@@ -170,6 +170,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "v1.7.1",
+            "tag": "archive/v1.7.1",
+            "upstream_commit": "f97e32d55912f1d8e7e5fac0806770f55b38bf04",
+            "archive_commit": "b0ab4bc2f7351edbd5f8629558d42b4222b7b56f",
+            "released": "2026-12-20T07:50:39+00:00",
+            "archived": "2026-12-20",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ernestdefoe-hero-builder",

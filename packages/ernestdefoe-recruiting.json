@@ -326,6 +326,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "3.2.1",
+            "tag": "archive/v3.2.1",
+            "upstream_commit": "cf032daf17b31c59361ba200cd08eb8f4944d3dc",
+            "archive_commit": "daf8f9ad34e5889439baba43fc3ae37c55760096",
+            "released": "2026-12-20T08:18:02+00:00",
+            "archived": "2026-12-20",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ernestdefoe-recruiting",
