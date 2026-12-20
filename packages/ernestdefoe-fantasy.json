@@ -110,6 +110,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "1.2.1",
+            "tag": "archive/v1.2.1",
+            "upstream_commit": "0be081a8190bce8ebc16b9cc7562222e669333f0",
+            "archive_commit": "74d4434b85eb058abb788125df8ed1b993c932c7",
+            "released": "2026-12-20T07:46:03+00:00",
+            "archived": "2026-12-20",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ernestdefoe-fantasy",
