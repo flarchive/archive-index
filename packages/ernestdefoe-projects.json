@@ -362,6 +362,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "v1.6.3",
+            "tag": "archive/v1.6.3",
+            "upstream_commit": "51b820efe696079e95ec02ae974dedeb1cdf178d",
+            "archive_commit": "9afafb15b799ec9ac47c51075bd2734b6b7c2f4c",
+            "released": "2026-12-19T23:36:05+00:00",
+            "archived": "2026-12-20",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ernestdefoe-projects",
