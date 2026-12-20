@@ -38,6 +38,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "1.0.3",
+            "tag": "archive/v1.0.3",
+            "upstream_commit": "b672e519e4e9213c5abb40605be743fb1a66853a",
+            "archive_commit": "fa65d8b77ce63ecfd7f57ccd16713a11e5d1d410",
+            "released": "2026-12-19T23:16:29+00:00",
+            "archived": "2026-12-20",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ernestdefoe-sheaf",
