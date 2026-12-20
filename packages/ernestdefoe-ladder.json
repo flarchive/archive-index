@@ -146,6 +146,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "1.6.4",
+            "tag": "archive/v1.6.4",
+            "upstream_commit": "940cc0589607cfb2f1c641ab76300105f6c00294",
+            "archive_commit": "7fba21530ca30280944c122bd78549c2440ca424",
+            "released": "2026-12-20T06:02:19+00:00",
+            "archived": "2026-12-20",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ernestdefoe-ladder",
