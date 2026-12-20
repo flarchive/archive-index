@@ -290,6 +290,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "v2.3.10",
+            "tag": "archive/v2.3.10",
+            "upstream_commit": "fcb773b927b94848e37f5d7c762b47c413d77d7b",
+            "archive_commit": "73261c4d1400ed5d80f7ac2d215f4d6953ddc361",
+            "released": "2026-12-20T06:41:02+00:00",
+            "archived": "2026-12-20",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ernestdefoe-favorite-team",
