@@ -109,6 +109,18 @@
             "flarum": "^2.0.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "2.1.0",
+            "tag": "archive/v2.1.0",
+            "upstream_commit": "b1f46d2476247c7bc307ab8741a98b3e3d377228",
+            "archive_commit": "d3342b896660ed9870110f8accb2ad5c280d0e5c",
+            "released": "2026-12-21T09:51:53+00:00",
+            "archived": "2026-12-21",
+            "license": "GPL-3.0-or-later",
+            "flarum": "^2.1.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "packagistUrl": "https://packagist.org/packages/archlinux-de/flarum-theme-archlinux",

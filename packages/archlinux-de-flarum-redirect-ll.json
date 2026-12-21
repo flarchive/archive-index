@@ -145,6 +145,18 @@
             "flarum": "^2.0.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "2.0.1",
+            "tag": "archive/v2.0.1",
+            "upstream_commit": "6fa986315d1c399767adf6a60738416abd9e5398",
+            "archive_commit": "9fd2536cdc17f42ad63ff13df1b073d781583563",
+            "released": "2026-12-21T09:37:21+00:00",
+            "archived": "2026-12-21",
+            "license": "GPL-3.0-or-later",
+            "flarum": "^2.0.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "packagistUrl": "https://packagist.org/packages/archlinux-de/flarum-redirect-ll",

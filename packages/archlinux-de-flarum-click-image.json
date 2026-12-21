@@ -61,6 +61,18 @@
             "flarum": "^2.0.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "2.0.1",
+            "tag": "archive/v2.0.1",
+            "upstream_commit": "b58a2abf1f1b987920ae2aaf7718d6105e3d71da",
+            "archive_commit": "0d42f948d1ec6e82cd5b6775d2daa43667826237",
+            "released": "2026-12-21T09:45:06+00:00",
+            "archived": "2026-12-21",
+            "license": "GPL-3.0-or-later",
+            "flarum": "^2.0.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "packagistUrl": "https://packagist.org/packages/archlinux-de/flarum-click-image",
