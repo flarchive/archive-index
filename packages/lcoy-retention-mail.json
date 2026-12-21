@@ -1,0 +1,48 @@
+{
+    "package": "lcoy/retention-mail",
+    "upstream": "https://github.com/Lcoy2004/Flarum-retention-mail",
+    "archive_repo": "lcoy2004-flarum-retention-mail",
+    "archive_repo_url": "https://github.com/flarchive/lcoy2004-flarum-retention-mail",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null,
+    "packagistUrl": "https://packagist.org/packages/lcoy/retention-mail",
+    "versions": [
+        {
+            "version": "v1.0.0",
+            "tag": "archive/v1.0.0",
+            "upstream_commit": "ee1a8cf05d4614a35da1c770862ff8a58c2386d6",
+            "archive_commit": "93de57853b51985ec0b0cc3250d93b153f104a7a",
+            "released": "2026-12-20T15:50:40+00:00",
+            "archived": "2026-12-21",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
+        },
+        {
+            "version": "v1.0.1",
+            "tag": "archive/v1.0.1",
+            "upstream_commit": "108b9cce1058c6ba3022afa360a867caf22bc9dc",
+            "archive_commit": "36a9561ce673924285b3d9100eeec70a2a698deb",
+            "released": "2026-12-21T01:53:22+00:00",
+            "archived": "2026-12-21",
+            "license": "MIT",
+            "flarum": "^2.1",
+            "source": "archived",
+            "status": "ok"
+        },
+        {
+            "version": "v1.0.2",
+            "tag": "archive/v1.0.2",
+            "upstream_commit": "a3a84677142935affc2192aaa33b1f6c1c54349b",
+            "archive_commit": "67fbb766ad5645c3cee36f7d361a5df5c82fa178",
+            "released": "2026-12-21T02:07:10+00:00",
+            "archived": "2026-12-21",
+            "license": "MIT",
+            "flarum": "^2.1",
+            "source": "archived",
+            "status": "ok"
+        }
+    ]
+}
