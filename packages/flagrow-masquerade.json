@@ -566,6 +566,18 @@
             "flarum": "^2.1.0-beta.1",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "3.1.1",
+            "tag": "archive/v3.1.1",
+            "upstream_commit": "87bed5a66f414456ca5f73af4f6b9ece1ea3e6c7",
+            "archive_commit": "bba6808e7a6f69d409e45c75863e9f8fb69d0670",
+            "released": "2026-12-21T07:34:51+00:00",
+            "archived": "2026-12-21",
+            "license": "MIT",
+            "flarum": "^2.1.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "friendsofflarum-masquerade",
