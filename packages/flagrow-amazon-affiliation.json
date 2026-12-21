@@ -182,6 +182,18 @@
             "flarum": "^2.0.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "2.0.1",
+            "tag": "archive/v2.0.1",
+            "upstream_commit": "1ffaebe372e30497cf580d83b5189d99dcc8ed1e",
+            "archive_commit": "45c3b441ab4d7e2b428dcfa7874c3e80e3c0decc",
+            "released": "2026-12-21T07:36:12+00:00",
+            "archived": "2026-12-21",
+            "license": "MIT",
+            "flarum": "^2.0.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "flagrow-amazon-affiliation",
