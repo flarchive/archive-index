@@ -170,6 +170,18 @@
             "flarum": "^2.0.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "2.1.0",
+            "tag": "archive/v2.1.0",
+            "upstream_commit": "90c0b97612a8e4bf027c8f692420ed93ff051f7b",
+            "archive_commit": "6eb4428d2a1bff323e2bffc0aea11c9bc02f05d5",
+            "released": "2026-12-21T01:02:17+00:00",
+            "archived": "2026-12-21",
+            "license": "MIT",
+            "flarum": "^2.1.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "glowingblue-flarum-ext-date-filters",
