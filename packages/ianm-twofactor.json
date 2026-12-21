@@ -350,6 +350,18 @@
             "flarum": "^2.1.0-beta.1",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "2.1.2",
+            "tag": "archive/v2.1.2",
+            "upstream_commit": "b8360bd26c02c1fa1803f9512285f99ad6f7e59e",
+            "archive_commit": "d732f47fa7ea6b11a98cefe160e996e6996f2607",
+            "released": "2026-12-21T07:36:39+00:00",
+            "archived": "2026-12-21",
+            "license": "MIT",
+            "flarum": "^2.1.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "imorland-flarum-ext-twofactor",
