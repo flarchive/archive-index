@@ -50,6 +50,30 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "v1.2.0",
+            "tag": "archive/v1.2.0",
+            "upstream_commit": "13ec7b02b31107c27a0f84cb3d2aa81ce96b0382",
+            "archive_commit": "2e6f443fc1867a80e77c06fc431ce092ed8f74c5",
+            "released": "2026-12-22T21:40:27+00:00",
+            "archived": "2026-12-22",
+            "license": "MIT",
+            "flarum": "^1.8.0",
+            "source": "archived",
+            "status": "ok"
+        },
+        {
+            "version": "v2.1.0",
+            "tag": "archive/v2.1.0",
+            "upstream_commit": "4d17a4dfbe5304b9efbb219bf08a81e07c389bed",
+            "archive_commit": "094425e114d3f17f50a254a69832aa9e48a7b176",
+            "released": "2026-12-22T21:38:28+00:00",
+            "archived": "2026-12-22",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "datlechin-flarum-passkey",
