@@ -14,6 +14,18 @@
             "flarum": "^2.0.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "v1.0.3",
+            "tag": "archive/v1.0.3",
+            "upstream_commit": "6b3a72bab78ca5f69491c9a4871ac0ed734e623c",
+            "archive_commit": "427e9172467845a3df3a3ad2582b441a8fdca26b",
+            "released": "2026-12-22T00:32:59+00:00",
+            "archived": "2026-12-22",
+            "license": "MIT",
+            "flarum": "^2.0.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "blenderrus-flarum-indexnow",
