@@ -50,6 +50,18 @@
             "flarum": "^2.0.0-beta",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "v2.0.0",
+            "tag": "archive/v2.0.0",
+            "upstream_commit": "4b4ad73a024cd456b75f1776bcda418da45a37f3",
+            "archive_commit": "2f09e2237ccd99440b81190fb3bf74c1530319d2",
+            "released": "2026-12-22T11:42:49+00:00",
+            "archived": "2026-12-22",
+            "license": "MIT",
+            "flarum": "^2.0.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "flatension-more-discussions",

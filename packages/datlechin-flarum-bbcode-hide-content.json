@@ -110,6 +110,18 @@
             "flarum": "^2.0.0-beta",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "v2.0.0",
+            "tag": "archive/v2.0.0",
+            "upstream_commit": "0a0df2edcdde16de447145cd56cc8980e3ba49c1",
+            "archive_commit": "ae7e01ed73eceb932baade5ef4b81adeb8d4c427",
+            "released": "2026-12-22T11:46:56+00:00",
+            "archived": "2026-12-22",
+            "license": "MIT",
+            "flarum": "^2.1",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "flatension-bbcode-hide-content",

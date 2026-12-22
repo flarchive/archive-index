@@ -14,6 +14,18 @@
             "flarum": "^1.2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "v2.0.0",
+            "tag": "archive/v2.0.0",
+            "upstream_commit": "330c00ecf91daf984a777a4831969f9026d670e0",
+            "archive_commit": "9d793671a18ed3624bbbe738c903f1a557911feb",
+            "released": "2026-12-22T11:44:32+00:00",
+            "archived": "2026-12-22",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "datlechin-flarum-oauth-spotify",

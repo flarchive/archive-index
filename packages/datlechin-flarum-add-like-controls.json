@@ -86,6 +86,18 @@
             "flarum": "^1.0.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "v2.0.0",
+            "tag": "archive/v2.0.0",
+            "upstream_commit": "ccda0f508a771bf8ca1eabab69fa16dc6239ce05",
+            "archive_commit": "62c75b032f2f36006c6e0976d16330e5daca466d",
+            "released": "2026-12-22T11:41:16+00:00",
+            "archived": "2026-12-22",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "datlechin-flarum-add-like-controls",

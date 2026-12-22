@@ -86,6 +86,18 @@
             "flarum": "^2.0.0-beta",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "v2.0.0",
+            "tag": "archive/v2.0.0",
+            "upstream_commit": "bc22695fb74f8ce73cb5de5d7a1f1797c5473a4e",
+            "archive_commit": "9bb664578164b906849b1dcc099c7a4cde8654c9",
+            "released": "2026-12-22T11:40:37+00:00",
+            "archived": "2026-12-22",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "datlechin-flarum-scroll-buttons",

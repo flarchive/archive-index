@@ -14,6 +14,18 @@
             "flarum": "^1.2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "v2.0.0",
+            "tag": "archive/v2.0.0",
+            "upstream_commit": "230281be953ab927c94e183dd0ef696509afb0cb",
+            "archive_commit": "8d14fc939f1bb63d4e2b0dc6f2028448fdaf3cb4",
+            "released": "2026-12-22T11:39:47+00:00",
+            "archived": "2026-12-22",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "datlechin-flarum-oauth-envato",

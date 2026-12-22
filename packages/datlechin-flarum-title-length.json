@@ -38,6 +38,18 @@
             "flarum": "^2.0.0-beta",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "v1.0.0",
+            "tag": "archive/v1.0.0",
+            "upstream_commit": "ae75875b90e3d5c8af91f8c2178fb746ad629239",
+            "archive_commit": "6eef13b0d11692985a96dd544dd7c9de2adcc4b5",
+            "released": "2026-12-22T11:43:49+00:00",
+            "archived": "2026-12-22",
+            "license": "MIT",
+            "flarum": "^2.0.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "datlechin-flarum-title-length",
