@@ -14,6 +14,18 @@
             "flarum": "^1.0.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "v2.0.0",
+            "tag": "archive/v2.0.0",
+            "upstream_commit": "355595956797bff4e58b9de915d421ff3c4672a4",
+            "archive_commit": "a95c85d1c21be209e011447aef1824857052b1ee",
+            "released": "2026-12-22T11:37:47+00:00",
+            "archived": "2026-12-22",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "datlechin-flarum-pronouns",
