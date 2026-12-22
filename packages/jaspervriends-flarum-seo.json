@@ -698,6 +698,18 @@
             "flarum": "^2.1.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "4.1.2",
+            "tag": "archive/v4.1.2",
+            "upstream_commit": "1a8064edd98e38f1292f02c57f870b3a5d05f91c",
+            "archive_commit": "0e601c9685be561f8f7f79bf583fc630ccc0aec5",
+            "released": "2026-12-22T14:31:40+00:00",
+            "archived": "2026-12-22",
+            "license": "MIT",
+            "flarum": "^2.1.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "friendsofflarum-seo",
