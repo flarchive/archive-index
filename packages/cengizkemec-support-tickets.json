@@ -230,6 +230,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "1.3.0",
+            "tag": "archive/v1.3.0",
+            "upstream_commit": "53e6a014578f6be66479ec9d76019bba64c742a3",
+            "archive_commit": "f46ecb6da481c13228eb55bbc9677637d93acb7f",
+            "released": "2026-12-22T18:21:47+00:00",
+            "archived": "2026-12-22",
+            "license": "MIT",
+            "flarum": "^2.1.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "cengizkemec-flarum-support-tickets",
