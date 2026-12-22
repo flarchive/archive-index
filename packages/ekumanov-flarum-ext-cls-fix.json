@@ -110,6 +110,18 @@
             "flarum": "^2.0@beta",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "v1.2.2",
+            "tag": "archive/v1.2.2",
+            "upstream_commit": "9545efa220015bfa203b44a57d988f55ea7284f7",
+            "archive_commit": "21ab4b5416c06021f274e4bca8cbe322d7958cd6",
+            "released": "2026-12-22T04:55:32+00:00",
+            "archived": "2026-12-22",
+            "license": "MIT",
+            "flarum": "^2.0@beta",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ekumanov-flarum-ext-cls-fix",
