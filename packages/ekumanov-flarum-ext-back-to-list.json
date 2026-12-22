@@ -1,0 +1,24 @@
+{
+    "package": "ekumanov/flarum-ext-back-to-list",
+    "upstream": "https://github.com/ekumanov/flarum-ext-back-to-list",
+    "archive_repo": "ekumanov-flarum-ext-back-to-list",
+    "archive_repo_url": "https://github.com/flarchive/ekumanov-flarum-ext-back-to-list",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null,
+    "packagistUrl": "https://packagist.org/packages/ekumanov/flarum-ext-back-to-list",
+    "versions": [
+        {
+            "version": "v1.0.0",
+            "tag": "archive/v1.0.0",
+            "upstream_commit": "4a400fa50a56fcdc12b427e05575a741de516275",
+            "archive_commit": "3be05c64d02f6853d527620f1b71ea48fbd0c8e8",
+            "released": "2026-12-22T15:11:38+00:00",
+            "archived": "2026-12-22",
+            "license": "MIT",
+            "flarum": "^2.1",
+            "source": "archived",
+            "status": "ok"
+        }
+    ]
+}
