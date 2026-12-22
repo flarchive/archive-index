@@ -1,0 +1,24 @@
+{
+    "package": "cengizkemec/flarum-mcp",
+    "upstream": "https://github.com/cengizkemec/flarum-mcp",
+    "archive_repo": "cengizkemec-flarum-mcp",
+    "archive_repo_url": "https://github.com/flarchive/cengizkemec-flarum-mcp",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null,
+    "packagistUrl": "https://packagist.org/packages/cengizkemec/flarum-mcp",
+    "versions": [
+        {
+            "version": "v1.1.0",
+            "tag": "archive/v1.1.0",
+            "upstream_commit": "9236f3b24d5aa9869761bae1c58014f4b6b9025f",
+            "archive_commit": "55bda2d6e783aa4ebf8d41643a346b7fc90820e1",
+            "released": "2026-12-22T18:18:56+00:00",
+            "archived": "2026-12-22",
+            "license": "MIT",
+            "flarum": "^2.1.0",
+            "source": "archived",
+            "status": "ok"
+        }
+    ]
+}
