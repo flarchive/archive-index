@@ -110,6 +110,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "2.1.2",
+            "tag": "archive/v2.1.2",
+            "upstream_commit": "bc4bd4d92d20758814193a664b54a63a80fb4907",
+            "archive_commit": "ae74f5fbb343c43124d7c9001b2306e13184042b",
+            "released": "2026-12-23T12:47:55+00:00",
+            "archived": "2026-12-23",
+            "license": "MIT",
+            "flarum": "^2.1",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "huseyinfiliz-flarum-diff",
