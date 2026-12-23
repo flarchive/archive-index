@@ -86,6 +86,18 @@
             "flarum": "^1.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "v2.0.0",
+            "tag": "archive/v2.0.0",
+            "upstream_commit": "c207f783282a0d379e858427616e79e1ed68a457",
+            "archive_commit": "43f30a2ddb7639ad401c4aad2b37866a17a4a45a",
+            "released": "2026-12-22T16:05:47+00:00",
+            "archived": "2026-12-23",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "dshovchko-flarum-image-migrate",
