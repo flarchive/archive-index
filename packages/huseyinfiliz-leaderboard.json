@@ -50,6 +50,18 @@
             "flarum": "^2.0.0-beta",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "2.1.1",
+            "tag": "archive/v2.1.1",
+            "upstream_commit": "6517304400c4266005b16d78209a08ba2f2b35b4",
+            "archive_commit": "dd5954071517d18c0dba0b9272e7a695bc029f34",
+            "released": "2026-12-23T12:10:10+00:00",
+            "archived": "2026-12-23",
+            "license": "MIT",
+            "flarum": "^2.1",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "huseyinfiliz-leaderboard",
