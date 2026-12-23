@@ -74,6 +74,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "2.2.0",
+            "tag": "archive/v2.2.0",
+            "upstream_commit": "1e59a5f75f12fee26318794e3d335262e9d9f673",
+            "archive_commit": "20c1652a27f5f384fb1c4c3dcfbde4b612225dd9",
+            "released": "2026-12-23T10:50:02+00:00",
+            "archived": "2026-12-23",
+            "license": "MIT",
+            "flarum": "^2.1",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "huseyinfiliz-stickiest",
