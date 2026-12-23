@@ -74,6 +74,18 @@
             "flarum": "^2.0.2",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "2.5.0",
+            "tag": "archive/v2.5.0",
+            "upstream_commit": "b7d30d62c32b409bc84f5c1ba37bdd53fb117a3a",
+            "archive_commit": "cc6e448315df50662ff5d17da1c3fa2a07818be2",
+            "released": "2026-12-23T23:32:57+00:00",
+            "archived": "2026-12-23",
+            "license": "MIT",
+            "flarum": "^2.0.2",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "tryhackx-flarum-advanced-pages",
