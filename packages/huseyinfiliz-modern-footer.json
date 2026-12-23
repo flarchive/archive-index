@@ -230,6 +230,18 @@
             "flarum": "^2.0.0-beta",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "2.1.0",
+            "tag": "archive/v2.1.0",
+            "upstream_commit": "78b8bf8befc4cb6f9aeb748d49d2d56d4f208339",
+            "archive_commit": "3c217bca7293be0ae898f355fc433f30b76aa899",
+            "released": "2026-12-23T08:24:55+00:00",
+            "archived": "2026-12-23",
+            "license": "MIT",
+            "flarum": "^2.1",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "huseyinfiliz-modern-footer",
