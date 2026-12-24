@@ -230,6 +230,18 @@
             "flarum": "^2.0.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "2.1.1",
+            "tag": "archive/v2.1.1",
+            "upstream_commit": "b623f59c1c504ef05da323829de92e181816ae79",
+            "archive_commit": "3e1f5c1ee971697be0127820bea113265ff2eebd",
+            "released": "2026-12-24T15:03:22+00:00",
+            "archived": "2026-12-24",
+            "license": "MIT",
+            "flarum": "^2.0.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "walsgit-flarum-discussion-cards",
