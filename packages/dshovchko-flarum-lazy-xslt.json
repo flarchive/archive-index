@@ -1,0 +1,24 @@
+{
+    "package": "dshovchko/flarum-lazy-xslt",
+    "upstream": "https://github.com/dshovchko/flarum-lazy-xslt",
+    "archive_repo": "dshovchko-flarum-lazy-xslt",
+    "archive_repo_url": "https://github.com/flarchive/dshovchko-flarum-lazy-xslt",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null,
+    "packagistUrl": "https://packagist.org/packages/dshovchko/flarum-lazy-xslt",
+    "versions": [
+        {
+            "version": "v1.0.0",
+            "tag": "archive/v1.0.0",
+            "upstream_commit": "85307011a8220d772e2918b96ec4ea99a2ae52e7",
+            "archive_commit": "012d11e2a763e69b80f7851ed4cdb8f28650ddce",
+            "released": "2026-12-24T09:49:11+00:00",
+            "archived": "2026-12-24",
+            "license": "MIT",
+            "flarum": "^2.1",
+            "source": "archived",
+            "status": "ok"
+        }
+    ]
+}
