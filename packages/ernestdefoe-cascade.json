@@ -278,6 +278,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "v0.3.14",
+            "tag": "archive/v0.3.14",
+            "upstream_commit": "482407dad320e8fcb57ef6262a27faed57fa425b",
+            "archive_commit": "c0d045efbbf942bd5a5b7fe92d5a4c54615f355c",
+            "released": "2026-12-24T14:06:41+00:00",
+            "archived": "2026-12-24",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ernestdefoe-cascade",
