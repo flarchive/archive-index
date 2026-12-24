@@ -194,6 +194,18 @@
             "flarum": "^2.0.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "1.2.5",
+            "tag": "archive/v1.2.5",
+            "upstream_commit": "a7c85c17ad9c2e277342758e3da3a96ec706768c",
+            "archive_commit": "a8919372cf473ee89a068c417eb763c77c79dce7",
+            "released": "2026-12-21T10:10:48+00:00",
+            "archived": "2026-12-24",
+            "license": "MIT",
+            "flarum": "^2.0.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "lcoy2004-flarum-cipher",
