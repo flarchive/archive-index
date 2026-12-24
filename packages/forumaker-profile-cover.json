@@ -170,6 +170,18 @@
             "flarum": "^2.0.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "3.3.0",
+            "tag": "archive/v3.3.0",
+            "upstream_commit": "08c1ac0bb9b878f493fa95ca53760d960f5f2200",
+            "archive_commit": "5b2b2e49f9e30bd4c88e90f631e906678c28a6af",
+            "released": "2026-12-24T09:04:04+00:00",
+            "archived": "2026-12-24",
+            "license": "MIT",
+            "flarum": "^2.0.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "forumaker-profile-cover",
