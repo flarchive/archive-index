@@ -146,6 +146,18 @@
             "flarum": "^2.0.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "3.2.0",
+            "tag": "archive/v3.2.0",
+            "upstream_commit": "c86fa45d15bde3d0009c02d981995f0fa5937abe",
+            "archive_commit": "f1aac4b8d85cc101b6860d40f06de3704368acbd",
+            "released": "2026-11-24T23:22:34+00:00",
+            "archived": "2026-12-24",
+            "license": "MIT",
+            "flarum": "^2.0.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "forumaker-friendship",
