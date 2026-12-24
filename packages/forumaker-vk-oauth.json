@@ -26,6 +26,18 @@
             "flarum": "^2.0.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "3.2.0",
+            "tag": "archive/v3.2.0",
+            "upstream_commit": "3a8d01527946c6af4c272bd77ba1d16a4558a620",
+            "archive_commit": "926cae5769fa9550452d2dbddf7f1d865a4b1929",
+            "released": "2026-11-09T21:12:06+00:00",
+            "archived": "2026-12-24",
+            "license": "MIT",
+            "flarum": "^2.0.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "forumaker-vk-oauth",

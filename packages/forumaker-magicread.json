@@ -158,6 +158,18 @@
             "flarum": "^2.0.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "3.3.0",
+            "tag": "archive/v3.3.0",
+            "upstream_commit": "38d5624cb119da63814963d67c1b1f3f46f98b1a",
+            "archive_commit": "bb5aec581781ef93029ed4ec336f2294d0caa6cd",
+            "released": "2026-12-24T09:14:04+00:00",
+            "archived": "2026-12-24",
+            "license": "MIT",
+            "flarum": "^2.0.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "forumaker-magicread",

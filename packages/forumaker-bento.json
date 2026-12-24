@@ -98,6 +98,18 @@
             "flarum": "^2.0.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "3.2.0",
+            "tag": "archive/v3.2.0",
+            "upstream_commit": "f7382d53b47c3534c25073f961250105d7e7dbe0",
+            "archive_commit": "42b0718e6f11f3abe06cad09e6ff90434eaa36dc",
+            "released": "2026-12-24T09:14:04+00:00",
+            "archived": "2026-12-24",
+            "license": "MIT",
+            "flarum": "^2.0.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "forumaker-bento",

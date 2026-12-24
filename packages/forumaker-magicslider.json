@@ -158,6 +158,18 @@
             "flarum": "^2.0.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "3.3.0",
+            "tag": "archive/v3.3.0",
+            "upstream_commit": "00de8075e187571e56eb6b7bb023af5d926d0036",
+            "archive_commit": "f20eaa9bb8db98e4999784710fb02d9f3bb5196f",
+            "released": "2026-12-24T09:14:04+00:00",
+            "archived": "2026-12-24",
+            "license": "MIT",
+            "flarum": "^2.0.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "forumaker-magicslider",

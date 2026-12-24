@@ -86,6 +86,18 @@
             "flarum": "^2.0.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "3.2.0",
+            "tag": "archive/v3.2.0",
+            "upstream_commit": "11c1bc30c8e7b5dc708c611ffcb50bbc90ce4aea",
+            "archive_commit": "682689e0dd9ed2ca86fb55f2c2248b79169a76f9",
+            "released": "2026-12-24T09:14:04+00:00",
+            "archived": "2026-12-24",
+            "license": "MIT",
+            "flarum": "^2.0.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "forumaker-magicdice",

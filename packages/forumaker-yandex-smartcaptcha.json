@@ -98,6 +98,18 @@
             "flarum": "^2.0.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "3.3.0",
+            "tag": "archive/v3.3.0",
+            "upstream_commit": "c9aecb71c37e48b128daf9f60b56f08f50937fd2",
+            "archive_commit": "ff81a0b6ef6ac13a33c58e60e0f64903c164b3da",
+            "released": "2026-12-24T09:14:04+00:00",
+            "archived": "2026-12-24",
+            "license": "MIT",
+            "flarum": "^2.0.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "forumaker-yandex-smartcaptcha",
