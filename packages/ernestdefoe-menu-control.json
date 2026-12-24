@@ -170,6 +170,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "v1.3.3",
+            "tag": "archive/v1.3.3",
+            "upstream_commit": "390aa6663120f6db6abd508a921bd7ad25bcfe94",
+            "archive_commit": "6deea6b1847e41d958a4348611b0761b5001a509",
+            "released": "2026-12-24T17:47:38+00:00",
+            "archived": "2026-12-24",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ernestdefoe-menu-control",
