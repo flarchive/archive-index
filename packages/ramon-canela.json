@@ -566,6 +566,18 @@
             "flarum": "^2.0.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "v0.2.13",
+            "tag": "archive/v0.2.13",
+            "upstream_commit": "7c9f08277aa916e6c131f603ce11e898fb790799",
+            "archive_commit": "4153a5932a2b3a263a9308959efb7228857455cd",
+            "released": "2026-12-25T03:46:14+00:00",
+            "archived": "2026-12-25",
+            "license": "MIT",
+            "flarum": "^2.0.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ram0ng1-canela",
