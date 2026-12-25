@@ -1,0 +1,36 @@
+{
+    "package": "9hz-xyz/flarum-9hz-xyz",
+    "upstream": "https://github.com/9hz-xyz/flarum-9hz-xyz",
+    "archive_repo": "9hz-xyz-flarum-9hz-xyz",
+    "archive_repo_url": "https://github.com/flarchive/9hz-xyz-flarum-9hz-xyz",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null,
+    "packagistUrl": "https://packagist.org/packages/9hz-xyz/flarum-9hz-xyz",
+    "versions": [
+        {
+            "version": "v1.0.0",
+            "tag": null,
+            "upstream_commit": "4638123a2a81545425c72b08a1be21b81c78bcc1",
+            "archive_commit": null,
+            "released": "2026-12-25T15:57:55+00:00",
+            "archived": null,
+            "license": null,
+            "flarum": "^2.1",
+            "source": "metadata-only",
+            "status": "ok"
+        },
+        {
+            "version": "v1.0.1",
+            "tag": "archive/v1.0.1",
+            "upstream_commit": "10780acbc3b349e87f75c54eca27938358222359",
+            "archive_commit": "14f24f3dd873807df87af113af3455ed42118966",
+            "released": "2026-12-25T16:01:42+00:00",
+            "archived": "2026-12-25",
+            "license": "MIT",
+            "flarum": "^2.1",
+            "source": "archived",
+            "status": "ok"
+        }
+    ]
+}
