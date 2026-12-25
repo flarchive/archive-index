@@ -98,6 +98,18 @@
             "flarum": "^1.3",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "2.0.2",
+            "tag": "archive/v2.0.2",
+            "upstream_commit": "044f60de37fc64d8c86b2539ed9bce09230f6275",
+            "archive_commit": "619d7062c9824da17b5aea4e404cf208290974d9",
+            "released": "2026-12-25T18:01:46+00:00",
+            "archived": "2026-12-25",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "flarum-lang-arabic",
