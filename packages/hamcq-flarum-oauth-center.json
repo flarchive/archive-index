@@ -56,5 +56,6 @@
     "archive_repo_url": "https://github.com/flarchive/hamcq-flarum-oauth-center",
     "is_fork": true,
     "fork_parent": "FoskyM/flarum-oauth-center",
-    "abandoned": null
+    "abandoned": null,
+    "upstream_deleted": true
 }
