@@ -242,6 +242,18 @@
             "flarum": "^2.1",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "2.14.1",
+            "tag": "archive/v2.14.1",
+            "upstream_commit": "79b6d255b54ec296baec4b2ef3e4b32331079e0d",
+            "archive_commit": "d576abab1c0b0c4d81f10704e13f9bbb4a276cf1",
+            "released": "2026-12-26T08:06:45+00:00",
+            "archived": "2026-12-26",
+            "license": "MIT",
+            "flarum": "^2.1",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "tryhackx-flarum-homepage-blocks",
