@@ -42,5 +42,6 @@
     ],
     "is_fork": false,
     "fork_parent": null,
-    "abandoned": "flarum-lang/turkish"
+    "abandoned": "flarum-lang/turkish",
+    "upstream_deleted": true
 }
