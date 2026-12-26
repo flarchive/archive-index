@@ -18,5 +18,6 @@
     ],
     "is_fork": false,
     "fork_parent": null,
-    "abandoned": "huseyinfiliz/private-profile"
+    "abandoned": "huseyinfiliz/private-profile",
+    "upstream_deleted": true
 }

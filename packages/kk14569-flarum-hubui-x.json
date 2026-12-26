@@ -102,5 +102,6 @@
     ],
     "is_fork": false,
     "fork_parent": null,
-    "abandoned": "kk14569/flarum-theme-hub"
+    "abandoned": "kk14569/flarum-theme-hub",
+    "upstream_deleted": true
 }
