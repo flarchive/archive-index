@@ -1,0 +1,166 @@
+{
+    "package": "kbexit/markdown-widget",
+    "upstream": "https://linkrobins.com/KBExit/flarum-markdown-widget",
+    "versions": [
+        {
+            "version": "v2.0.2",
+            "tag": "v2.0.2",
+            "upstream_commit": "cf9cc459d4117288d9484c82379aa7d6167cd012",
+            "released": "2026-12-26T00:11:57+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/KBExit/flarum-markdown-widget"
+        },
+        {
+            "version": "v2.0.1",
+            "tag": "v2.0.1",
+            "upstream_commit": "04fd7eb0388fddbe74e26659e34a466b4319838a",
+            "released": "2026-12-26T00:03:08+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/KBExit/flarum-markdown-widget"
+        },
+        {
+            "version": "v2.0.0",
+            "tag": "v2.0.0",
+            "upstream_commit": "e72b41054eb8956781c49571d135553f406c79a2",
+            "released": "2026-12-19T05:37:04+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-markdown-widget"
+        },
+        {
+            "version": "v1.2.7",
+            "tag": "v1.2.7",
+            "upstream_commit": "c7ef46d5a3d561efa530ad65c7973da0078301c5",
+            "released": "2026-12-13T21:52:37+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-markdown-widget"
+        },
+        {
+            "version": "v1.2.6",
+            "tag": "v1.2.6",
+            "upstream_commit": "14a34e33668c987b8085a4b6943e980141cba473",
+            "released": "2026-11-04T01:44:22+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-markdown-widget"
+        },
+        {
+            "version": "v1.2.5",
+            "tag": "v1.2.5",
+            "upstream_commit": "067027f7a51dbaa8b6235c532aa89afaf0b807f2",
+            "released": "2026-10-19T18:47:58+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-markdown-widget"
+        },
+        {
+            "version": "v1.2.3",
+            "tag": "v1.2.3",
+            "upstream_commit": "26bdc470736569379747681e68bfb193b814e175",
+            "released": "2026-10-13T01:18:36+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-markdown-widget"
+        },
+        {
+            "version": "v1.2.2",
+            "tag": "v1.2.2",
+            "upstream_commit": "755ba50b7fd853ff6b88a646ede596c1cc871326",
+            "released": "2026-10-10T20:25:33+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-markdown-widget"
+        },
+        {
+            "version": "v1.2.1",
+            "tag": "v1.2.1",
+            "upstream_commit": "2bb035dc94172467bd05d147039aeb8b1bca0b28",
+            "released": "2026-08-12T23:36:02+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-markdown-widget"
+        },
+        {
+            "version": "v1.2.0",
+            "tag": "v1.2.0",
+            "upstream_commit": "df512915599303d71c4172ef118a46b555558fa7",
+            "released": "2026-07-23T22:54:00+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-markdown-widget"
+        },
+        {
+            "version": "v1.1.2",
+            "tag": "v1.1.2",
+            "upstream_commit": "5dd1a817e13edd9ca79f5fe8da126076ed812447",
+            "released": "2026-07-04T19:22:36+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-markdown-widget"
+        },
+        {
+            "version": "v1.1.1",
+            "tag": "v1.1.1",
+            "upstream_commit": "0c155ea0f3be0c4edec13978fd8cac250ab1b622",
+            "released": "2026-05-31T00:21:19+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-markdown-widget"
+        },
+        {
+            "version": "v1.1.0",
+            "tag": "v1.1.0",
+            "upstream_commit": "f55f1ccf0dc1e28e91cb1e60161a7edf1e255b9e",
+            "released": "2026-05-28T01:06:43+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-markdown-widget"
+        },
+        {
+            "version": "v1.0.0",
+            "tag": "v1.0.0",
+            "upstream_commit": "ffedcc358d762b511aaba96fcd38b8d52d008dfc",
+            "released": "2026-05-10T18:59:26+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-markdown-widget"
+        }
+    ],
+    "archive_status": "host_unsupported",
+    "archive_notice": "Upstream repository is hosted outside GitHub. Release history and compatibility remain indexed via Packagist; source code archiving currently supports GitHub repositories only.",
+    "packagistUrl": "https://packagist.org/packages/kbexit/markdown-widget",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null
+}

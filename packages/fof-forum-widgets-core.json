@@ -6,6 +6,61 @@
     "archive_notice": "Maintained by official / recognized organizations (Flarum Foundation / Friends of Flarum). Code archiving omitted due to active upstream maintenance.",
     "versions": [
         {
+            "version": "2.0.4",
+            "tag": "2.0.4",
+            "upstream_commit": "17cf56989a3e35522eb982074c53b7546a4a24c7",
+            "released": "2026-12-22T20:24:35+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/forum-widgets-core/tree/2.0.4"
+        },
+        {
+            "version": "2.0.3",
+            "tag": "2.0.3",
+            "upstream_commit": "757fffeb9fc67c6f3b07122f0001e25227ea0504",
+            "released": "2026-12-21T07:34:22+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/forum-widgets-core/tree/2.0.3"
+        },
+        {
+            "version": "2.0.2",
+            "tag": "2.0.2",
+            "upstream_commit": "18ac573051572c1bbd5baf45c19729fe5ab5aae8",
+            "released": "2026-10-14T08:57:56+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/forum-widgets-core/tree/2.0.2"
+        },
+        {
+            "version": "2.0.1",
+            "tag": "2.0.1",
+            "upstream_commit": "fe89733dd8d85df8e343a56b43a0ffff85bca5f4",
+            "released": "2026-10-14T08:08:13+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/forum-widgets-core/tree/2.0.1"
+        },
+        {
+            "version": "2.0.0",
+            "tag": "2.0.0",
+            "upstream_commit": "8c6c5d7a7180b2b626364b3b7e79d77ce04e3373",
+            "released": "2026-10-10T13:40:32+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/forum-widgets-core/tree/2.0.0"
+        },
+        {
             "version": "2.0.0-beta.3",
             "tag": "2.0.0-beta.3",
             "upstream_commit": "426000f0f269aab94b84630451ae3daac352bb1d",
@@ -50,8 +105,6 @@
             "browse_url": "https://github.com/FriendsOfFlarum/forum-widgets-core/tree/1.0.0"
         }
     ],
-    "archive_repo": "friendsofflarum-forum-widgets-core",
-    "archive_repo_url": "https://github.com/flarchive/friendsofflarum-forum-widgets-core",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

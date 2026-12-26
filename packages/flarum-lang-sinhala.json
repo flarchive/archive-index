@@ -4,88 +4,59 @@
     "packagistUrl": "https://packagist.org/packages/flarum-lang/sinhala",
     "versions": [
         {
-            "version": "0.4.0",
-            "tag": "0.4.0",
-            "upstream_commit": "e36fb6539ec7bc33444f7cbfceff001dadabbf2b",
-            "released": "2021-06-27T23:30:42+00:00",
-            "archived": "2026-10-03",
+            "version": "2.0.6",
+            "tag": "2.0.6",
+            "upstream_commit": "a5c8745827722a231eaea51c8e106715b0c977db",
+            "released": "2026-12-02T11:48:53+00:00",
             "license": "MIT",
-            "flarum": "^1.0",
             "source": "upstream",
             "status": "trusted_upstream",
-            "browse_url": "https://github.com/flarum-lang/sinhala/tree/0.4.0"
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/flarum-lang/sinhala/tree/2.0.6"
         },
         {
-            "version": "0.5.0",
-            "tag": "0.5.0",
-            "upstream_commit": "0984babcbd31bf79f405502a502a70c6256d3e3a",
-            "released": "2021-07-01T18:58:43+00:00",
-            "archived": "2026-10-03",
+            "version": "2.0.5",
+            "tag": "2.0.5",
+            "upstream_commit": "57be4fb1473297cc64a8a5f70f48b26ee62c46f5",
+            "released": "2026-11-21T20:36:41+00:00",
             "license": "MIT",
-            "flarum": "^1.0",
             "source": "upstream",
             "status": "trusted_upstream",
-            "browse_url": "https://github.com/flarum-lang/sinhala/tree/0.5.0"
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/flarum-lang/sinhala/tree/2.0.5"
         },
         {
-            "version": "0.5.1",
-            "tag": "0.5.1",
-            "upstream_commit": "a8abdf90df8544d31391d84b0016365ea6b2c76d",
-            "released": "2021-07-14T05:01:00+00:00",
-            "archived": "2026-10-03",
+            "version": "1.0.1",
+            "tag": "1.0.1",
+            "upstream_commit": "ca62760d7b5eff667c6b04d7b5f6f1dfc96a513e",
+            "released": "2026-11-21T20:35:45+00:00",
             "license": "MIT",
-            "flarum": "^1.0",
             "source": "upstream",
             "status": "trusted_upstream",
-            "browse_url": "https://github.com/flarum-lang/sinhala/tree/0.5.1"
-        },
-        {
-            "version": "0.5.2",
-            "tag": "0.5.2",
-            "upstream_commit": "4b2aa59849d2273a091a76ca6ec97658e0a78c07",
-            "released": "2022-01-12T02:51:15+00:00",
-            "archived": "2026-10-03",
-            "license": "MIT",
-            "flarum": "^1.0",
-            "source": "upstream",
-            "status": "trusted_upstream",
-            "browse_url": "https://github.com/flarum-lang/sinhala/tree/0.5.2"
-        },
-        {
-            "version": "0.6.0",
-            "tag": "0.6.0",
-            "upstream_commit": "43de1c93937c64a6abe8ca552421d20728ef6321",
-            "released": "2023-08-12T20:08:14+00:00",
-            "archived": "2026-10-03",
-            "license": "MIT",
             "flarum": "^1.3",
-            "source": "upstream",
-            "status": "trusted_upstream",
-            "browse_url": "https://github.com/flarum-lang/sinhala/tree/0.6.0"
+            "browse_url": "https://github.com/flarum-lang/sinhala/tree/1.0.1"
         },
         {
-            "version": "0.6.1",
-            "tag": "0.6.1",
-            "upstream_commit": "24d3780c8e8099d2662e8aad261cd6a084004102",
-            "released": "2024-05-13T19:28:56+00:00",
-            "archived": "2026-10-03",
+            "version": "2.0.4",
+            "tag": "2.0.4",
+            "upstream_commit": "4089222fdc0086e8fc887e2a12edf63758c62c7b",
+            "released": "2026-11-03T11:23:10+00:00",
             "license": "MIT",
-            "flarum": "^1.3",
             "source": "upstream",
             "status": "trusted_upstream",
-            "browse_url": "https://github.com/flarum-lang/sinhala/tree/0.6.1"
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/flarum-lang/sinhala/tree/2.0.4"
         },
         {
-            "version": "0.6.2",
-            "tag": "0.6.2",
-            "upstream_commit": "00a50f5efbf002ec2150462f355f0fbc2133e49d",
-            "released": "2024-11-08T12:53:59+00:00",
-            "archived": "2026-10-03",
+            "version": "2.0.3",
+            "tag": "2.0.3",
+            "upstream_commit": "79fa876d07fd54fe2f68062bdf79e325d1cfdb5d",
+            "released": "2026-10-26T17:51:23+00:00",
             "license": "MIT",
-            "flarum": "^1.3",
             "source": "upstream",
             "status": "trusted_upstream",
-            "browse_url": "https://github.com/flarum-lang/sinhala/tree/0.6.2"
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/flarum-lang/sinhala/tree/2.0.3"
         },
         {
             "version": "1.0.0",
@@ -100,16 +71,16 @@
             "browse_url": "https://github.com/flarum-lang/sinhala/tree/1.0.0"
         },
         {
-            "version": "2.0.0",
-            "tag": "2.0.0",
-            "upstream_commit": "bd2f95e1e6b9133bb1da92289aadd123973bbda0",
-            "released": "2026-04-18T16:53:24+00:00",
+            "version": "2.0.2",
+            "tag": "2.0.2",
+            "upstream_commit": "f1ff1e1c101ef16acdc34cfa8ec2045d4684b9d3",
+            "released": "2026-06-16T23:42:17+00:00",
             "archived": "2026-10-03",
             "license": "MIT",
             "flarum": "^2.0",
             "source": "upstream",
             "status": "trusted_upstream",
-            "browse_url": "https://github.com/flarum-lang/sinhala/tree/2.0.0"
+            "browse_url": "https://github.com/flarum-lang/sinhala/tree/2.0.2"
         },
         {
             "version": "2.0.1",
@@ -124,28 +95,112 @@
             "browse_url": "https://github.com/flarum-lang/sinhala/tree/2.0.1"
         },
         {
-            "version": "2.0.2",
-            "tag": "2.0.2",
-            "upstream_commit": "f1ff1e1c101ef16acdc34cfa8ec2045d4684b9d3",
-            "released": "2026-06-16T23:42:17+00:00",
+            "version": "2.0.0",
+            "tag": "2.0.0",
+            "upstream_commit": "bd2f95e1e6b9133bb1da92289aadd123973bbda0",
+            "released": "2026-04-18T16:53:24+00:00",
             "archived": "2026-10-03",
             "license": "MIT",
             "flarum": "^2.0",
             "source": "upstream",
             "status": "trusted_upstream",
-            "browse_url": "https://github.com/flarum-lang/sinhala/tree/2.0.2"
+            "browse_url": "https://github.com/flarum-lang/sinhala/tree/2.0.0"
         },
         {
-            "version": "v0.1.0",
-            "tag": "v0.1.0",
-            "upstream_commit": "93f2af6fb7168d6a6db6843f8c447373707f3789",
-            "released": "2021-06-15T19:51:30+00:00",
+            "version": "0.6.2",
+            "tag": "0.6.2",
+            "upstream_commit": "00a50f5efbf002ec2150462f355f0fbc2133e49d",
+            "released": "2024-11-08T12:53:59+00:00",
+            "archived": "2026-10-03",
+            "license": "MIT",
+            "flarum": "^1.3",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "browse_url": "https://github.com/flarum-lang/sinhala/tree/0.6.2"
+        },
+        {
+            "version": "0.6.1",
+            "tag": "0.6.1",
+            "upstream_commit": "24d3780c8e8099d2662e8aad261cd6a084004102",
+            "released": "2024-05-13T19:28:56+00:00",
+            "archived": "2026-10-03",
+            "license": "MIT",
+            "flarum": "^1.3",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "browse_url": "https://github.com/flarum-lang/sinhala/tree/0.6.1"
+        },
+        {
+            "version": "0.6.0",
+            "tag": "0.6.0",
+            "upstream_commit": "43de1c93937c64a6abe8ca552421d20728ef6321",
+            "released": "2023-08-12T20:08:14+00:00",
+            "archived": "2026-10-03",
+            "license": "MIT",
+            "flarum": "^1.3",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "browse_url": "https://github.com/flarum-lang/sinhala/tree/0.6.0"
+        },
+        {
+            "version": "0.5.2",
+            "tag": "0.5.2",
+            "upstream_commit": "4b2aa59849d2273a091a76ca6ec97658e0a78c07",
+            "released": "2022-01-12T02:51:15+00:00",
             "archived": "2026-10-03",
             "license": "MIT",
             "flarum": "^1.0",
             "source": "upstream",
             "status": "trusted_upstream",
-            "browse_url": "https://github.com/flarum-lang/sinhala/tree/v0.1.0"
+            "browse_url": "https://github.com/flarum-lang/sinhala/tree/0.5.2"
+        },
+        {
+            "version": "0.5.1",
+            "tag": "0.5.1",
+            "upstream_commit": "a8abdf90df8544d31391d84b0016365ea6b2c76d",
+            "released": "2021-07-14T05:01:00+00:00",
+            "archived": "2026-10-03",
+            "license": "MIT",
+            "flarum": "^1.0",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "browse_url": "https://github.com/flarum-lang/sinhala/tree/0.5.1"
+        },
+        {
+            "version": "0.5.0",
+            "tag": "0.5.0",
+            "upstream_commit": "0984babcbd31bf79f405502a502a70c6256d3e3a",
+            "released": "2021-07-01T18:58:43+00:00",
+            "archived": "2026-10-03",
+            "license": "MIT",
+            "flarum": "^1.0",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "browse_url": "https://github.com/flarum-lang/sinhala/tree/0.5.0"
+        },
+        {
+            "version": "0.4.0",
+            "tag": "0.4.0",
+            "upstream_commit": "e36fb6539ec7bc33444f7cbfceff001dadabbf2b",
+            "released": "2021-06-27T23:30:42+00:00",
+            "archived": "2026-10-03",
+            "license": "MIT",
+            "flarum": "^1.0",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "browse_url": "https://github.com/flarum-lang/sinhala/tree/0.4.0"
+        },
+        {
+            "version": "v0.3.0",
+            "tag": "v0.3.0",
+            "upstream_commit": "25313f8f3af0bccb48c1221048a2c0d5686d3cc3",
+            "released": "2021-06-16T21:50:41+00:00",
+            "archived": "2026-10-03",
+            "license": "MIT",
+            "flarum": "^1.0",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "browse_url": "https://github.com/flarum-lang/sinhala/tree/v0.3.0"
         },
         {
             "version": "v0.2.0",
@@ -160,22 +215,20 @@
             "browse_url": "https://github.com/flarum-lang/sinhala/tree/v0.2.0"
         },
         {
-            "version": "v0.3.0",
-            "tag": "v0.3.0",
-            "upstream_commit": "25313f8f3af0bccb48c1221048a2c0d5686d3cc3",
-            "released": "2021-06-16T21:50:41+00:00",
+            "version": "v0.1.0",
+            "tag": "v0.1.0",
+            "upstream_commit": "93f2af6fb7168d6a6db6843f8c447373707f3789",
+            "released": "2021-06-15T19:51:30+00:00",
             "archived": "2026-10-03",
             "license": "MIT",
             "flarum": "^1.0",
             "source": "upstream",
             "status": "trusted_upstream",
-            "browse_url": "https://github.com/flarum-lang/sinhala/tree/v0.3.0"
+            "browse_url": "https://github.com/flarum-lang/sinhala/tree/v0.1.0"
         }
     ],
     "archive_status": "trusted_upstream",
     "archive_notice": "Official Flarum localization repository maintained directly by Friends of Flarum / Flarum. Code archiving omitted; tracked from upstream.",
-    "archive_repo": "flarum-lang-sinhala",
-    "archive_repo_url": "https://github.com/flarchive/flarum-lang-sinhala",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

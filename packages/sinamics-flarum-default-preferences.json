@@ -28,8 +28,6 @@
             "status": "unavailable"
         }
     ],
-    "archive_repo": "sinamics-flarum-default-preferences",
-    "archive_repo_url": "https://github.com/flarchive/sinamics-flarum-default-preferences",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

@@ -4,16 +4,26 @@
     "packagistUrl": "https://packagist.org/packages/flarum-lang/telugu",
     "versions": [
         {
-            "version": "1.0.0",
-            "tag": "1.0.0",
-            "upstream_commit": "c54253cfb0f5d1f8c8734cf1ad1a043462ad4b09",
-            "released": "2026-09-30T07:51:51+00:00",
-            "archived": "2026-10-03",
+            "version": "1.0.1",
+            "tag": "1.0.1",
+            "upstream_commit": "c96f5365bf62c96c33ab622c177451c0c9115332",
+            "released": "2026-11-23T08:31:44+00:00",
             "license": "MIT",
-            "flarum": "^1.4",
             "source": "upstream",
             "status": "trusted_upstream",
-            "browse_url": "https://github.com/flarum-lang/telugu/tree/1.0.0"
+            "flarum": "^1.4",
+            "browse_url": "https://github.com/flarum-lang/telugu/tree/1.0.1"
+        },
+        {
+            "version": "2.0.1",
+            "tag": "2.0.1",
+            "upstream_commit": "7c7e66589829c9d0d28b4f68095070f69f034c64",
+            "released": "2026-11-23T06:07:06+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/flarum-lang/telugu/tree/2.0.1"
         },
         {
             "version": "2.0.0",
@@ -26,12 +36,22 @@
             "source": "upstream",
             "status": "trusted_upstream",
             "browse_url": "https://github.com/flarum-lang/telugu/tree/2.0.0"
+        },
+        {
+            "version": "1.0.0",
+            "tag": "1.0.0",
+            "upstream_commit": "c54253cfb0f5d1f8c8734cf1ad1a043462ad4b09",
+            "released": "2026-09-30T07:51:51+00:00",
+            "archived": "2026-10-03",
+            "license": "MIT",
+            "flarum": "^1.4",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "browse_url": "https://github.com/flarum-lang/telugu/tree/1.0.0"
         }
     ],
     "archive_status": "trusted_upstream",
     "archive_notice": "Official Flarum localization repository maintained directly by Friends of Flarum / Flarum. Code archiving omitted; tracked from upstream.",
-    "archive_repo": "flarum-lang-telugu",
-    "archive_repo_url": "https://github.com/flarchive/flarum-lang-telugu",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

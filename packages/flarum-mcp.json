@@ -1,0 +1,78 @@
+{
+    "package": "flarum/mcp",
+    "upstream": "https://github.com/flarum/mcp",
+    "versions": [
+        {
+            "version": "v2.1.0",
+            "tag": "v2.1.0",
+            "upstream_commit": "eb08ebb7c1dfa998c4e596984860ed3c864a13b4",
+            "released": "2026-12-20T21:22:59+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0",
+            "browse_url": "https://github.com/flarum/mcp/tree/v2.1.0"
+        },
+        {
+            "version": "v2.1.0-beta.5",
+            "tag": "v2.1.0-beta.5",
+            "upstream_commit": "b72073266c6cdc68f61bdbf2c4bfa2f94de14f27",
+            "released": "2026-12-17T13:33:35+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0-beta.5",
+            "browse_url": "https://github.com/flarum/mcp/tree/v2.1.0-beta.5"
+        },
+        {
+            "version": "v2.1.0-beta.4",
+            "tag": "v2.1.0-beta.4",
+            "upstream_commit": "613ceced0e7b0e6c7148066855ef60140e623cfe",
+            "released": "2026-12-09T07:45:43+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0-beta.4",
+            "browse_url": "https://github.com/flarum/mcp/tree/v2.1.0-beta.4"
+        },
+        {
+            "version": "v2.1.0-beta.3",
+            "tag": "v2.1.0-beta.3",
+            "upstream_commit": "32d14928b2bbb8371e29c2c2efe6c9b9bc325079",
+            "released": "2026-12-04T15:47:33+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0-beta.3",
+            "browse_url": "https://github.com/flarum/mcp/tree/v2.1.0-beta.3"
+        },
+        {
+            "version": "v2.1.0-beta.2",
+            "tag": "v2.1.0-beta.2",
+            "upstream_commit": "310e473c8bfaef3e20dbee82c508b377afa98467",
+            "released": "2026-11-28T12:01:16+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0-beta.2",
+            "browse_url": "https://github.com/flarum/mcp/tree/v2.1.0-beta.2"
+        },
+        {
+            "version": "v2.1.0-beta.1",
+            "tag": "v2.1.0-beta.1",
+            "upstream_commit": "8eb551b513ba6f528853e9d0d06dbd7aa88ee2a6",
+            "released": "2026-11-23T17:50:43+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1",
+            "browse_url": "https://github.com/flarum/mcp/tree/v2.1.0-beta.1"
+        }
+    ],
+    "archive_status": "trusted_upstream",
+    "archive_notice": "Maintained by official / recognized organizations (Flarum Foundation / Friends of Flarum). Code archiving omitted due to active upstream maintenance.",
+    "packagistUrl": "https://packagist.org/packages/flarum/mcp",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null
+}

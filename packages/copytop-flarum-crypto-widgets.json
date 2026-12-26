@@ -1,0 +1,23 @@
+{
+    "package": "copytop/flarum-crypto-widgets",
+    "upstream": "https://bitbucket.org/copytop/flarum-crypto-widgets",
+    "versions": [
+        {
+            "version": "v0.1.0",
+            "tag": "v0.1.0",
+            "upstream_commit": "bc99d2b6b6182abaefc240393a4f301f65505ba6",
+            "released": "2026-12-13T18:17:23+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://bitbucket.org/copytop/flarum-crypto-widgets"
+        }
+    ],
+    "archive_status": "host_unsupported",
+    "archive_notice": "Upstream repository is hosted outside GitHub. Release history and compatibility remain indexed via Packagist; source code archiving currently supports GitHub repositories only.",
+    "packagistUrl": "https://packagist.org/packages/copytop/flarum-crypto-widgets",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null
+}

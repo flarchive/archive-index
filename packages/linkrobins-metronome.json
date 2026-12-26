@@ -32,5 +32,5 @@
     "archive_repo_url": "https://github.com/flarchive/linkrobins-metronome",
     "is_fork": false,
     "fork_parent": null,
-    "abandoned": null
+    "abandoned": "kbexit/metronome"
 }

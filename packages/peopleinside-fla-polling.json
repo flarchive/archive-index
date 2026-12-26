@@ -1,7 +1,6 @@
 {
     "package": "peopleinside/fla-polling",
     "upstream": "https://github.com/PeopleInside/fla-polling",
-    "packagistUrl": "https://packagist.org/packages/peopleinside/fla-polling",
     "versions": [
         {
             "version": "1.0",
@@ -248,5 +247,7 @@
     "archive_repo_url": "https://github.com/flarchive/peopleinside-fla-polling",
     "is_fork": false,
     "fork_parent": null,
-    "abandoned": "flarum/pusher"
+    "abandoned": "flarum/pusher",
+    "deleted_on_packagist": true,
+    "upstream_deleted": true
 }

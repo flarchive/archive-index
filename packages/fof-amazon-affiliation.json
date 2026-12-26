@@ -6,6 +6,39 @@
     "archive_notice": "Maintained by official / recognized organizations (Flarum Foundation / Friends of Flarum). Code archiving omitted due to active upstream maintenance.",
     "versions": [
         {
+            "version": "2.0.2",
+            "tag": "2.0.2",
+            "upstream_commit": "663b15e2ee0ceb8c0ab6e85a35886f7b37cb20d6",
+            "released": "2026-12-22T12:47:17+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.1",
+            "browse_url": "https://github.com/FriendsOfFlarum/amazon-affiliation/tree/2.0.2"
+        },
+        {
+            "version": "2.0.1",
+            "tag": "2.0.1",
+            "upstream_commit": "1ffaebe372e30497cf580d83b5189d99dcc8ed1e",
+            "released": "2026-12-21T07:36:12+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/amazon-affiliation/tree/2.0.1"
+        },
+        {
+            "version": "2.0.0",
+            "tag": "2.0.0",
+            "upstream_commit": "ce715f0c56f5f10d358f61d2e520ce3bb568c843",
+            "released": "2026-10-23T10:41:15+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/amazon-affiliation/tree/2.0.0"
+        },
+        {
             "version": "2.0.0-beta.1",
             "tag": "2.0.0-beta.1",
             "upstream_commit": "7710c68c91bf83ed1e7bb94b7fe0d4f4b536a4f6",
@@ -160,8 +193,6 @@
             "browse_url": "https://github.com/FriendsOfFlarum/amazon-affiliation/tree/0.1.0"
         }
     ],
-    "archive_repo": "friendsofflarum-amazon-affiliation",
-    "archive_repo_url": "https://github.com/flarchive/friendsofflarum-amazon-affiliation",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

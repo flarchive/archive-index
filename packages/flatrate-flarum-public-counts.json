@@ -1,0 +1,23 @@
+{
+    "package": "flatrate/flarum-public-counts",
+    "upstream": "https://github.com/mrkcntrmn/flatrate-flarum-public-counts",
+    "versions": [
+        {
+            "version": "v0.1.0",
+            "tag": "v0.1.0",
+            "upstream_commit": "a04c55739e8abf8f908ce1310e58dc4f0f03386c",
+            "released": "2026-10-20T01:22:38+00:00",
+            "license": "proprietary",
+            "source": "metadata-only",
+            "status": "license_restricted",
+            "flarum": "^1.8.19",
+            "browse_url": "https://github.com/mrkcntrmn/flatrate-flarum-public-counts/tree/v0.1.0"
+        }
+    ],
+    "archive_status": "license_restricted",
+    "archive_notice": "Code archiving omitted due to copyright or license restrictions (proprietary). Metadata and release history indexed via Packagist.",
+    "packagistUrl": "https://packagist.org/packages/flatrate/flarum-public-counts",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null
+}

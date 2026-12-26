@@ -4,16 +4,48 @@
     "packagistUrl": "https://packagist.org/packages/flarum-lang/portuguese",
     "versions": [
         {
-            "version": "1.0.0",
-            "tag": "1.0.0",
-            "upstream_commit": "4e45959c2a3a1196019f6d200374217f774dcd09",
-            "released": "2026-09-30T07:48:19+00:00",
-            "archived": "2026-10-03",
+            "version": "2.0.3",
+            "tag": "2.0.3",
+            "upstream_commit": "2cbf9233e62b214b3546228d337af886a79101d5",
+            "released": "2026-12-23T22:40:07+00:00",
             "license": "MIT",
-            "flarum": "^1.0",
             "source": "upstream",
             "status": "trusted_upstream",
-            "browse_url": "https://github.com/flarum-lang/portuguese/tree/1.0.0"
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/flarum-lang/portuguese/tree/2.0.3"
+        },
+        {
+            "version": "1.0.1",
+            "tag": "1.0.1",
+            "upstream_commit": "84172e7c14205ff8f1ac46f02703b99349f477b4",
+            "released": "2026-11-23T08:27:30+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^1.0",
+            "browse_url": "https://github.com/flarum-lang/portuguese/tree/1.0.1"
+        },
+        {
+            "version": "2.0.2",
+            "tag": "2.0.2",
+            "upstream_commit": "de716b56464b21244879f474e29f975866b615bc",
+            "released": "2026-11-23T06:02:27+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/flarum-lang/portuguese/tree/2.0.2"
+        },
+        {
+            "version": "2.0.1",
+            "tag": "2.0.1",
+            "upstream_commit": "f77cf0115cd77547a2508e679d12e39cc8f69361",
+            "released": "2026-11-03T10:45:21+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/flarum-lang/portuguese/tree/2.0.1"
         },
         {
             "version": "2.0.0",
@@ -26,12 +58,22 @@
             "source": "upstream",
             "status": "trusted_upstream",
             "browse_url": "https://github.com/flarum-lang/portuguese/tree/2.0.0"
+        },
+        {
+            "version": "1.0.0",
+            "tag": "1.0.0",
+            "upstream_commit": "4e45959c2a3a1196019f6d200374217f774dcd09",
+            "released": "2026-09-30T07:48:19+00:00",
+            "archived": "2026-10-03",
+            "license": "MIT",
+            "flarum": "^1.0",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "browse_url": "https://github.com/flarum-lang/portuguese/tree/1.0.0"
         }
     ],
     "archive_status": "trusted_upstream",
     "archive_notice": "Official Flarum localization repository maintained directly by Friends of Flarum / Flarum. Code archiving omitted; tracked from upstream.",
-    "archive_repo": "flarum-lang-portuguese",
-    "archive_repo_url": "https://github.com/flarchive/flarum-lang-portuguese",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

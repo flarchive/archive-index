@@ -6,6 +6,28 @@
     "archive_notice": "Maintained by official / recognized organizations (Flarum Foundation / Friends of Flarum). Code archiving omitted due to active upstream maintenance.",
     "versions": [
         {
+            "version": "2.0.1",
+            "tag": "2.0.1",
+            "upstream_commit": "a31b612e05bb877d24ce225fea1f7808477bdb84",
+            "released": "2026-11-20T15:23:51+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/merge-discussions/tree/2.0.1"
+        },
+        {
+            "version": "2.0.0",
+            "tag": "2.0.0",
+            "upstream_commit": "e268f8558b98151f3f9a8ec9c0c857ff59907a1a",
+            "released": "2026-11-01T20:14:42+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/merge-discussions/tree/2.0.0"
+        },
+        {
             "version": "2.0.0-beta.4",
             "tag": "2.0.0-beta.4",
             "upstream_commit": "ea1d1529ea56b30aa3487d5cb9a9a3d0544ca6e2",
@@ -380,8 +402,6 @@
             "browse_url": "https://github.com/FriendsOfFlarum/merge-discussions/tree/0.1.0"
         }
     ],
-    "archive_repo": "friendsofflarum-merge-discussions",
-    "archive_repo_url": "https://github.com/flarchive/friendsofflarum-merge-discussions",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

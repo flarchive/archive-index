@@ -6,6 +6,94 @@
     "archive_notice": "Maintained by official / recognized organizations (Flarum Foundation / Friends of Flarum). Code archiving omitted due to active upstream maintenance.",
     "versions": [
         {
+            "version": "v2.1.0",
+            "tag": "v2.1.0",
+            "upstream_commit": "df117ac62435415777c5e44b05b2c00ce97262ef",
+            "released": "2026-12-18T08:27:21+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0",
+            "browse_url": "https://github.com/flarum/emoji/tree/v2.1.0"
+        },
+        {
+            "version": "v2.1.0-beta.5",
+            "tag": "v2.1.0-beta.5",
+            "upstream_commit": "36b3da9462e9a5eb80e57da65ed23cd051245343",
+            "released": "2026-12-17T13:33:35+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0-beta.5",
+            "browse_url": "https://github.com/flarum/emoji/tree/v2.1.0-beta.5"
+        },
+        {
+            "version": "v2.1.0-beta.4",
+            "tag": "v2.1.0-beta.4",
+            "upstream_commit": "802b891fd91c434cea5a7591a5997a53965eea30",
+            "released": "2026-12-09T07:45:43+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0-beta.4",
+            "browse_url": "https://github.com/flarum/emoji/tree/v2.1.0-beta.4"
+        },
+        {
+            "version": "v2.1.0-beta.3",
+            "tag": "v2.1.0-beta.3",
+            "upstream_commit": "b3b66ba45169c047f48d2c07fa4d964dc3b05676",
+            "released": "2026-12-04T15:47:33+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0-beta.3",
+            "browse_url": "https://github.com/flarum/emoji/tree/v2.1.0-beta.3"
+        },
+        {
+            "version": "v2.1.0-beta.2",
+            "tag": "v2.1.0-beta.2",
+            "upstream_commit": "85439d624ceeaf5e50c90469cd7f4d78aab40c66",
+            "released": "2026-11-28T12:01:16+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0-beta.2",
+            "browse_url": "https://github.com/flarum/emoji/tree/v2.1.0-beta.2"
+        },
+        {
+            "version": "v2.1.0-beta.1",
+            "tag": "v2.1.0-beta.1",
+            "upstream_commit": "d5d741f2cb26d271efe6cc6939b8b27c24fece9f",
+            "released": "2026-11-09T15:35:12+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1",
+            "browse_url": "https://github.com/flarum/emoji/tree/v2.1.0-beta.1"
+        },
+        {
+            "version": "v2.0.1",
+            "tag": "v2.0.1",
+            "upstream_commit": "7668d644e2e984dbfd055027c7f801dbc1fc487b",
+            "released": "2026-10-11T08:18:02+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/flarum/emoji/tree/v2.0.1"
+        },
+        {
+            "version": "v2.0.0",
+            "tag": "v2.0.0",
+            "upstream_commit": "040b29fd39a2771c1b321f57609f77fc0539f32b",
+            "released": "2026-10-04T12:57:20+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/flarum/emoji/tree/v2.0.0"
+        },
+        {
             "version": "v2.0.0-rc.8",
             "tag": "v2.0.0-rc.8",
             "upstream_commit": "01babfc491a3814f7cd68fc399a50285c5192284",
@@ -424,8 +512,6 @@
             "browse_url": "https://github.com/flarum/emoji/tree/v0.1.0-beta.3"
         }
     ],
-    "archive_repo": "flarum-emoji",
-    "archive_repo_url": "https://github.com/flarchive/flarum-emoji",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

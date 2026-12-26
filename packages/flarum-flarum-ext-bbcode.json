@@ -6,6 +6,94 @@
     "archive_notice": "Maintained by official / recognized organizations (Flarum Foundation / Friends of Flarum). Code archiving omitted due to active upstream maintenance.",
     "versions": [
         {
+            "version": "v2.1.0",
+            "tag": "v2.1.0",
+            "upstream_commit": "204beb84939e977d8b8525e34f5dd713b711f66f",
+            "released": "2026-12-18T08:27:21+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0",
+            "browse_url": "https://github.com/flarum/bbcode/tree/v2.1.0"
+        },
+        {
+            "version": "v2.1.0-beta.5",
+            "tag": "v2.1.0-beta.5",
+            "upstream_commit": "9105593537a5791b203a3a62432515051ee1a372",
+            "released": "2026-12-17T13:33:35+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0-beta.5",
+            "browse_url": "https://github.com/flarum/bbcode/tree/v2.1.0-beta.5"
+        },
+        {
+            "version": "v2.1.0-beta.4",
+            "tag": "v2.1.0-beta.4",
+            "upstream_commit": "782142f2a6357d01eb1ea0a5f1db792bc747cf11",
+            "released": "2026-12-09T07:45:43+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0-beta.4",
+            "browse_url": "https://github.com/flarum/bbcode/tree/v2.1.0-beta.4"
+        },
+        {
+            "version": "v2.1.0-beta.3",
+            "tag": "v2.1.0-beta.3",
+            "upstream_commit": "67d50d34fff1885b0d16aeb2f61d37b12a2f0370",
+            "released": "2026-12-04T15:47:33+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0-beta.3",
+            "browse_url": "https://github.com/flarum/bbcode/tree/v2.1.0-beta.3"
+        },
+        {
+            "version": "v2.1.0-beta.2",
+            "tag": "v2.1.0-beta.2",
+            "upstream_commit": "5804c631e550a5d6905d0b5620cb7039e1d35173",
+            "released": "2026-11-28T12:01:16+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0-beta.2",
+            "browse_url": "https://github.com/flarum/bbcode/tree/v2.1.0-beta.2"
+        },
+        {
+            "version": "v2.1.0-beta.1",
+            "tag": "v2.1.0-beta.1",
+            "upstream_commit": "ee6c205d31873094de825216ba2607570be1ac84",
+            "released": "2026-10-19T08:24:56+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1",
+            "browse_url": "https://github.com/flarum/bbcode/tree/v2.1.0-beta.1"
+        },
+        {
+            "version": "v2.0.1",
+            "tag": "v2.0.1",
+            "upstream_commit": "1e323b761b712901fb8ee48554a7ef9597790e02",
+            "released": "2026-10-11T08:18:02+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/flarum/bbcode/tree/v2.0.1"
+        },
+        {
+            "version": "v2.0.0",
+            "tag": "v2.0.0",
+            "upstream_commit": "d7f8d0df7fcdb63de48c2a27fa38167e4143f64c",
+            "released": "2026-09-15T15:29:26+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/flarum/bbcode/tree/v2.0.0"
+        },
+        {
             "version": "v2.0.0-rc.8",
             "tag": "v2.0.0-rc.8",
             "upstream_commit": "27cfece1f545dfebf91b30d68ec2d62c444d81af",
@@ -347,8 +435,6 @@
             "browse_url": "https://github.com/flarum/bbcode/tree/v0.1.0-beta.3"
         }
     ],
-    "archive_repo": "flarum-bbcode",
-    "archive_repo_url": "https://github.com/flarchive/flarum-bbcode",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": "flarum/bbcode"

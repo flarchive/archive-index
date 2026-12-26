@@ -6,6 +6,28 @@
     "archive_notice": "Maintained by official / recognized organizations (Flarum Foundation / Friends of Flarum). Code archiving omitted due to active upstream maintenance.",
     "versions": [
         {
+            "version": "v2.0.1",
+            "tag": "v2.0.1",
+            "upstream_commit": "b1ebf40b1e424dad2f4bc323989e74df78439d8f",
+            "released": "2026-10-23T08:15:48+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/move-posts/tree/v2.0.1"
+        },
+        {
+            "version": "v2.0.0",
+            "tag": "v2.0.0",
+            "upstream_commit": "c82189e092fec48bd35d104c471c13fa4661ca8e",
+            "released": "2026-10-11T19:15:36+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/move-posts/tree/v2.0.0"
+        },
+        {
             "version": "v2.0.0-beta.6",
             "tag": "v2.0.0-beta.6",
             "upstream_commit": "b8e743f2794b5136955b8a11661a8d20b8d1680e",
@@ -116,8 +138,6 @@
             "browse_url": "https://github.com/FriendsOfFlarum/move-posts/tree/v1.0.0"
         }
     ],
-    "archive_repo": "friendsofflarum-move-posts",
-    "archive_repo_url": "https://github.com/flarchive/friendsofflarum-move-posts",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

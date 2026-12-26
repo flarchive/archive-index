@@ -4,16 +4,26 @@
     "packagistUrl": "https://packagist.org/packages/flarum-lang/welsh",
     "versions": [
         {
-            "version": "1.0.0",
-            "tag": "1.0.0",
-            "upstream_commit": "1bd334acb9d4299764581ad1f4797f4d8a4bc166",
-            "released": "2026-09-30T07:28:56+00:00",
-            "archived": "2026-10-03",
+            "version": "1.0.1",
+            "tag": "1.0.1",
+            "upstream_commit": "ae8b9b511f5bb8975a29c057d47f15a616cc67a9",
+            "released": "2026-11-23T08:08:25+00:00",
             "license": "MIT",
-            "flarum": "^1.6",
             "source": "upstream",
             "status": "trusted_upstream",
-            "browse_url": "https://github.com/flarum-lang/welsh/tree/1.0.0"
+            "flarum": "^1.6",
+            "browse_url": "https://github.com/flarum-lang/welsh/tree/1.0.1"
+        },
+        {
+            "version": "2.0.1",
+            "tag": "2.0.1",
+            "upstream_commit": "5876fbe3ef2dfe70b5a3e148dba74e832c69eb5f",
+            "released": "2026-11-23T05:45:44+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/flarum-lang/welsh/tree/2.0.1"
         },
         {
             "version": "2.0.0",
@@ -26,12 +36,22 @@
             "source": "upstream",
             "status": "trusted_upstream",
             "browse_url": "https://github.com/flarum-lang/welsh/tree/2.0.0"
+        },
+        {
+            "version": "1.0.0",
+            "tag": "1.0.0",
+            "upstream_commit": "1bd334acb9d4299764581ad1f4797f4d8a4bc166",
+            "released": "2026-09-30T07:28:56+00:00",
+            "archived": "2026-10-03",
+            "license": "MIT",
+            "flarum": "^1.6",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "browse_url": "https://github.com/flarum-lang/welsh/tree/1.0.0"
         }
     ],
     "archive_status": "trusted_upstream",
     "archive_notice": "Official Flarum localization repository maintained directly by Friends of Flarum / Flarum. Code archiving omitted; tracked from upstream.",
-    "archive_repo": "flarum-lang-welsh",
-    "archive_repo_url": "https://github.com/flarchive/flarum-lang-welsh",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

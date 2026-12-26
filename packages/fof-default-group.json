@@ -149,8 +149,6 @@
             "browse_url": "https://github.com/FriendsOfFlarum/default-group/tree/0.1.0"
         }
     ],
-    "archive_repo": "friendsofflarum-default-group",
-    "archive_repo_url": "https://github.com/flarchive/friendsofflarum-default-group",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

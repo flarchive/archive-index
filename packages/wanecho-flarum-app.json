@@ -2,8 +2,8 @@
     "package": "wanecho/flarum-app",
     "upstream": "https://gitee.com/echo886/flarum-app",
     "packagistUrl": "https://packagist.org/packages/wanecho/flarum-app",
-    "archive_status": "license_restricted",
-    "archive_notice": "Code archiving omitted due to copyright or license restrictions (MIT). Metadata and release history indexed via Packagist.",
+    "archive_status": "host_unsupported",
+    "archive_notice": "Upstream repository is hosted outside GitHub. Release history and compatibility remain indexed via Packagist; source code archiving currently supports GitHub repositories only.",
     "versions": [
         {
             "version": "1.0.9",
@@ -116,8 +116,6 @@
             "browse_url": "https://packagist.org/packages/wanecho/flarum-app"
         }
     ],
-    "archive_repo": "wanecho-flarum-app",
-    "archive_repo_url": "https://github.com/flarchive/wanecho-flarum-app",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

@@ -4,28 +4,49 @@
     "packagistUrl": "https://packagist.org/packages/flarum-lang/greek",
     "versions": [
         {
-            "version": "1.0.0",
-            "tag": "1.0.0",
-            "upstream_commit": "d41822aefbef15c90ad9dd81b729bd08fdae2512",
-            "released": "2023-02-12T10:17:35+00:00",
-            "archived": "2026-10-03",
+            "version": "1.0.3",
+            "tag": "1.0.3",
+            "upstream_commit": "f4d13a9a9570d14ae7442cf4aace9dc79bf07f72",
+            "released": "2026-11-23T08:09:21+00:00",
             "license": "MIT",
-            "flarum": "^1.5",
             "source": "upstream",
             "status": "trusted_upstream",
-            "browse_url": "https://github.com/flarum-lang/greek/tree/1.0.0"
+            "flarum": "^1.5",
+            "browse_url": "https://github.com/flarum-lang/greek/tree/1.0.3"
         },
         {
-            "version": "1.0.1",
-            "tag": "1.0.1",
-            "upstream_commit": "080069e1b49db1da06fc77738847a8f99b5a40e6",
-            "released": "2023-02-12T22:55:39+00:00",
-            "archived": "2026-10-03",
+            "version": "2.0.3",
+            "tag": "2.0.3",
+            "upstream_commit": "afe3b71c1cad9c641e308c6656ae9936a3217f82",
+            "released": "2026-11-23T05:46:39+00:00",
             "license": "MIT",
-            "flarum": "^1.5",
             "source": "upstream",
             "status": "trusted_upstream",
-            "browse_url": "https://github.com/flarum-lang/greek/tree/1.0.1"
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/flarum-lang/greek/tree/2.0.3"
+        },
+        {
+            "version": "2.0.2",
+            "tag": "2.0.2",
+            "upstream_commit": "340271f1b73c0227fefea9927fe4565b26b97dcc",
+            "released": "2026-10-27T09:34:36+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/flarum-lang/greek/tree/2.0.2"
+        },
+        {
+            "version": "2.0.1",
+            "tag": "2.0.1",
+            "upstream_commit": "0688fd1a4c4bce75045b4e9a4c35605feeefc211",
+            "released": "2026-09-30T07:36:38+00:00",
+            "archived": "2026-10-03",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "browse_url": "https://github.com/flarum-lang/greek/tree/2.0.1"
         },
         {
             "version": "1.0.2",
@@ -52,22 +73,32 @@
             "browse_url": "https://github.com/flarum-lang/greek/tree/2.0.0"
         },
         {
-            "version": "2.0.1",
-            "tag": "2.0.1",
-            "upstream_commit": "0688fd1a4c4bce75045b4e9a4c35605feeefc211",
-            "released": "2026-09-30T07:36:38+00:00",
+            "version": "1.0.1",
+            "tag": "1.0.1",
+            "upstream_commit": "080069e1b49db1da06fc77738847a8f99b5a40e6",
+            "released": "2023-02-12T22:55:39+00:00",
             "archived": "2026-10-03",
             "license": "MIT",
-            "flarum": "^2.0",
+            "flarum": "^1.5",
             "source": "upstream",
             "status": "trusted_upstream",
-            "browse_url": "https://github.com/flarum-lang/greek/tree/2.0.1"
+            "browse_url": "https://github.com/flarum-lang/greek/tree/1.0.1"
+        },
+        {
+            "version": "1.0.0",
+            "tag": "1.0.0",
+            "upstream_commit": "d41822aefbef15c90ad9dd81b729bd08fdae2512",
+            "released": "2023-02-12T10:17:35+00:00",
+            "archived": "2026-10-03",
+            "license": "MIT",
+            "flarum": "^1.5",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "browse_url": "https://github.com/flarum-lang/greek/tree/1.0.0"
         }
     ],
     "archive_status": "trusted_upstream",
     "archive_notice": "Official Flarum localization repository maintained directly by Friends of Flarum / Flarum. Code archiving omitted; tracked from upstream.",
-    "archive_repo": "flarum-lang-greek",
-    "archive_repo_url": "https://github.com/flarchive/flarum-lang-greek",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

@@ -5,8 +5,6 @@
     "archive_status": "dev_only",
     "archive_notice": "No tagged releases published on Packagist (development branch only). Code archiving requires tagged releases.",
     "versions": [],
-    "archive_repo": "maelsoucaze-french",
-    "archive_repo_url": "https://github.com/flarchive/maelsoucaze-french",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": "maelsoucaze/flarum-ext-french"

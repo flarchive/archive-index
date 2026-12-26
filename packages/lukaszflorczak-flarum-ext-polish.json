@@ -28,8 +28,6 @@
             "status": "unavailable"
         }
     ],
-    "archive_repo": "lukaszflorczak-flarum-ext-polish",
-    "archive_repo_url": "https://github.com/flarchive/lukaszflorczak-flarum-ext-polish",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

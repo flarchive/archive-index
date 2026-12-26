@@ -2,9 +2,31 @@
     "package": "crachecode/flarum-import-fluxbb",
     "upstream": "https://gitlab.com/ubuntu-fr/code/flarum-import-fluxbb",
     "packagistUrl": "https://packagist.org/packages/crachecode/flarum-import-fluxbb",
-    "archive_status": "license_restricted",
-    "archive_notice": "Code archiving omitted due to copyright or license restrictions (GPL-3.0-or-later). Metadata and release history indexed via Packagist.",
+    "archive_status": "host_unsupported",
+    "archive_notice": "Upstream repository is hosted outside GitHub. Release history and compatibility remain indexed via Packagist; source code archiving currently supports GitHub repositories only.",
     "versions": [
+        {
+            "version": "2.0.1",
+            "tag": "2.0.1",
+            "upstream_commit": "fe434ccd5f2e4748dbcbd9a2ac4be552902fe8dd",
+            "released": "2026-11-12T22:51:16+00:00",
+            "license": "GPL-3.0-or-later",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": ">=0.1.0-beta.16 <=0.1.0",
+            "browse_url": "https://gitlab.com/ubuntu-fr/code/flarum-import-fluxbb"
+        },
+        {
+            "version": "2.0.0",
+            "tag": "2.0.0",
+            "upstream_commit": "f6b0dca058a9857d46d0cb6095aedfd6e7d98865",
+            "released": "2026-11-04T16:33:31+00:00",
+            "license": "GPL-3.0-or-later",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": ">=0.1.0-beta.16 <=0.1.0",
+            "browse_url": "https://gitlab.com/ubuntu-fr/code/flarum-import-fluxbb"
+        },
         {
             "version": "1.2.0",
             "tag": "1.2.0",
@@ -72,8 +94,6 @@
             "browse_url": "https://packagist.org/packages/crachecode/flarum-import-fluxbb"
         }
     ],
-    "archive_repo": "crachecode-flarum-import-fluxbb",
-    "archive_repo_url": "https://github.com/flarchive/crachecode-flarum-import-fluxbb",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

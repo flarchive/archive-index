@@ -6,6 +6,39 @@
     "archive_notice": "Maintained by official / recognized organizations (Flarum Foundation / Friends of Flarum). Code archiving omitted due to active upstream maintenance.",
     "versions": [
         {
+            "version": "2.1.0",
+            "tag": "2.1.0",
+            "upstream_commit": "dbc6527f528440e5ec66f0d98640103c731115fc",
+            "released": "2026-11-27T07:34:14+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0-beta.1",
+            "browse_url": "https://github.com/FriendsOfFlarum/recaptcha/tree/2.1.0"
+        },
+        {
+            "version": "2.0.1",
+            "tag": "2.0.1",
+            "upstream_commit": "eb25e96c48d7c5a3545f2c8b1cf380d99e0356f4",
+            "released": "2026-10-31T18:41:35+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0-rc.3",
+            "browse_url": "https://github.com/FriendsOfFlarum/recaptcha/tree/2.0.1"
+        },
+        {
+            "version": "2.0.0",
+            "tag": "2.0.0",
+            "upstream_commit": "00257d71b3890a59f916314a5deab4ab43ac7162",
+            "released": "2026-10-23T16:57:19+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0-rc.3",
+            "browse_url": "https://github.com/FriendsOfFlarum/recaptcha/tree/2.0.0"
+        },
+        {
             "version": "2.0.0-beta.2",
             "tag": "2.0.0-beta.2",
             "upstream_commit": "5b31f5cb67b699e2a277d3c5d73d186a47f374b6",
@@ -248,8 +281,6 @@
             "browse_url": "https://github.com/FriendsOfFlarum/recaptcha/tree/0.1.0"
         }
     ],
-    "archive_repo": "friendsofflarum-recaptcha",
-    "archive_repo_url": "https://github.com/flarchive/friendsofflarum-recaptcha",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

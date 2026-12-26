@@ -4,16 +4,48 @@
     "packagistUrl": "https://packagist.org/packages/flarum-lang/serbian-cyrillic",
     "versions": [
         {
-            "version": "1.0.0",
-            "tag": "1.0.0",
-            "upstream_commit": "7ae0c7f055ad3ebdc9fed50eb54a39f7596b3dec",
-            "released": "2026-09-30T07:51:02+00:00",
-            "archived": "2026-10-03",
+            "version": "2.0.3",
+            "tag": "2.0.3",
+            "upstream_commit": "5290fe951aef0e04752fe3ff80b30b246d260f5e",
+            "released": "2026-12-12T20:14:10+00:00",
             "license": "MIT",
-            "flarum": "^1.6",
             "source": "upstream",
             "status": "trusted_upstream",
-            "browse_url": "https://github.com/flarum-lang/serbian-cyrillic/tree/1.0.0"
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/flarum-lang/serbian-cyrillic/tree/2.0.3"
+        },
+        {
+            "version": "1.0.1",
+            "tag": "1.0.1",
+            "upstream_commit": "5b6ea9d3af20de7e54a853394559a490b105d696",
+            "released": "2026-11-23T08:30:47+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^1.6",
+            "browse_url": "https://github.com/flarum-lang/serbian-cyrillic/tree/1.0.1"
+        },
+        {
+            "version": "2.0.2",
+            "tag": "2.0.2",
+            "upstream_commit": "0154c618436259b0691c1c53ad40a904a451c078",
+            "released": "2026-11-23T06:05:43+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/flarum-lang/serbian-cyrillic/tree/2.0.2"
+        },
+        {
+            "version": "2.0.1",
+            "tag": "2.0.1",
+            "upstream_commit": "b6367d346e919bff9babdf165bac04a0ede55151",
+            "released": "2026-10-27T09:38:54+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/flarum-lang/serbian-cyrillic/tree/2.0.1"
         },
         {
             "version": "2.0.0",
@@ -26,12 +58,22 @@
             "source": "upstream",
             "status": "trusted_upstream",
             "browse_url": "https://github.com/flarum-lang/serbian-cyrillic/tree/2.0.0"
+        },
+        {
+            "version": "1.0.0",
+            "tag": "1.0.0",
+            "upstream_commit": "7ae0c7f055ad3ebdc9fed50eb54a39f7596b3dec",
+            "released": "2026-09-30T07:51:02+00:00",
+            "archived": "2026-10-03",
+            "license": "MIT",
+            "flarum": "^1.6",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "browse_url": "https://github.com/flarum-lang/serbian-cyrillic/tree/1.0.0"
         }
     ],
     "archive_status": "trusted_upstream",
     "archive_notice": "Official Flarum localization repository maintained directly by Friends of Flarum / Flarum. Code archiving omitted; tracked from upstream.",
-    "archive_repo": "flarum-lang-serbian-cyrillic",
-    "archive_repo_url": "https://github.com/flarchive/flarum-lang-serbian-cyrillic",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

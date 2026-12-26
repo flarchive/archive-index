@@ -6,6 +6,94 @@
     "archive_notice": "Maintained by official / recognized organizations (Flarum Foundation / Friends of Flarum). Code archiving omitted due to active upstream maintenance.",
     "versions": [
         {
+            "version": "v2.1.0",
+            "tag": "v2.1.0",
+            "upstream_commit": "769d0248024c2ef05c28939b7707b768808a7f58",
+            "released": "2026-12-18T08:27:21+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0",
+            "browse_url": "https://github.com/flarum/akismet/tree/v2.1.0"
+        },
+        {
+            "version": "v2.1.0-beta.5",
+            "tag": "v2.1.0-beta.5",
+            "upstream_commit": "16569ae8bff8d2d42e3ef86c9e034fce58dfda70",
+            "released": "2026-12-17T13:33:35+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0-beta.5",
+            "browse_url": "https://github.com/flarum/akismet/tree/v2.1.0-beta.5"
+        },
+        {
+            "version": "v2.1.0-beta.4",
+            "tag": "v2.1.0-beta.4",
+            "upstream_commit": "9652a3e55dac1337ee3244ec988d931a18ac5498",
+            "released": "2026-12-09T07:45:43+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0-beta.4",
+            "browse_url": "https://github.com/flarum/akismet/tree/v2.1.0-beta.4"
+        },
+        {
+            "version": "v2.1.0-beta.3",
+            "tag": "v2.1.0-beta.3",
+            "upstream_commit": "dba9c6e1ccff5f060d59fdb5b181c27032453f22",
+            "released": "2026-12-04T15:47:33+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0-beta.3",
+            "browse_url": "https://github.com/flarum/akismet/tree/v2.1.0-beta.3"
+        },
+        {
+            "version": "v2.1.0-beta.2",
+            "tag": "v2.1.0-beta.2",
+            "upstream_commit": "c00644efe3db40f5802037da9aa0eff5a46262cc",
+            "released": "2026-11-28T12:01:16+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0-beta.2",
+            "browse_url": "https://github.com/flarum/akismet/tree/v2.1.0-beta.2"
+        },
+        {
+            "version": "v2.1.0-beta.1",
+            "tag": "v2.1.0-beta.1",
+            "upstream_commit": "9d476b511f02aaf64f38a22920973e0d332c0cec",
+            "released": "2026-11-22T08:55:23+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1",
+            "browse_url": "https://github.com/flarum/akismet/tree/v2.1.0-beta.1"
+        },
+        {
+            "version": "v2.0.1",
+            "tag": "v2.0.1",
+            "upstream_commit": "fab0e0d99058659aa2edfe9121a9a1515cbfa8ce",
+            "released": "2026-10-12T11:07:05+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/flarum/akismet/tree/v2.0.1"
+        },
+        {
+            "version": "v2.0.0",
+            "tag": "v2.0.0",
+            "upstream_commit": "533a7d74bfbe64fecbb71cde5b1dd60b6c593a96",
+            "released": "2026-10-07T15:55:05+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/flarum/akismet/tree/v2.0.0"
+        },
+        {
             "version": "v2.0.0-rc.8",
             "tag": "v2.0.0-rc.8",
             "upstream_commit": "94433e58ef89bee67c2f3174a3a9cd9944b6bdbd",
@@ -424,8 +512,6 @@
             "browse_url": "https://github.com/flarum/akismet/tree/v0.1.0-beta.3"
         }
     ],
-    "archive_repo": "flarum-akismet",
-    "archive_repo_url": "https://github.com/flarchive/flarum-akismet",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

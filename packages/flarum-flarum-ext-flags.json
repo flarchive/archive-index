@@ -6,6 +6,94 @@
     "archive_notice": "Maintained by official / recognized organizations (Flarum Foundation / Friends of Flarum). Code archiving omitted due to active upstream maintenance.",
     "versions": [
         {
+            "version": "v2.1.0",
+            "tag": "v2.1.0",
+            "upstream_commit": "7198166fcdf8b0bd77f706070a3e4a2433f0487d",
+            "released": "2026-12-18T08:27:21+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0",
+            "browse_url": "https://github.com/flarum/flags/tree/v2.1.0"
+        },
+        {
+            "version": "v2.1.0-beta.5",
+            "tag": "v2.1.0-beta.5",
+            "upstream_commit": "579c765705479d0ef617bc43a0daf256176c5e69",
+            "released": "2026-12-17T13:33:35+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0-beta.5",
+            "browse_url": "https://github.com/flarum/flags/tree/v2.1.0-beta.5"
+        },
+        {
+            "version": "v2.1.0-beta.4",
+            "tag": "v2.1.0-beta.4",
+            "upstream_commit": "8dbbe770694d38b4635fd3a8a0599e2e70e45965",
+            "released": "2026-12-09T07:45:43+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0-beta.4",
+            "browse_url": "https://github.com/flarum/flags/tree/v2.1.0-beta.4"
+        },
+        {
+            "version": "v2.1.0-beta.3",
+            "tag": "v2.1.0-beta.3",
+            "upstream_commit": "0772957c64114de3b0e2f4ddfe40e7291d05fef6",
+            "released": "2026-12-04T15:47:33+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0-beta.3",
+            "browse_url": "https://github.com/flarum/flags/tree/v2.1.0-beta.3"
+        },
+        {
+            "version": "v2.1.0-beta.2",
+            "tag": "v2.1.0-beta.2",
+            "upstream_commit": "4219171620fc806fc33c2462da17352bbeb74686",
+            "released": "2026-11-28T12:01:16+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0-beta.2",
+            "browse_url": "https://github.com/flarum/flags/tree/v2.1.0-beta.2"
+        },
+        {
+            "version": "v2.1.0-beta.1",
+            "tag": "v2.1.0-beta.1",
+            "upstream_commit": "e72d262c8efae83fed47eca9c80b3b87a3a156a8",
+            "released": "2026-11-23T12:42:47+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1",
+            "browse_url": "https://github.com/flarum/flags/tree/v2.1.0-beta.1"
+        },
+        {
+            "version": "v2.0.1",
+            "tag": "v2.0.1",
+            "upstream_commit": "f7181be399bdb5262c1036284bdae96e162ae4d7",
+            "released": "2026-10-12T11:07:05+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/flarum/flags/tree/v2.0.1"
+        },
+        {
+            "version": "v2.0.0",
+            "tag": "v2.0.0",
+            "upstream_commit": "cd8bcf68a8cce53840ffcf473e5769b9c7f56333",
+            "released": "2026-10-06T12:05:54+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/flarum/flags/tree/v2.0.0"
+        },
+        {
             "version": "v2.0.0-rc.8",
             "tag": "v2.0.0-rc.8",
             "upstream_commit": "78243269fa7664e0c5cea7847b4202758d1016b6",
@@ -479,8 +567,6 @@
             "browse_url": "https://github.com/flarum/flags/tree/v0.1.0-beta.3"
         }
     ],
-    "archive_repo": "flarum-flags",
-    "archive_repo_url": "https://github.com/flarchive/flarum-flags",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": "flarum/flags"

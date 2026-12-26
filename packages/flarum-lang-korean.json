@@ -4,16 +4,37 @@
     "packagistUrl": "https://packagist.org/packages/flarum-lang/korean",
     "versions": [
         {
-            "version": "1.0.0",
-            "tag": "1.0.0",
-            "upstream_commit": "18dd0eb80b5812b8dce3ee58547d13df8191ae9d",
-            "released": "2026-09-30T07:42:47+00:00",
-            "archived": "2026-10-03",
+            "version": "2.0.2",
+            "tag": "2.0.2",
+            "upstream_commit": "ffe4084ff42c7f08ca6813aa96de0b5e2d0a15b1",
+            "released": "2026-12-12T20:11:02+00:00",
             "license": "MIT",
-            "flarum": "^1.0",
             "source": "upstream",
             "status": "trusted_upstream",
-            "browse_url": "https://github.com/flarum-lang/korean/tree/1.0.0"
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/flarum-lang/korean/tree/2.0.2"
+        },
+        {
+            "version": "1.0.1",
+            "tag": "1.0.1",
+            "upstream_commit": "83a0010bc4f42a2e916273d56fa0bb1915f6862f",
+            "released": "2026-11-23T08:21:20+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^1.0",
+            "browse_url": "https://github.com/flarum-lang/korean/tree/1.0.1"
+        },
+        {
+            "version": "2.0.1",
+            "tag": "2.0.1",
+            "upstream_commit": "3007f1992b70c7097701d0166cde71b9134ef3ef",
+            "released": "2026-11-23T05:56:26+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/flarum-lang/korean/tree/2.0.1"
         },
         {
             "version": "2.0.0",
@@ -28,16 +49,28 @@
             "browse_url": "https://github.com/flarum-lang/korean/tree/2.0.0"
         },
         {
-            "version": "v0.1",
-            "tag": "v0.1",
-            "upstream_commit": "ce873e7b0c36234bac660d9dd4162df861b1f083",
-            "released": "2022-02-12T03:33:30+00:00",
+            "version": "1.0.0",
+            "tag": "1.0.0",
+            "upstream_commit": "18dd0eb80b5812b8dce3ee58547d13df8191ae9d",
+            "released": "2026-09-30T07:42:47+00:00",
             "archived": "2026-10-03",
             "license": "MIT",
             "flarum": "^1.0",
             "source": "upstream",
             "status": "trusted_upstream",
-            "browse_url": "https://github.com/flarum-lang/korean/tree/v0.1"
+            "browse_url": "https://github.com/flarum-lang/korean/tree/1.0.0"
+        },
+        {
+            "version": "v0.1.2",
+            "tag": "v0.1.2",
+            "upstream_commit": "1387cdf7848aa320bca335c39b73c0e7853ccb03",
+            "released": "2024-04-04T15:59:46+00:00",
+            "archived": "2026-10-03",
+            "license": "MIT",
+            "flarum": "^1.0",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "browse_url": "https://github.com/flarum-lang/korean/tree/v0.1.2"
         },
         {
             "version": "v0.1.1",
@@ -52,22 +85,20 @@
             "browse_url": "https://github.com/flarum-lang/korean/tree/v0.1.1"
         },
         {
-            "version": "v0.1.2",
-            "tag": "v0.1.2",
-            "upstream_commit": "1387cdf7848aa320bca335c39b73c0e7853ccb03",
-            "released": "2024-04-04T15:59:46+00:00",
+            "version": "v0.1",
+            "tag": "v0.1",
+            "upstream_commit": "ce873e7b0c36234bac660d9dd4162df861b1f083",
+            "released": "2022-02-12T03:33:30+00:00",
             "archived": "2026-10-03",
             "license": "MIT",
             "flarum": "^1.0",
             "source": "upstream",
             "status": "trusted_upstream",
-            "browse_url": "https://github.com/flarum-lang/korean/tree/v0.1.2"
+            "browse_url": "https://github.com/flarum-lang/korean/tree/v0.1"
         }
     ],
     "archive_status": "trusted_upstream",
     "archive_notice": "Official Flarum localization repository maintained directly by Friends of Flarum / Flarum. Code archiving omitted; tracked from upstream.",
-    "archive_repo": "flarum-lang-korean",
-    "archive_repo_url": "https://github.com/flarchive/flarum-lang-korean",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

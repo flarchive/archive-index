@@ -4,16 +4,70 @@
     "packagistUrl": "https://packagist.org/packages/flarum-lang/catalan",
     "versions": [
         {
-            "version": "1.0.0",
-            "tag": "1.0.0",
-            "upstream_commit": "e31919604ca92f40a55c57a1d8b9c30b773bb82f",
-            "released": "2026-09-30T07:27:41+00:00",
-            "archived": "2026-10-03",
+            "version": "2.0.6",
+            "tag": "2.0.6",
+            "upstream_commit": "870ed376c2bb25db58c65fab695ac48bc8359321",
+            "released": "2026-12-12T20:06:29+00:00",
             "license": "MIT",
-            "flarum": "^1.5",
             "source": "upstream",
             "status": "trusted_upstream",
-            "browse_url": "https://github.com/flarum-lang/catalan/tree/1.0.0"
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/flarum-lang/catalan/tree/2.0.6"
+        },
+        {
+            "version": "2.0.5",
+            "tag": "2.0.5",
+            "upstream_commit": "ec4c99f6e0949d8326f811df084affb60a18f09a",
+            "released": "2026-12-02T11:45:26+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/flarum-lang/catalan/tree/2.0.5"
+        },
+        {
+            "version": "1.0.2",
+            "tag": "1.0.2",
+            "upstream_commit": "48fea1d517beb9b94b670f7a56eefde68f51e75f",
+            "released": "2026-11-23T08:07:29+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^1.5",
+            "browse_url": "https://github.com/flarum-lang/catalan/tree/1.0.2"
+        },
+        {
+            "version": "2.0.4",
+            "tag": "2.0.4",
+            "upstream_commit": "c2cf9f84d4917f53778d39562cb56492b2f7eb67",
+            "released": "2026-11-23T05:44:47+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/flarum-lang/catalan/tree/2.0.4"
+        },
+        {
+            "version": "1.0.1",
+            "tag": "1.0.1",
+            "upstream_commit": "dbe42aeb8e3e0ef0628d8f6de787c59bbdcfc9e6",
+            "released": "2026-11-02T23:26:38+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^1.5",
+            "browse_url": "https://github.com/flarum-lang/catalan/tree/1.0.1"
+        },
+        {
+            "version": "2.0.3",
+            "tag": "2.0.3",
+            "upstream_commit": "ab3cef3f39bc5b1d04c27d835a74beb07636ba40",
+            "released": "2026-10-27T09:34:03+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/flarum-lang/catalan/tree/2.0.3"
         },
         {
             "version": "2.0.2",
@@ -28,16 +82,16 @@
             "browse_url": "https://github.com/flarum-lang/catalan/tree/2.0.2"
         },
         {
-            "version": "v2.0.0",
-            "tag": "v2.0.0",
-            "upstream_commit": "6e9668c51cb16f67ef2fae120d4cf37fd86dd7ff",
-            "released": "2026-04-18T19:49:03+00:00",
+            "version": "1.0.0",
+            "tag": "1.0.0",
+            "upstream_commit": "e31919604ca92f40a55c57a1d8b9c30b773bb82f",
+            "released": "2026-09-30T07:27:41+00:00",
             "archived": "2026-10-03",
             "license": "MIT",
-            "flarum": "^2.0",
+            "flarum": "^1.5",
             "source": "upstream",
             "status": "trusted_upstream",
-            "browse_url": "https://github.com/flarum-lang/catalan/tree/v2.0.0"
+            "browse_url": "https://github.com/flarum-lang/catalan/tree/1.0.0"
         },
         {
             "version": "v2.0.1",
@@ -50,12 +104,22 @@
             "source": "upstream",
             "status": "trusted_upstream",
             "browse_url": "https://github.com/flarum-lang/catalan/tree/v2.0.1"
+        },
+        {
+            "version": "v2.0.0",
+            "tag": "v2.0.0",
+            "upstream_commit": "6e9668c51cb16f67ef2fae120d4cf37fd86dd7ff",
+            "released": "2026-04-18T19:49:03+00:00",
+            "archived": "2026-10-03",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "browse_url": "https://github.com/flarum-lang/catalan/tree/v2.0.0"
         }
     ],
     "archive_status": "trusted_upstream",
     "archive_notice": "Official Flarum localization repository maintained directly by Friends of Flarum / Flarum. Code archiving omitted; tracked from upstream.",
-    "archive_repo": "flarum-lang-catalan",
-    "archive_repo_url": "https://github.com/flarchive/flarum-lang-catalan",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

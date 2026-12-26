@@ -6,6 +6,94 @@
     "archive_notice": "Maintained by official / recognized organizations (Flarum Foundation / Friends of Flarum). Code archiving omitted due to active upstream maintenance.",
     "versions": [
         {
+            "version": "v2.1.0",
+            "tag": "v2.1.0",
+            "upstream_commit": "4606cc7f99e3aaa125737a37d9abc398f29ddda2",
+            "released": "2026-12-18T08:27:21+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0",
+            "browse_url": "https://github.com/flarum/statistics/tree/v2.1.0"
+        },
+        {
+            "version": "v2.1.0-beta.5",
+            "tag": "v2.1.0-beta.5",
+            "upstream_commit": "79d0266d0493e07035ca6554e5fd97b7d95822ab",
+            "released": "2026-12-17T13:33:35+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0-beta.5",
+            "browse_url": "https://github.com/flarum/statistics/tree/v2.1.0-beta.5"
+        },
+        {
+            "version": "v2.1.0-beta.4",
+            "tag": "v2.1.0-beta.4",
+            "upstream_commit": "875bf3d0db064fbdd705b7cfe529c0f0e8a1ad94",
+            "released": "2026-12-09T07:45:43+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0-beta.4",
+            "browse_url": "https://github.com/flarum/statistics/tree/v2.1.0-beta.4"
+        },
+        {
+            "version": "v2.1.0-beta.3",
+            "tag": "v2.1.0-beta.3",
+            "upstream_commit": "566363cf4c92a3153315f2d2c77cccd0c984a002",
+            "released": "2026-12-04T15:47:33+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0-beta.3",
+            "browse_url": "https://github.com/flarum/statistics/tree/v2.1.0-beta.3"
+        },
+        {
+            "version": "v2.1.0-beta.2",
+            "tag": "v2.1.0-beta.2",
+            "upstream_commit": "b2558b4234e604d1ea460f0fbbbe38a221046fdc",
+            "released": "2026-11-28T12:01:16+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0-beta.2",
+            "browse_url": "https://github.com/flarum/statistics/tree/v2.1.0-beta.2"
+        },
+        {
+            "version": "v2.1.0-beta.1",
+            "tag": "v2.1.0-beta.1",
+            "upstream_commit": "841d0b6ea035acc9272bfd65770f3099574b4cf0",
+            "released": "2026-11-08T13:28:22+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1",
+            "browse_url": "https://github.com/flarum/statistics/tree/v2.1.0-beta.1"
+        },
+        {
+            "version": "v2.0.1",
+            "tag": "v2.0.1",
+            "upstream_commit": "896ffbf7e383ed4ed0b627a4a7c9365834d32cd2",
+            "released": "2026-10-12T11:07:05+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/flarum/statistics/tree/v2.0.1"
+        },
+        {
+            "version": "v2.0.0",
+            "tag": "v2.0.0",
+            "upstream_commit": "db9cc45404be0a287bef45c765c7be9ec5c157fd",
+            "released": "2026-10-07T15:55:05+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/flarum/statistics/tree/v2.0.0"
+        },
+        {
             "version": "v2.0.0-rc.8",
             "tag": "v2.0.0-rc.8",
             "upstream_commit": "dbfaa3395c2c4953d5db404d77ad996be62861f0",
@@ -402,8 +490,6 @@
             "browse_url": "https://github.com/flarum/statistics/tree/v0.1.0-beta.8"
         }
     ],
-    "archive_repo": "flarum-statistics",
-    "archive_repo_url": "https://github.com/flarchive/flarum-statistics",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": "flarum/statistics"

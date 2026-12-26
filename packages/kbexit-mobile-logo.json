@@ -1,0 +1,78 @@
+{
+    "package": "kbexit/mobile-logo",
+    "upstream": "https://linkrobins.com/Karl/flarum-mobile-logo",
+    "versions": [
+        {
+            "version": "v2.0.0",
+            "tag": "v2.0.0",
+            "upstream_commit": "12b1824503fe39425530eae6b72dba68c26d855d",
+            "released": "2026-12-19T05:36:42+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-mobile-logo"
+        },
+        {
+            "version": "v1.0.4",
+            "tag": "v1.0.4",
+            "upstream_commit": "37b94ef27a1f6b085d29e899c5191942d9664d9d",
+            "released": "2026-11-01T20:37:26+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-mobile-logo"
+        },
+        {
+            "version": "v1.0.3",
+            "tag": "v1.0.3",
+            "upstream_commit": "ea9c2ba1fe33b04d142c8ec89d0d3f01b8614246",
+            "released": "2026-11-01T15:03:26+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-mobile-logo"
+        },
+        {
+            "version": "v1.0.2",
+            "tag": "v1.0.2",
+            "upstream_commit": "6e32a07da0cca4106b224fd905ba85c2e49d9006",
+            "released": "2026-10-12T21:26:20+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-mobile-logo"
+        },
+        {
+            "version": "v1.0.1",
+            "tag": "v1.0.1",
+            "upstream_commit": "8e6c268154e16cda97cacbe3b703d9ca32b84d20",
+            "released": "2026-08-14T17:02:36+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-mobile-logo"
+        },
+        {
+            "version": "v1.0.0",
+            "tag": "v1.0.0",
+            "upstream_commit": "83c8ae4179e24ab4c3438c43d6e8092527f388bf",
+            "released": "2026-08-14T01:01:55+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-mobile-logo"
+        }
+    ],
+    "archive_status": "host_unsupported",
+    "archive_notice": "Upstream repository is hosted outside GitHub. Release history and compatibility remain indexed via Packagist; source code archiving currently supports GitHub repositories only.",
+    "packagistUrl": "https://packagist.org/packages/kbexit/mobile-logo",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null
+}

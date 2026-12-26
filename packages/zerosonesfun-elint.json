@@ -280,8 +280,6 @@
             "status": "unavailable"
         }
     ],
-    "archive_repo": "zerosonesfun-elint",
-    "archive_repo_url": "https://github.com/flarchive/zerosonesfun-elint",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": "1"

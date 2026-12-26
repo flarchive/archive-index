@@ -4,16 +4,48 @@
     "packagistUrl": "https://packagist.org/packages/flarum-lang/croatian",
     "versions": [
         {
-            "version": "1.0.0",
-            "tag": "1.0.0",
-            "upstream_commit": "24c79cc00baf49216df94926ab7273615b4303bf",
-            "released": "2026-09-30T07:36:45+00:00",
-            "archived": "2026-10-03",
+            "version": "1.0.1",
+            "tag": "1.0.1",
+            "upstream_commit": "85a4c8c07c4c4e4b55178bcf2aa05790df306679",
+            "released": "2026-11-23T08:15:33+00:00",
             "license": "MIT",
-            "flarum": "^1.6",
             "source": "upstream",
             "status": "trusted_upstream",
-            "browse_url": "https://github.com/flarum-lang/croatian/tree/1.0.0"
+            "flarum": "^1.6",
+            "browse_url": "https://github.com/flarum-lang/croatian/tree/1.0.1"
+        },
+        {
+            "version": "2.0.3",
+            "tag": "2.0.3",
+            "upstream_commit": "d7b7c6e52265108dfb26b925698e7c1ecb9ea50e",
+            "released": "2026-11-23T05:51:16+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/flarum-lang/croatian/tree/2.0.3"
+        },
+        {
+            "version": "2.0.2",
+            "tag": "2.0.2",
+            "upstream_commit": "beab50b07dede85b59de692624a48f33e3b43731",
+            "released": "2026-11-14T19:04:10+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/flarum-lang/croatian/tree/2.0.2"
+        },
+        {
+            "version": "2.0.1",
+            "tag": "2.0.1",
+            "upstream_commit": "3b6fdf3c13f1b165362ffc5fb39106c7bf684363",
+            "released": "2026-10-18T12:43:24+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/flarum-lang/croatian/tree/2.0.1"
         },
         {
             "version": "2.0.0",
@@ -26,12 +58,22 @@
             "source": "upstream",
             "status": "trusted_upstream",
             "browse_url": "https://github.com/flarum-lang/croatian/tree/2.0.0"
+        },
+        {
+            "version": "1.0.0",
+            "tag": "1.0.0",
+            "upstream_commit": "24c79cc00baf49216df94926ab7273615b4303bf",
+            "released": "2026-09-30T07:36:45+00:00",
+            "archived": "2026-10-03",
+            "license": "MIT",
+            "flarum": "^1.6",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "browse_url": "https://github.com/flarum-lang/croatian/tree/1.0.0"
         }
     ],
     "archive_status": "trusted_upstream",
     "archive_notice": "Official Flarum localization repository maintained directly by Friends of Flarum / Flarum. Code archiving omitted; tracked from upstream.",
-    "archive_repo": "flarum-lang-croatian",
-    "archive_repo_url": "https://github.com/flarchive/flarum-lang-croatian",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

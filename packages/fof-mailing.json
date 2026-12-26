@@ -6,6 +6,28 @@
     "archive_notice": "Maintained by official / recognized organizations (Flarum Foundation / Friends of Flarum). Code archiving omitted due to active upstream maintenance.",
     "versions": [
         {
+            "version": "2.0.1",
+            "tag": "2.0.1",
+            "upstream_commit": "7cd1e592ddeadd95ac91763fda4dda7c1d171157",
+            "released": "2026-12-21T07:33:37+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/mailing/tree/2.0.1"
+        },
+        {
+            "version": "2.0.0",
+            "tag": "2.0.0",
+            "upstream_commit": "82c23d1ddab3ff2ca9e65ba8bce1134c8ef3d4f1",
+            "released": "2026-10-23T07:55:22+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0-rc.6 || 2.x-dev",
+            "browse_url": "https://github.com/FriendsOfFlarum/mailing/tree/2.0.0"
+        },
+        {
             "version": "2.0.0-beta.2",
             "tag": "2.0.0-beta.2",
             "upstream_commit": "a0c23cce9a868bd3b9e33c9405e5720568ea261f",
@@ -39,8 +61,6 @@
             "browse_url": "https://github.com/FriendsOfFlarum/mailing/tree/1.0.0"
         }
     ],
-    "archive_repo": "friendsofflarum-mailing",
-    "archive_repo_url": "https://github.com/flarchive/friendsofflarum-mailing",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

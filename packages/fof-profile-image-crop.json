@@ -6,6 +6,28 @@
     "archive_notice": "Maintained by official / recognized organizations (Flarum Foundation / Friends of Flarum). Code archiving omitted due to active upstream maintenance.",
     "versions": [
         {
+            "version": "2.0.1",
+            "tag": "2.0.1",
+            "upstream_commit": "1e714a4b66c82edf49f00e739f4fe275492e37bc",
+            "released": "2026-12-04T13:29:28+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/profile-image-crop/tree/2.0.1"
+        },
+        {
+            "version": "2.0.0",
+            "tag": "2.0.0",
+            "upstream_commit": "14d48f3edd471029a813101ce7a6f1eaa86b7375",
+            "released": "2026-10-23T16:17:06+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/profile-image-crop/tree/2.0.0"
+        },
+        {
             "version": "2.0.0-rc.1",
             "tag": "2.0.0-rc.1",
             "upstream_commit": "fb85f849455ceadaf6070f64be8bff75e8cd6dc0",
@@ -215,8 +237,6 @@
             "browse_url": "https://github.com/FriendsOfFlarum/profile-image-crop/tree/0.1.0"
         }
     ],
-    "archive_repo": "friendsofflarum-profile-image-crop",
-    "archive_repo_url": "https://github.com/flarchive/friendsofflarum-profile-image-crop",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

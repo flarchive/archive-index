@@ -6,6 +6,50 @@
     "archive_notice": "Code archiving omitted due to copyright or license restrictions (CECILL-B). Metadata and release history indexed via Packagist.",
     "versions": [
         {
+            "version": "2.0.2",
+            "tag": "2.0.2",
+            "upstream_commit": "4a437c0071aaadc008d870a08771fe94333c0858",
+            "released": "2026-12-20T22:27:02+00:00",
+            "license": "CECILL-B",
+            "source": "metadata-only",
+            "status": "license_restricted",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/imorland/syndication/tree/2.0.2"
+        },
+        {
+            "version": "2.0.1",
+            "tag": "2.0.1",
+            "upstream_commit": "f07b9d7764cb0f6d56df123f79e769facf508490",
+            "released": "2026-12-17T12:35:23+00:00",
+            "license": "CECILL-B",
+            "source": "metadata-only",
+            "status": "license_restricted",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/imorland/syndication/tree/2.0.1"
+        },
+        {
+            "version": "1.3.6",
+            "tag": "1.3.6",
+            "upstream_commit": "14f0baa27156a8db77107326883df79a5bbb7f24",
+            "released": "2026-12-11T12:17:54+00:00",
+            "license": "CECILL-B",
+            "source": "metadata-only",
+            "status": "license_restricted",
+            "flarum": "^1.8.3",
+            "browse_url": "https://github.com/imorland/syndication/tree/1.3.6"
+        },
+        {
+            "version": "2.0.0",
+            "tag": "2.0.0",
+            "upstream_commit": "8ca58e4f4a9f881f4a79563be84c1a450315f9ef",
+            "released": "2026-12-11T12:17:30+00:00",
+            "license": "CECILL-B",
+            "source": "metadata-only",
+            "status": "license_restricted",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/imorland/syndication/tree/2.0.0"
+        },
+        {
             "version": "2.0.0-beta.1",
             "tag": "2.0.0-beta.1",
             "upstream_commit": "5538b01cca3de85e0b11ce444c4d058adba2e75b",
@@ -160,8 +204,6 @@
             "browse_url": "https://github.com/imorland/syndication/tree/1.0.0"
         }
     ],
-    "archive_repo": "imorland-syndication",
-    "archive_repo_url": "https://github.com/flarchive/imorland-syndication",
     "is_fork": true,
     "fork_parent": "gudzpoz/flarum-ext-syndication",
     "abandoned": null

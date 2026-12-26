@@ -1,0 +1,23 @@
+{
+    "package": "santaclaritatvmounting/flarum-tv-height",
+    "upstream": "https://codeberg.org/santaclaritatvmounting/flarum-tv-height",
+    "versions": [
+        {
+            "version": "v1.0.0",
+            "tag": "v1.0.0",
+            "upstream_commit": "c85ef4ef0b2a186723e6654b59654e4f7f39ae71",
+            "released": "2026-12-04T07:31:55+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^1.8.0 || ^2.0.0",
+            "browse_url": "https://codeberg.org/santaclaritatvmounting/flarum-tv-height"
+        }
+    ],
+    "archive_status": "host_unsupported",
+    "archive_notice": "Upstream repository is hosted outside GitHub. Release history and compatibility remain indexed via Packagist; source code archiving currently supports GitHub repositories only.",
+    "packagistUrl": "https://packagist.org/packages/santaclaritatvmounting/flarum-tv-height",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null
+}

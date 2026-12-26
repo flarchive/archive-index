@@ -1,0 +1,23 @@
+{
+    "package": "floxum/ad-units",
+    "upstream": "https://gitlab.com/floxum/extensions/flarum-ext-ad-units",
+    "versions": [
+        {
+            "version": "1.0",
+            "tag": "1.0",
+            "upstream_commit": "6498abf4bc7453777e417380095ffa8201c34d76",
+            "released": "2026-11-23T20:45:26+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://gitlab.com/floxum/extensions/flarum-ext-ad-units"
+        }
+    ],
+    "archive_status": "host_unsupported",
+    "archive_notice": "Upstream repository is hosted outside GitHub. Release history and compatibility remain indexed via Packagist; source code archiving currently supports GitHub repositories only.",
+    "packagistUrl": "https://packagist.org/packages/floxum/ad-units",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null
+}

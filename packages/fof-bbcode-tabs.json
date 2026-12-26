@@ -6,6 +6,28 @@
     "archive_notice": "Maintained by official / recognized organizations (Flarum Foundation / Friends of Flarum). Code archiving omitted due to active upstream maintenance.",
     "versions": [
         {
+            "version": "2.0.1",
+            "tag": "2.0.1",
+            "upstream_commit": "3e948e473fc7e1de6428f9e35ee09c7acad4c0d7",
+            "released": "2026-12-21T07:33:59+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/bbcode-tabs/tree/2.0.1"
+        },
+        {
+            "version": "2.0.0",
+            "tag": "2.0.0",
+            "upstream_commit": "848db3903aac76a6ac858f0279e4087cf5163cc0",
+            "released": "2026-10-23T10:41:52+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/bbcode-tabs/tree/2.0.0"
+        },
+        {
             "version": "2.0.0-beta.1",
             "tag": "2.0.0-beta.1",
             "upstream_commit": "9093f9bd3d18723d9e157a710e77d363e31e948d",
@@ -127,8 +149,6 @@
             "browse_url": "https://github.com/FriendsOfFlarum/bbcode-tabs/tree/0.1.0"
         }
     ],
-    "archive_repo": "friendsofflarum-bbcode-tabs",
-    "archive_repo_url": "https://github.com/flarchive/friendsofflarum-bbcode-tabs",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

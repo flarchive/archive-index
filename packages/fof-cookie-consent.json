@@ -6,6 +6,39 @@
     "archive_notice": "Maintained by official / recognized organizations (Flarum Foundation / Friends of Flarum). Code archiving omitted due to active upstream maintenance.",
     "versions": [
         {
+            "version": "2.0.2",
+            "tag": "2.0.2",
+            "upstream_commit": "0ab65d272cdb04ee698d62cb52af19f9a1a5e00f",
+            "released": "2026-12-24T23:21:11+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/cookie-consent/tree/2.0.2"
+        },
+        {
+            "version": "2.0.1",
+            "tag": "2.0.1",
+            "upstream_commit": "dc7a3d469b7a3c341d643eaed24e1ffe0b41d4e2",
+            "released": "2026-12-18T17:09:42+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/cookie-consent/tree/2.0.1"
+        },
+        {
+            "version": "2.0.0",
+            "tag": "2.0.0",
+            "upstream_commit": "074916d9b41139f4cd2ed7768868e4d095fcaf13",
+            "released": "2026-12-04T17:37:46+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/cookie-consent/tree/2.0.0"
+        },
+        {
             "version": "2.0.0-beta.1",
             "tag": "2.0.0-beta.1",
             "upstream_commit": "6181522f6f735b382f87bffc0b1c27052d00a90d",
@@ -182,8 +215,6 @@
             "browse_url": "https://github.com/FriendsOfFlarum/cookie-consent/tree/0.1.0-beta1"
         }
     ],
-    "archive_repo": "friendsofflarum-cookie-consent",
-    "archive_repo_url": "https://github.com/flarchive/friendsofflarum-cookie-consent",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

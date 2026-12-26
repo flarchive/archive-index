@@ -1,0 +1,56 @@
+{
+    "package": "floxum/spam-prevention",
+    "upstream": "https://gitlab.com/floxum/extensions/flarum-ext-spam-prevention",
+    "versions": [
+        {
+            "version": "0.1.3",
+            "tag": "0.1.3",
+            "upstream_commit": "4c4456411aebc7dbcb5b930e7adcc108f2736a33",
+            "released": "2026-11-05T14:05:51+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^1.8.20",
+            "browse_url": "https://gitlab.com/floxum/extensions/flarum-ext-spam-prevention"
+        },
+        {
+            "version": "0.1.2",
+            "tag": "0.1.2",
+            "upstream_commit": "2a53f462558a6c6484245c4038faf36a03c0c4da",
+            "released": "2026-10-08T17:20:29+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^1.8.20",
+            "browse_url": "https://gitlab.com/floxum/extensions/flarum-ext-spam-prevention"
+        },
+        {
+            "version": "0.1.1",
+            "tag": "0.1.1",
+            "upstream_commit": "b66efe180a1b07f5a15a760b5a213c46de773f3f",
+            "released": "2026-10-08T16:53:51+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^1.8.20",
+            "browse_url": "https://gitlab.com/floxum/extensions/flarum-ext-spam-prevention"
+        },
+        {
+            "version": "0.1.0",
+            "tag": "0.1.0",
+            "upstream_commit": "6f6ba9cc3050e8df3638277c615126599c0483d7",
+            "released": "2026-10-08T15:04:01+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^1.8.20",
+            "browse_url": "https://gitlab.com/floxum/extensions/flarum-ext-spam-prevention"
+        }
+    ],
+    "archive_status": "host_unsupported",
+    "archive_notice": "Upstream repository is hosted outside GitHub. Release history and compatibility remain indexed via Packagist; source code archiving currently supports GitHub repositories only.",
+    "packagistUrl": "https://packagist.org/packages/floxum/spam-prevention",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null
+}

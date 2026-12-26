@@ -2,8 +2,8 @@
     "package": "wanecho/uservip",
     "upstream": "https://gitee.com/echo886/uservip",
     "packagistUrl": "https://packagist.org/packages/wanecho/uservip",
-    "archive_status": "license_restricted",
-    "archive_notice": "Code archiving omitted due to copyright or license restrictions (MIT-open-group). Metadata and release history indexed via Packagist.",
+    "archive_status": "host_unsupported",
+    "archive_notice": "Upstream repository is hosted outside GitHub. Release history and compatibility remain indexed via Packagist; source code archiving currently supports GitHub repositories only.",
     "versions": [
         {
             "version": "1.1.5",
@@ -182,8 +182,6 @@
             "browse_url": "https://packagist.org/packages/wanecho/uservip"
         }
     ],
-    "archive_repo": "wanecho-uservip",
-    "archive_repo_url": "https://github.com/flarchive/wanecho-uservip",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

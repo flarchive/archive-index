@@ -6,6 +6,28 @@
     "archive_notice": "Maintained by official / recognized organizations (Flarum Foundation / Friends of Flarum). Code archiving omitted due to active upstream maintenance.",
     "versions": [
         {
+            "version": "2.0.1",
+            "tag": "2.0.1",
+            "upstream_commit": "db8accc608037913c4840f26e0659971af7ccd46",
+            "released": "2026-10-23T17:12:34+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/synopsis/tree/2.0.1"
+        },
+        {
+            "version": "2.0.0",
+            "tag": "2.0.0",
+            "upstream_commit": "1806314ca19a83e85c39f3fbb60fd7db7b999ec7",
+            "released": "2026-10-17T22:44:14+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/synopsis/tree/2.0.0"
+        },
+        {
             "version": "2.0.0-rc.2",
             "tag": "2.0.0-rc.2",
             "upstream_commit": "f83e96c5920f816fe341b36dd7be1fa69e0a4a32",
@@ -72,8 +94,6 @@
             "browse_url": "https://github.com/FriendsOfFlarum/synopsis/tree/1.0.0"
         }
     ],
-    "archive_repo": "friendsofflarum-synopsis",
-    "archive_repo_url": "https://github.com/flarchive/friendsofflarum-synopsis",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

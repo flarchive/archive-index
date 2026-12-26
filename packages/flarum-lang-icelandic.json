@@ -4,16 +4,26 @@
     "packagistUrl": "https://packagist.org/packages/flarum-lang/icelandic",
     "versions": [
         {
-            "version": "1.0.0",
-            "tag": "1.0.0",
-            "upstream_commit": "617886fc3962167efe6de6723d9875975563f4b7",
-            "released": "2026-09-30T07:38:08+00:00",
-            "archived": "2026-10-03",
+            "version": "1.0.1",
+            "tag": "1.0.1",
+            "upstream_commit": "1232c286e2fa059fd1f5d7d5a90e3624be82d523",
+            "released": "2026-11-23T08:17:30+00:00",
             "license": "MIT",
-            "flarum": "^1.6",
             "source": "upstream",
             "status": "trusted_upstream",
-            "browse_url": "https://github.com/flarum-lang/icelandic/tree/1.0.0"
+            "flarum": "^1.6",
+            "browse_url": "https://github.com/flarum-lang/icelandic/tree/1.0.1"
+        },
+        {
+            "version": "2.0.1",
+            "tag": "2.0.1",
+            "upstream_commit": "4b2ff7ffdc8b5466445882f641cfaec9f0f1a91c",
+            "released": "2026-11-23T05:53:14+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/flarum-lang/icelandic/tree/2.0.1"
         },
         {
             "version": "2.0.0",
@@ -26,12 +36,22 @@
             "source": "upstream",
             "status": "trusted_upstream",
             "browse_url": "https://github.com/flarum-lang/icelandic/tree/2.0.0"
+        },
+        {
+            "version": "1.0.0",
+            "tag": "1.0.0",
+            "upstream_commit": "617886fc3962167efe6de6723d9875975563f4b7",
+            "released": "2026-09-30T07:38:08+00:00",
+            "archived": "2026-10-03",
+            "license": "MIT",
+            "flarum": "^1.6",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "browse_url": "https://github.com/flarum-lang/icelandic/tree/1.0.0"
         }
     ],
     "archive_status": "trusted_upstream",
     "archive_notice": "Official Flarum localization repository maintained directly by Friends of Flarum / Flarum. Code archiving omitted; tracked from upstream.",
-    "archive_repo": "flarum-lang-icelandic",
-    "archive_repo_url": "https://github.com/flarchive/flarum-lang-icelandic",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

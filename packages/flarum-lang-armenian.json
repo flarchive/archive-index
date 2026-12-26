@@ -4,16 +4,26 @@
     "packagistUrl": "https://packagist.org/packages/flarum-lang/armenian",
     "versions": [
         {
-            "version": "1.0.0",
-            "tag": "1.0.0",
-            "upstream_commit": "a961f1c17c982f7e51f6cc52a833db47bb7e2d25",
-            "released": "2026-09-30T07:37:08+00:00",
-            "archived": "2026-10-03",
+            "version": "1.0.1",
+            "tag": "1.0.1",
+            "upstream_commit": "4d802791783591cd7d0bdad354a486c89dd44c42",
+            "released": "2026-11-23T08:16:33+00:00",
             "license": "MIT",
-            "flarum": "^1.6",
             "source": "upstream",
             "status": "trusted_upstream",
-            "browse_url": "https://github.com/flarum-lang/armenian/tree/1.0.0"
+            "flarum": "^1.6",
+            "browse_url": "https://github.com/flarum-lang/armenian/tree/1.0.1"
+        },
+        {
+            "version": "2.0.1",
+            "tag": "2.0.1",
+            "upstream_commit": "4141655c3aa34ca49d3fab7d757ffe6b01ea27ec",
+            "released": "2026-11-23T05:52:18+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/flarum-lang/armenian/tree/2.0.1"
         },
         {
             "version": "2.0.0",
@@ -26,12 +36,22 @@
             "source": "upstream",
             "status": "trusted_upstream",
             "browse_url": "https://github.com/flarum-lang/armenian/tree/2.0.0"
+        },
+        {
+            "version": "1.0.0",
+            "tag": "1.0.0",
+            "upstream_commit": "a961f1c17c982f7e51f6cc52a833db47bb7e2d25",
+            "released": "2026-09-30T07:37:08+00:00",
+            "archived": "2026-10-03",
+            "license": "MIT",
+            "flarum": "^1.6",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "browse_url": "https://github.com/flarum-lang/armenian/tree/1.0.0"
         }
     ],
     "archive_status": "trusted_upstream",
     "archive_notice": "Official Flarum localization repository maintained directly by Friends of Flarum / Flarum. Code archiving omitted; tracked from upstream.",
-    "archive_repo": "flarum-lang-armenian",
-    "archive_repo_url": "https://github.com/flarchive/flarum-lang-armenian",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

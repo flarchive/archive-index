@@ -6,6 +6,28 @@
     "archive_notice": "Maintained by official / recognized organizations (Flarum Foundation / Friends of Flarum). Code archiving omitted due to active upstream maintenance.",
     "versions": [
         {
+            "version": "2.0.1",
+            "tag": "2.0.1",
+            "upstream_commit": "cbd3ee7816c73a9aae0042842d50a603af503816",
+            "released": "2026-12-21T07:33:54+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/webhooks/tree/2.0.1"
+        },
+        {
+            "version": "2.0.0",
+            "tag": "2.0.0",
+            "upstream_commit": "096ffa2d831c13afd2e3fae31b029a9437fd1542",
+            "released": "2026-10-23T17:19:33+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/webhooks/tree/2.0.0"
+        },
+        {
             "version": "1.3.5",
             "tag": "1.3.5",
             "upstream_commit": "94469677678c49542a172cae0a1bb20e5f98ca64",
@@ -501,8 +523,6 @@
             "browse_url": "https://github.com/FriendsOfFlarum/webhooks/tree/v0.1.0"
         }
     ],
-    "archive_repo": "friendsofflarum-webhooks",
-    "archive_repo_url": "https://github.com/flarchive/friendsofflarum-webhooks",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

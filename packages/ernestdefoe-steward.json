@@ -6,6 +6,105 @@
     "archive_notice": "Code archiving omitted due to copyright or license restrictions (proprietary). Metadata and release history indexed via Packagist.",
     "versions": [
         {
+            "version": "1.3.2",
+            "tag": "1.3.2",
+            "upstream_commit": "b0f975d90f0dfa9482917a0651107c6227b836f5",
+            "released": "2026-12-20T07:26:05+00:00",
+            "license": "proprietary",
+            "source": "metadata-only",
+            "status": "license_restricted",
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/ernestdefoe/steward/tree/1.3.2"
+        },
+        {
+            "version": "1.3.1",
+            "tag": "1.3.1",
+            "upstream_commit": "f1f29f9625b9ddbbe3f73cf78276dcb327685d01",
+            "released": "2026-12-01T19:43:03+00:00",
+            "license": "proprietary",
+            "source": "metadata-only",
+            "status": "license_restricted",
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/ernestdefoe/steward/tree/1.3.1"
+        },
+        {
+            "version": "1.3.0",
+            "tag": "1.3.0",
+            "upstream_commit": "c298a5dbbe7333bb5fef5a76a324b66588c4a5af",
+            "released": "2026-11-19T17:17:58+00:00",
+            "license": "proprietary",
+            "source": "metadata-only",
+            "status": "license_restricted",
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/ernestdefoe/steward/tree/1.3.0"
+        },
+        {
+            "version": "1.2.1",
+            "tag": "1.2.1",
+            "upstream_commit": "9f4177bb470ff60b435a52dc1fcc0b10ec0f94e7",
+            "released": "2026-11-02T20:26:47+00:00",
+            "license": "proprietary",
+            "source": "metadata-only",
+            "status": "license_restricted",
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/ernestdefoe/steward/tree/1.2.1"
+        },
+        {
+            "version": "1.2.0",
+            "tag": "1.2.0",
+            "upstream_commit": "3fb891fd22b67db6233f8b3f4219ac97a3d2a46e",
+            "released": "2026-10-24T15:14:40+00:00",
+            "license": "proprietary",
+            "source": "metadata-only",
+            "status": "license_restricted",
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/ernestdefoe/steward/tree/1.2.0"
+        },
+        {
+            "version": "1.1.2",
+            "tag": "1.1.2",
+            "upstream_commit": "b623dd228e63bbd55522076980b08dd975b54692",
+            "released": "2026-10-15T11:57:16+00:00",
+            "license": "proprietary",
+            "source": "metadata-only",
+            "status": "license_restricted",
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/ernestdefoe/steward/tree/1.1.2"
+        },
+        {
+            "version": "1.1.1",
+            "tag": "1.1.1",
+            "upstream_commit": "c766583ad5464c864b84a057563e71571d6b5dc2",
+            "released": "2026-10-12T12:22:01+00:00",
+            "license": "proprietary",
+            "source": "metadata-only",
+            "status": "license_restricted",
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/ernestdefoe/steward/tree/1.1.1"
+        },
+        {
+            "version": "1.1.0",
+            "tag": "1.1.0",
+            "upstream_commit": "3089b5c779f14baac5f49135b75f571d19cc3ad7",
+            "released": "2026-10-05T16:31:40+00:00",
+            "license": "proprietary",
+            "source": "metadata-only",
+            "status": "license_restricted",
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/ernestdefoe/steward/tree/1.1.0"
+        },
+        {
+            "version": "1.0.2",
+            "tag": "1.0.2",
+            "upstream_commit": "be345720ab181d93545d99881ba7b308e438e575",
+            "released": "2026-10-05T13:59:48+00:00",
+            "license": "proprietary",
+            "source": "metadata-only",
+            "status": "license_restricted",
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/ernestdefoe/steward/tree/1.0.2"
+        },
+        {
             "version": "1.0.1",
             "tag": "1.0.1",
             "upstream_commit": "8a6729a4331b684dd211f1e99439493a75bf1490",
@@ -28,8 +127,6 @@
             "browse_url": "https://github.com/ernestdefoe/steward/tree/1.0.0"
         }
     ],
-    "archive_repo": "ernestdefoe-steward",
-    "archive_repo_url": "https://github.com/flarchive/ernestdefoe-steward",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

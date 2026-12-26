@@ -6,6 +6,28 @@
     "archive_notice": "Maintained by official / recognized organizations (Flarum Foundation / Friends of Flarum). Code archiving omitted due to active upstream maintenance.",
     "versions": [
         {
+            "version": "2.0.1",
+            "tag": "2.0.1",
+            "upstream_commit": "ec577ba29cbdcd0d3f3be302a6b84701cb125a8d",
+            "released": "2026-10-23T10:42:58+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/analytics/tree/2.0.1"
+        },
+        {
+            "version": "2.0.0",
+            "tag": "2.0.0",
+            "upstream_commit": "60f617b6cb1ca831fe93c0e97594d8a85e5e5767",
+            "released": "2026-10-03T07:38:26+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/analytics/tree/2.0.0"
+        },
+        {
             "version": "2.0.0-beta.2",
             "tag": "2.0.0-beta.2",
             "upstream_commit": "0cd4a8bf0fbd2265b681c0c24c05924fe10de6a9",
@@ -237,8 +259,6 @@
             "browse_url": "https://github.com/FriendsOfFlarum/analytics/tree/0.2.0"
         }
     ],
-    "archive_repo": "friendsofflarum-analytics",
-    "archive_repo_url": "https://github.com/flarchive/friendsofflarum-analytics",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

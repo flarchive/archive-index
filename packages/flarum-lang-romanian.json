@@ -4,16 +4,59 @@
     "packagistUrl": "https://packagist.org/packages/flarum-lang/romanian",
     "versions": [
         {
-            "version": "1.2.3",
-            "tag": "1.2.3",
-            "upstream_commit": "5ef5d521c2fb48f672fa9379682f599ada334726",
-            "released": "2026-09-30T07:48:50+00:00",
-            "archived": "2026-10-03",
+            "version": "2.0.3",
+            "tag": "2.0.3",
+            "upstream_commit": "3528ffb4682e0488364df83b279a4a6c3fc8d8ec",
+            "released": "2026-12-12T20:13:08+00:00",
             "license": "MIT",
-            "flarum": "^1.4",
             "source": "upstream",
             "status": "trusted_upstream",
-            "browse_url": "https://github.com/flarum-lang/romanian/tree/1.2.3"
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/flarum-lang/romanian/tree/2.0.3"
+        },
+        {
+            "version": "1.2.5",
+            "tag": "1.2.5",
+            "upstream_commit": "2770ea9a9c880a547c120dd646b6ea524c6bdc69",
+            "released": "2026-11-23T08:28:26+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^1.4",
+            "browse_url": "https://github.com/flarum-lang/romanian/tree/1.2.5"
+        },
+        {
+            "version": "2.0.2",
+            "tag": "2.0.2",
+            "upstream_commit": "077bd21f6467b3611d0e8c8de47b3f5c20b938e1",
+            "released": "2026-11-23T06:03:23+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/flarum-lang/romanian/tree/2.0.2"
+        },
+        {
+            "version": "2.0.1",
+            "tag": "2.0.1",
+            "upstream_commit": "7eff4c6915c755b2e2e33fbdc3716897d3245fb5",
+            "released": "2026-10-12T11:11:57+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/flarum-lang/romanian/tree/2.0.1"
+        },
+        {
+            "version": "1.2.4",
+            "tag": "1.2.4",
+            "upstream_commit": "45c4f4464043039f15d83f0bee106d2bac08caec",
+            "released": "2026-10-12T11:11:01+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^1.4",
+            "browse_url": "https://github.com/flarum-lang/romanian/tree/1.2.4"
         },
         {
             "version": "2.0.0",
@@ -28,52 +71,28 @@
             "browse_url": "https://github.com/flarum-lang/romanian/tree/2.0.0"
         },
         {
-            "version": "v1.0",
-            "tag": "v1.0",
-            "upstream_commit": "5534a62936f411d61a6fc2ccd38efd4c4115efcb",
-            "released": "2021-06-04T14:14:11+00:00",
+            "version": "1.2.3",
+            "tag": "1.2.3",
+            "upstream_commit": "5ef5d521c2fb48f672fa9379682f599ada334726",
+            "released": "2026-09-30T07:48:50+00:00",
             "archived": "2026-10-03",
             "license": "MIT",
-            "flarum": "^1.0.0",
+            "flarum": "^1.4",
             "source": "upstream",
             "status": "trusted_upstream",
-            "browse_url": "https://github.com/flarum-lang/romanian/tree/v1.0"
+            "browse_url": "https://github.com/flarum-lang/romanian/tree/1.2.3"
         },
         {
-            "version": "v1.0.1",
-            "tag": "v1.0.1",
-            "upstream_commit": "e1440b5c17dd7fbb518210733e76775fc67b5c9b",
-            "released": "2021-06-04T18:48:41+00:00",
+            "version": "v1.2.2",
+            "tag": "v1.2.2",
+            "upstream_commit": "5282016dd591db34cac114eba960e122b6576897",
+            "released": "2022-11-12T13:46:19+00:00",
             "archived": "2026-10-03",
             "license": "MIT",
-            "flarum": "^1.0.0",
+            "flarum": "^1.4",
             "source": "upstream",
             "status": "trusted_upstream",
-            "browse_url": "https://github.com/flarum-lang/romanian/tree/v1.0.1"
-        },
-        {
-            "version": "v1.1.0",
-            "tag": "v1.1.0",
-            "upstream_commit": "079d20a4c38b419109a2dbf80422259f40232495",
-            "released": "2021-11-22T09:07:03+00:00",
-            "archived": "2026-10-03",
-            "license": "MIT",
-            "flarum": "^1.0.0",
-            "source": "upstream",
-            "status": "trusted_upstream",
-            "browse_url": "https://github.com/flarum-lang/romanian/tree/v1.1.0"
-        },
-        {
-            "version": "v1.2.0",
-            "tag": "v1.2.0",
-            "upstream_commit": "56875eca7734cdf26f3252cdd1b61f36f488bf95",
-            "released": "2022-04-26T14:59:02+00:00",
-            "archived": "2026-10-03",
-            "license": "MIT",
-            "flarum": "^1.2",
-            "source": "upstream",
-            "status": "trusted_upstream",
-            "browse_url": "https://github.com/flarum-lang/romanian/tree/v1.2.0"
+            "browse_url": "https://github.com/flarum-lang/romanian/tree/v1.2.2"
         },
         {
             "version": "v1.2.1",
@@ -88,22 +107,56 @@
             "browse_url": "https://github.com/flarum-lang/romanian/tree/v1.2.1"
         },
         {
-            "version": "v1.2.2",
-            "tag": "v1.2.2",
-            "upstream_commit": "5282016dd591db34cac114eba960e122b6576897",
-            "released": "2022-11-12T13:46:19+00:00",
+            "version": "v1.2.0",
+            "tag": "v1.2.0",
+            "upstream_commit": "56875eca7734cdf26f3252cdd1b61f36f488bf95",
+            "released": "2022-04-26T14:59:02+00:00",
             "archived": "2026-10-03",
             "license": "MIT",
-            "flarum": "^1.4",
+            "flarum": "^1.2",
             "source": "upstream",
             "status": "trusted_upstream",
-            "browse_url": "https://github.com/flarum-lang/romanian/tree/v1.2.2"
+            "browse_url": "https://github.com/flarum-lang/romanian/tree/v1.2.0"
+        },
+        {
+            "version": "v1.1.0",
+            "tag": "v1.1.0",
+            "upstream_commit": "079d20a4c38b419109a2dbf80422259f40232495",
+            "released": "2021-11-22T09:07:03+00:00",
+            "archived": "2026-10-03",
+            "license": "MIT",
+            "flarum": "^1.0.0",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "browse_url": "https://github.com/flarum-lang/romanian/tree/v1.1.0"
+        },
+        {
+            "version": "v1.0.1",
+            "tag": "v1.0.1",
+            "upstream_commit": "e1440b5c17dd7fbb518210733e76775fc67b5c9b",
+            "released": "2021-06-04T18:48:41+00:00",
+            "archived": "2026-10-03",
+            "license": "MIT",
+            "flarum": "^1.0.0",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "browse_url": "https://github.com/flarum-lang/romanian/tree/v1.0.1"
+        },
+        {
+            "version": "v1.0",
+            "tag": "v1.0",
+            "upstream_commit": "5534a62936f411d61a6fc2ccd38efd4c4115efcb",
+            "released": "2021-06-04T14:14:11+00:00",
+            "archived": "2026-10-03",
+            "license": "MIT",
+            "flarum": "^1.0.0",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "browse_url": "https://github.com/flarum-lang/romanian/tree/v1.0"
         }
     ],
     "archive_status": "trusted_upstream",
     "archive_notice": "Official Flarum localization repository maintained directly by Friends of Flarum / Flarum. Code archiving omitted; tracked from upstream.",
-    "archive_repo": "flarum-lang-romanian",
-    "archive_repo_url": "https://github.com/flarchive/flarum-lang-romanian",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

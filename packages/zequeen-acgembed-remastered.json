@@ -52,8 +52,6 @@
             "status": "unavailable"
         }
     ],
-    "archive_repo": "zequeen-x-acgembed-remastered",
-    "archive_repo_url": "https://github.com/flarchive/zequeen-x-acgembed-remastered",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": "1"

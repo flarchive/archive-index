@@ -1,0 +1,100 @@
+{
+    "package": "kbexit/toc",
+    "upstream": "https://linkrobins.com/Karl/flarum-toc",
+    "versions": [
+        {
+            "version": "v2.0.0",
+            "tag": "v2.0.0",
+            "upstream_commit": "c9a4f0f8279405c2089987aea9e5822c1e4488dd",
+            "released": "2026-12-19T05:36:11+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-toc"
+        },
+        {
+            "version": "v1.2.2",
+            "tag": "v1.2.2",
+            "upstream_commit": "1228e9063283da29f9df527c364b88fa0fef4106",
+            "released": "2026-08-12T23:36:41+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-toc"
+        },
+        {
+            "version": "v1.2.1",
+            "tag": "v1.2.1",
+            "upstream_commit": "4c62593827190110c5bb982649773e20aa6abef4",
+            "released": "2026-07-24T16:53:07+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-toc"
+        },
+        {
+            "version": "v1.2.0",
+            "tag": "v1.2.0",
+            "upstream_commit": "5bc921c94e844d2f57517e71b972c097f8896fc0",
+            "released": "2026-07-04T19:22:40+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-toc"
+        },
+        {
+            "version": "v1.1.2",
+            "tag": "v1.1.2",
+            "upstream_commit": "16f794c930bf4cc6dd720d2033b91205545d1c5c",
+            "released": "2026-06-05T02:17:35+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-toc"
+        },
+        {
+            "version": "v1.1.1",
+            "tag": "v1.1.1",
+            "upstream_commit": "4c7c675492d19f9c5d1f55c33c28137fdf7b1a0e",
+            "released": "2026-05-31T00:21:31+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-toc"
+        },
+        {
+            "version": "v1.1.0",
+            "tag": "v1.1.0",
+            "upstream_commit": "bf97b5bebee66b4e76038515b2c7960853608f2a",
+            "released": "2026-05-28T02:36:29+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-toc"
+        },
+        {
+            "version": "v1.0.0",
+            "tag": "v1.0.0",
+            "upstream_commit": "45ca9e6a3a8280593d47b119c480137fdef6f261",
+            "released": "2026-05-20T00:41:53+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-toc"
+        }
+    ],
+    "archive_status": "host_unsupported",
+    "archive_notice": "Upstream repository is hosted outside GitHub. Release history and compatibility remain indexed via Packagist; source code archiving currently supports GitHub repositories only.",
+    "packagistUrl": "https://packagist.org/packages/kbexit/toc",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null
+}

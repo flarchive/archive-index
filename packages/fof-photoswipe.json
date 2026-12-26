@@ -6,6 +6,50 @@
     "archive_notice": "Maintained by official / recognized organizations (Flarum Foundation / Friends of Flarum). Code archiving omitted due to active upstream maintenance.",
     "versions": [
         {
+            "version": "v2.0.3",
+            "tag": "v2.0.3",
+            "upstream_commit": "8bb6c6aba6129d61b093d3a39c036b8719dbec0c",
+            "released": "2026-12-21T07:40:57+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/photoswipe/tree/v2.0.3"
+        },
+        {
+            "version": "v2.0.2",
+            "tag": "v2.0.2",
+            "upstream_commit": "2a90ed20e0a63938ce4dbf06e1d7b782b2337604",
+            "released": "2026-10-31T01:50:48+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/photoswipe/tree/v2.0.2"
+        },
+        {
+            "version": "v2.0.1",
+            "tag": "v2.0.1",
+            "upstream_commit": "c70889b153275612776a3cf9120996460a34604d",
+            "released": "2026-10-26T11:09:53+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/photoswipe/tree/v2.0.1"
+        },
+        {
+            "version": "v2.0.0",
+            "tag": "v2.0.0",
+            "upstream_commit": "b3154febec5a9980349f3e4ad84e459e84e87e6a",
+            "released": "2026-10-13T16:19:51+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/photoswipe/tree/v2.0.0"
+        },
+        {
             "version": "v2.0.0-beta.2",
             "tag": "v2.0.0-beta.2",
             "upstream_commit": "801c0667f7ce006ecdf37860f05fb20e2e116350",
@@ -61,8 +105,6 @@
             "browse_url": "https://github.com/FriendsOfFlarum/photoswipe/tree/v1.0.0"
         }
     ],
-    "archive_repo": "friendsofflarum-photoswipe",
-    "archive_repo_url": "https://github.com/flarchive/friendsofflarum-photoswipe",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

@@ -1,0 +1,34 @@
+{
+    "package": "lasertaglosangeles/flarum-arena-planner",
+    "upstream": "https://codeberg.org/lasertaglosangeles/flarum-arena-planner",
+    "versions": [
+        {
+            "version": "v0.1.1",
+            "tag": "v0.1.1",
+            "upstream_commit": "4acc76eda25fda5b94bb2e02d5dcc09da9627ffe",
+            "released": "2026-12-25T22:41:06+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^1.2",
+            "browse_url": "https://codeberg.org/lasertaglosangeles/flarum-arena-planner"
+        },
+        {
+            "version": "v0.1.0",
+            "tag": "v0.1.0",
+            "upstream_commit": "298258d3f9e357c23f67048ad7f1cd753867608f",
+            "released": "2026-12-25T22:18:13+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^1.2",
+            "browse_url": "https://codeberg.org/lasertaglosangeles/flarum-arena-planner"
+        }
+    ],
+    "archive_status": "host_unsupported",
+    "archive_notice": "Upstream repository is hosted outside GitHub. Release history and compatibility remain indexed via Packagist; source code archiving currently supports GitHub repositories only.",
+    "packagistUrl": "https://packagist.org/packages/lasertaglosangeles/flarum-arena-planner",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null
+}

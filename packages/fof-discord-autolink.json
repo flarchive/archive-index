@@ -1,0 +1,23 @@
+{
+    "package": "fof/discord-autolink",
+    "upstream": "https://github.com/FriendsOfFlarum/discord-autolink",
+    "versions": [
+        {
+            "version": "2.0.0",
+            "tag": "2.0.0",
+            "upstream_commit": "cd1f0e80f6bbfa1b27a1a52ad748b76012bc3551",
+            "released": "2026-10-03T06:34:48+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/discord-autolink/tree/2.0.0"
+        }
+    ],
+    "archive_status": "trusted_upstream",
+    "archive_notice": "Maintained by official / recognized organizations (Flarum Foundation / Friends of Flarum). Code archiving omitted due to active upstream maintenance.",
+    "packagistUrl": "https://packagist.org/packages/fof/discord-autolink",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null
+}

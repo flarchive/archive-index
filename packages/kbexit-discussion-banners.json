@@ -1,0 +1,155 @@
+{
+    "package": "kbexit/discussion-banners",
+    "upstream": "https://linkrobins.com/Karl/flarum-discussion-banners",
+    "versions": [
+        {
+            "version": "v3.0.0",
+            "tag": "v3.0.0",
+            "upstream_commit": "3674f9aa9c82930a282ece1f1570b0e3e5933670",
+            "released": "2026-12-19T05:38:25+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-discussion-banners"
+        },
+        {
+            "version": "v2.2.1",
+            "tag": "v2.2.1",
+            "upstream_commit": "62c5403472a189eb2267ff85cf9287b87550b35b",
+            "released": "2026-12-13T21:52:55+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-discussion-banners"
+        },
+        {
+            "version": "v2.2.0",
+            "tag": "v2.2.0",
+            "upstream_commit": "fed03ac0bb85b3639201a6b552ed8b5d821528c7",
+            "released": "2026-11-05T02:33:10+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-discussion-banners"
+        },
+        {
+            "version": "v2.1.0",
+            "tag": "v2.1.0",
+            "upstream_commit": "1bbf0b8cf946727d0fcc7b57fd061e20a338c984",
+            "released": "2026-10-10T22:52:55+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-discussion-banners"
+        },
+        {
+            "version": "v2.0.4",
+            "tag": "v2.0.4",
+            "upstream_commit": "0dd5dcc96e13cd0954abb5704922914563c331b6",
+            "released": "2026-10-10T20:25:42+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-discussion-banners"
+        },
+        {
+            "version": "v2.0.3",
+            "tag": "v2.0.3",
+            "upstream_commit": "f728400017f58a05abb2695aeb97ac339f842fee",
+            "released": "2026-09-11T18:52:49+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-discussion-banners"
+        },
+        {
+            "version": "v2.0.2",
+            "tag": "v2.0.2",
+            "upstream_commit": "85f85efc9df630c2da2641ad0c0773e0447aa35e",
+            "released": "2026-08-12T23:35:52+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-discussion-banners"
+        },
+        {
+            "version": "v2.0.1",
+            "tag": "v2.0.1",
+            "upstream_commit": "6ebbfc973770a6a7817d3e6d5d55741061ebae40",
+            "released": "2026-08-02T17:39:31+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-discussion-banners"
+        },
+        {
+            "version": "v2.0.0",
+            "tag": "v2.0.0",
+            "upstream_commit": "8f1cf302239f1458793b732fe044c3be94c556d0",
+            "released": "2026-08-02T17:21:54+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-discussion-banners"
+        },
+        {
+            "version": "v1.1.2",
+            "tag": "v1.1.2",
+            "upstream_commit": "4dc91f0ef0996bf6a9a3aa0c6ff064b93f9c0bfa",
+            "released": "2026-08-02T17:18:52+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^1.8",
+            "browse_url": "https://linkrobins.com/Karl/flarum-discussion-banners"
+        },
+        {
+            "version": "v1.1.1",
+            "tag": "v1.1.1",
+            "upstream_commit": "73600c91dea5a76291e85593c9bbe22644e3d139",
+            "released": "2026-07-22T16:28:35+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": ">=1.8.0 <3.0.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-discussion-banners"
+        },
+        {
+            "version": "v1.1.0",
+            "tag": "v1.1.0",
+            "upstream_commit": "f42c625de71e2046b3152234fd04db9c16e9cb8c",
+            "released": "2026-07-21T21:54:43+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": ">=1.8.0 <3.0.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-discussion-banners"
+        },
+        {
+            "version": "v1.0.0",
+            "tag": "v1.0.0",
+            "upstream_commit": "fc2767f5018d1349164f0f91e2c29067e9a874a4",
+            "released": "2026-07-21T00:06:18+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": ">=1.8.0 <3.0.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-discussion-banners"
+        }
+    ],
+    "archive_status": "host_unsupported",
+    "archive_notice": "Upstream repository is hosted outside GitHub. Release history and compatibility remain indexed via Packagist; source code archiving currently supports GitHub repositories only.",
+    "packagistUrl": "https://packagist.org/packages/kbexit/discussion-banners",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null
+}

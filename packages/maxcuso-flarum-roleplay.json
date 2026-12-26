@@ -1,0 +1,89 @@
+{
+    "package": "maxcuso/flarum-roleplay",
+    "upstream": "https://github.com/maxcuso/roleplay",
+    "versions": [
+        {
+            "version": "v1.2.0",
+            "tag": "v1.2.0",
+            "upstream_commit": "659ff592ffd2052538ea4dd8625e667df3f73131",
+            "released": "2026-11-22T11:48:06+00:00",
+            "license": "proprietary",
+            "source": "metadata-only",
+            "status": "license_restricted",
+            "flarum": "^2.0.0-rc.8",
+            "browse_url": "https://github.com/maxcuso/roleplay/tree/v1.2.0"
+        },
+        {
+            "version": "v1.1.3",
+            "tag": "v1.1.3",
+            "upstream_commit": "15a719026f7579fcf186b6402ca878192360180e",
+            "released": "2026-11-01T23:01:42+00:00",
+            "license": "proprietary",
+            "source": "metadata-only",
+            "status": "license_restricted",
+            "flarum": "^2.0.0-rc.8",
+            "browse_url": "https://github.com/maxcuso/roleplay/tree/v1.1.3"
+        },
+        {
+            "version": "v1.1.2",
+            "tag": "v1.1.2",
+            "upstream_commit": "05104155e84eb08fdaf15ad121308c09ed2d4dc4",
+            "released": "2026-10-31T20:59:58+00:00",
+            "license": "proprietary",
+            "source": "metadata-only",
+            "status": "license_restricted",
+            "flarum": "^2.0.0-rc.8",
+            "browse_url": "https://github.com/maxcuso/roleplay/tree/v1.1.2"
+        },
+        {
+            "version": "v1.1.1",
+            "tag": "v1.1.1",
+            "upstream_commit": "563272a014e1a42440d567ade3a148c2a46b2b7a",
+            "released": "2026-10-31T10:20:04+00:00",
+            "license": "proprietary",
+            "source": "metadata-only",
+            "status": "license_restricted",
+            "flarum": "^2.0.0-rc.8",
+            "browse_url": "https://github.com/maxcuso/roleplay/tree/v1.1.1"
+        },
+        {
+            "version": "v1.1.0",
+            "tag": "v1.1.0",
+            "upstream_commit": "2075ecb009fd697eb0c1a5ba6e9fef3d83d73126",
+            "released": "2026-10-30T20:33:32+00:00",
+            "license": "proprietary",
+            "source": "metadata-only",
+            "status": "license_restricted",
+            "flarum": "^2.0.0-rc.8",
+            "browse_url": "https://github.com/maxcuso/roleplay/tree/v1.1.0"
+        },
+        {
+            "version": "v1.0.0",
+            "tag": "v1.0.0",
+            "upstream_commit": "c09f6f6e95167eeca601b473ae87790ebf7de3ef",
+            "released": "2026-10-10T13:50:39+00:00",
+            "license": "proprietary",
+            "source": "metadata-only",
+            "status": "license_restricted",
+            "flarum": "^2.0.0-rc.8",
+            "browse_url": "https://github.com/maxcuso/roleplay/tree/v1.0.0"
+        },
+        {
+            "version": "v0.1.0",
+            "tag": "v0.1.0",
+            "upstream_commit": "c09f6f6e95167eeca601b473ae87790ebf7de3ef",
+            "released": "2026-10-10T13:50:39+00:00",
+            "license": "proprietary",
+            "source": "metadata-only",
+            "status": "license_restricted",
+            "flarum": "^2.0.0-rc.8",
+            "browse_url": "https://github.com/maxcuso/roleplay/tree/v0.1.0"
+        }
+    ],
+    "archive_status": "license_restricted",
+    "archive_notice": "Code archiving omitted due to copyright or license restrictions (proprietary). Metadata and release history indexed via Packagist.",
+    "packagistUrl": "https://packagist.org/packages/maxcuso/flarum-roleplay",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null
+}

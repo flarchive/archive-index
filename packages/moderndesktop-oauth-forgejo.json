@@ -1,0 +1,34 @@
+{
+    "package": "moderndesktop/oauth-forgejo",
+    "upstream": "https://forge.moderndesktop.dev/ModernDesktopInitiative/oauth-forgejo",
+    "versions": [
+        {
+            "version": "v1.0.1",
+            "tag": "v1.0.1",
+            "upstream_commit": "c8ab05c5b6fa4445534c26318eadbafcd35a8e24",
+            "released": "2026-10-19T19:52:45+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0.0",
+            "browse_url": "https://forge.moderndesktop.dev/ModernDesktopInitiative/oauth-forgejo"
+        },
+        {
+            "version": "v1.0.0",
+            "tag": "v1.0.0",
+            "upstream_commit": "8e8a1bff38b3420f34306ba4fe5e968785fc259b",
+            "released": "2026-10-19T19:22:10+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0.0",
+            "browse_url": "https://forge.moderndesktop.dev/ModernDesktopInitiative/oauth-forgejo"
+        }
+    ],
+    "archive_status": "host_unsupported",
+    "archive_notice": "Upstream repository is hosted outside GitHub. Release history and compatibility remain indexed via Packagist; source code archiving currently supports GitHub repositories only.",
+    "packagistUrl": "https://packagist.org/packages/moderndesktop/oauth-forgejo",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null
+}

@@ -4,16 +4,81 @@
     "packagistUrl": "https://packagist.org/packages/flarum-lang/bulgarian",
     "versions": [
         {
-            "version": "1.0.0",
-            "tag": "1.0.0",
-            "upstream_commit": "873e0c24fab383282abfe8ea587ea1a6179625ab",
-            "released": "2026-09-30T07:25:31+00:00",
-            "archived": "2026-10-03",
+            "version": "2.0.6",
+            "tag": "2.0.6",
+            "upstream_commit": "76bbf4ee457d4b8130d4d90e06918d4bf39a0712",
+            "released": "2026-12-23T22:36:37+00:00",
             "license": "MIT",
-            "flarum": "^1.6",
             "source": "upstream",
             "status": "trusted_upstream",
-            "browse_url": "https://github.com/flarum-lang/bulgarian/tree/1.0.0"
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/flarum-lang/bulgarian/tree/2.0.6"
+        },
+        {
+            "version": "2.0.5",
+            "tag": "2.0.5",
+            "upstream_commit": "69772ec6218dfba99cabb6d34cbbff21905444f5",
+            "released": "2026-12-12T20:05:58+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/flarum-lang/bulgarian/tree/2.0.5"
+        },
+        {
+            "version": "2.0.4",
+            "tag": "2.0.4",
+            "upstream_commit": "09132a13ceff78bb844b70bf97df3a1d050768f3",
+            "released": "2026-12-02T11:44:55+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/flarum-lang/bulgarian/tree/2.0.4"
+        },
+        {
+            "version": "1.0.1",
+            "tag": "1.0.1",
+            "upstream_commit": "97136704f3f92c53149679b723b0b10171912f14",
+            "released": "2026-11-23T08:06:05+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^1.6",
+            "browse_url": "https://github.com/flarum-lang/bulgarian/tree/1.0.1"
+        },
+        {
+            "version": "2.0.3",
+            "tag": "2.0.3",
+            "upstream_commit": "501e800e94b657ecc1b8de449b233626cd7a3eeb",
+            "released": "2026-11-23T05:43:24+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/flarum-lang/bulgarian/tree/2.0.3"
+        },
+        {
+            "version": "2.0.2",
+            "tag": "2.0.2",
+            "upstream_commit": "6fe735c053bad7a3edaa2452248cc474d2df20c9",
+            "released": "2026-11-03T10:43:30+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/flarum-lang/bulgarian/tree/2.0.2"
+        },
+        {
+            "version": "2.0.1",
+            "tag": "2.0.1",
+            "upstream_commit": "f808db1a3e4e3e01da07986c230e0821956887dc",
+            "released": "2026-10-20T09:13:49+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/flarum-lang/bulgarian/tree/2.0.1"
         },
         {
             "version": "2.0.0",
@@ -26,12 +91,22 @@
             "source": "upstream",
             "status": "trusted_upstream",
             "browse_url": "https://github.com/flarum-lang/bulgarian/tree/2.0.0"
+        },
+        {
+            "version": "1.0.0",
+            "tag": "1.0.0",
+            "upstream_commit": "873e0c24fab383282abfe8ea587ea1a6179625ab",
+            "released": "2026-09-30T07:25:31+00:00",
+            "archived": "2026-10-03",
+            "license": "MIT",
+            "flarum": "^1.6",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "browse_url": "https://github.com/flarum-lang/bulgarian/tree/1.0.0"
         }
     ],
     "archive_status": "trusted_upstream",
     "archive_notice": "Official Flarum localization repository maintained directly by Friends of Flarum / Flarum. Code archiving omitted; tracked from upstream.",
-    "archive_repo": "flarum-lang-bulgarian",
-    "archive_repo_url": "https://github.com/flarchive/flarum-lang-bulgarian",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

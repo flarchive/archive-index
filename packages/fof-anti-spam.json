@@ -6,6 +6,193 @@
     "archive_notice": "Maintained by official / recognized organizations (Flarum Foundation / Friends of Flarum). Code archiving omitted due to active upstream maintenance.",
     "versions": [
         {
+            "version": "2.0.14",
+            "tag": "2.0.14",
+            "upstream_commit": "181a07485e03f674d2756aba8cffde33ef21d67a",
+            "released": "2026-12-22T09:58:08+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/anti-spam/tree/2.0.14"
+        },
+        {
+            "version": "2.0.13",
+            "tag": "2.0.13",
+            "upstream_commit": "d87ba5fc408a3bb6fc2a07660c3c62e31e4e941a",
+            "released": "2026-12-21T07:34:05+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/anti-spam/tree/2.0.13"
+        },
+        {
+            "version": "2.0.12",
+            "tag": "2.0.12",
+            "upstream_commit": "c37979b355c6bb539d481efa334b2e15b2232486",
+            "released": "2026-12-10T10:31:07+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0-beta.3",
+            "browse_url": "https://github.com/FriendsOfFlarum/anti-spam/tree/2.0.12"
+        },
+        {
+            "version": "2.0.11",
+            "tag": "2.0.11",
+            "upstream_commit": "1e5032575fd2e6a35f1dfb20dcf0efb1fbeb26d3",
+            "released": "2026-12-08T17:23:23+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0-beta.3",
+            "browse_url": "https://github.com/FriendsOfFlarum/anti-spam/tree/2.0.11"
+        },
+        {
+            "version": "2.0.10",
+            "tag": "2.0.10",
+            "upstream_commit": "0f62a246aff5d5ce8dcc6986422e0aa864d89602",
+            "released": "2026-12-08T15:12:36+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0-beta.3",
+            "browse_url": "https://github.com/FriendsOfFlarum/anti-spam/tree/2.0.10"
+        },
+        {
+            "version": "2.0.9",
+            "tag": "2.0.9",
+            "upstream_commit": "4af5193028ff1f1577c2783edf820de05b6c6916",
+            "released": "2026-12-08T11:34:32+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0-beta.3",
+            "browse_url": "https://github.com/FriendsOfFlarum/anti-spam/tree/2.0.9"
+        },
+        {
+            "version": "2.0.8",
+            "tag": "2.0.8",
+            "upstream_commit": "cbac6679f7bb5fbb438bc0540570a8bd8391802b",
+            "released": "2026-12-07T13:57:19+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0-beta.1",
+            "browse_url": "https://github.com/FriendsOfFlarum/anti-spam/tree/2.0.8"
+        },
+        {
+            "version": "2.0.7",
+            "tag": "2.0.7",
+            "upstream_commit": "799cb7ba34bf82b84b77f4c7a4db5eedd4fcf1a4",
+            "released": "2026-12-01T14:49:59+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0-beta.1",
+            "browse_url": "https://github.com/FriendsOfFlarum/anti-spam/tree/2.0.7"
+        },
+        {
+            "version": "2.0.6",
+            "tag": "2.0.6",
+            "upstream_commit": "d1714977d9338a45814292ae7392cf658bce86d1",
+            "released": "2026-11-30T07:50:56+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0-beta.1",
+            "browse_url": "https://github.com/FriendsOfFlarum/anti-spam/tree/2.0.6"
+        },
+        {
+            "version": "2.0.5",
+            "tag": "2.0.5",
+            "upstream_commit": "0657e4913eafb3187a03602cce2652aec9541302",
+            "released": "2026-11-28T07:02:40+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0-beta.1",
+            "browse_url": "https://github.com/FriendsOfFlarum/anti-spam/tree/2.0.5"
+        },
+        {
+            "version": "2.0.4",
+            "tag": "2.0.4",
+            "upstream_commit": "ab641b4eef6d615b6f00b1e8da5fba2dfad1bc4a",
+            "released": "2026-11-19T14:49:08+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/anti-spam/tree/2.0.4"
+        },
+        {
+            "version": "2.0.3",
+            "tag": "2.0.3",
+            "upstream_commit": "9a0c098d3c38cbca91ef9c40a711f9bbc04b0a08",
+            "released": "2026-11-19T08:28:50+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/anti-spam/tree/2.0.3"
+        },
+        {
+            "version": "2.0.2",
+            "tag": "2.0.2",
+            "upstream_commit": "1e9bc45fef233de6753f0b92d358d73a026de62b",
+            "released": "2026-11-12T21:31:58+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/anti-spam/tree/2.0.2"
+        },
+        {
+            "version": "1.1.6",
+            "tag": "1.1.6",
+            "upstream_commit": "bc9fc03c1747293ea0400289cb8590983219a4ad",
+            "released": "2026-11-06T11:57:15+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^1.8.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/anti-spam/tree/1.1.6"
+        },
+        {
+            "version": "2.0.1",
+            "tag": "2.0.1",
+            "upstream_commit": "a29359099e1c00ecd6bf5cbea864a1ba6a6404ff",
+            "released": "2026-10-23T10:45:28+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/anti-spam/tree/2.0.1"
+        },
+        {
+            "version": "2.0.0",
+            "tag": "2.0.0",
+            "upstream_commit": "a8dd887c767de64a1bdafa48992ff777fc308130",
+            "released": "2026-10-18T22:33:16+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/anti-spam/tree/2.0.0"
+        },
+        {
+            "version": "2.0.0-rc.6",
+            "tag": "2.0.0-rc.6",
+            "upstream_commit": "4a4452168120b58c94bf6057168a662ee55e788e",
+            "released": "2026-10-05T13:56:13+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/anti-spam/tree/2.0.0-rc.6"
+        },
+        {
             "version": "2.0.0-rc.5",
             "tag": "2.0.0-rc.5",
             "upstream_commit": "c699ae6078e3adcc28d5f4d01f6647f5ea17b701",
@@ -204,8 +391,6 @@
             "browse_url": "https://github.com/FriendsOfFlarum/anti-spam/tree/0.1.0-beta.1"
         }
     ],
-    "archive_repo": "friendsofflarum-anti-spam",
-    "archive_repo_url": "https://github.com/flarchive/friendsofflarum-anti-spam",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

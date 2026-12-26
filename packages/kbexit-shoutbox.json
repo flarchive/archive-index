@@ -1,0 +1,188 @@
+{
+    "package": "kbexit/shoutbox",
+    "upstream": "https://linkrobins.com/KBExit/flarum-shoutbox",
+    "versions": [
+        {
+            "version": "v2.0.2",
+            "tag": "v2.0.2",
+            "upstream_commit": "5b980d0b06ca896a11b08712ead29b30697ec2c9",
+            "released": "2026-12-26T00:11:39+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/KBExit/flarum-shoutbox"
+        },
+        {
+            "version": "v2.0.1",
+            "tag": "v2.0.1",
+            "upstream_commit": "ae6895405dcbd89aa364afe1f0c73d283a90195a",
+            "released": "2026-12-25T23:48:32+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/KBExit/flarum-shoutbox"
+        },
+        {
+            "version": "v2.0.0",
+            "tag": "v2.0.0",
+            "upstream_commit": "587cfb40d14f56bde0f41113ab6fee55a39a70dc",
+            "released": "2026-12-19T05:38:54+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-shoutbox"
+        },
+        {
+            "version": "v1.8.0",
+            "tag": "v1.8.0",
+            "upstream_commit": "8338a4b9ce173e019d63ad2cfb75c3aec34ad237",
+            "released": "2026-08-29T01:11:29+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-shoutbox"
+        },
+        {
+            "version": "v1.7.0",
+            "tag": "v1.7.0",
+            "upstream_commit": "ba902035bba0e35f8acaa75ebdd321e5f12f6984",
+            "released": "2026-08-12T23:36:08+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-shoutbox"
+        },
+        {
+            "version": "v1.6.0",
+            "tag": "v1.6.0",
+            "upstream_commit": "1fd5f677c6ad9dbd20b42100f00569346aea40b3",
+            "released": "2026-08-01T20:22:30+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-shoutbox"
+        },
+        {
+            "version": "v1.5.0",
+            "tag": "v1.5.0",
+            "upstream_commit": "f086608b238255c397c6a7b62a78fe75c4e6ac2f",
+            "released": "2026-08-01T19:47:07+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-shoutbox"
+        },
+        {
+            "version": "v1.4.1",
+            "tag": "v1.4.1",
+            "upstream_commit": "a639910bd9f98c4e7596d1de5e25921ec16595d6",
+            "released": "2026-07-04T19:22:33+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-shoutbox"
+        },
+        {
+            "version": "v1.4.0",
+            "tag": "v1.4.0",
+            "upstream_commit": "06712b83be66009d7a769074f52de92acc15a1d4",
+            "released": "2026-06-24T23:54:14+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-shoutbox"
+        },
+        {
+            "version": "v1.3.4",
+            "tag": "v1.3.4",
+            "upstream_commit": "9bb5efae5f771bdea2556fa165150eb1da6c547d",
+            "released": "2026-06-02T22:03:55+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-shoutbox"
+        },
+        {
+            "version": "v1.3.0",
+            "tag": "v1.3.0",
+            "upstream_commit": "ad77fa8e129d12d9d94682aff785318a7881bbf2",
+            "released": "2026-05-31T01:14:23+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-shoutbox"
+        },
+        {
+            "version": "v1.2.1",
+            "tag": "v1.2.1",
+            "upstream_commit": "05fc2638ebbffb926a077fc35f507c5fcd52e91f",
+            "released": "2026-05-31T00:21:27+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-shoutbox"
+        },
+        {
+            "version": "v1.2.0",
+            "tag": "v1.2.0",
+            "upstream_commit": "a6c7f61336e67f147be757513f5ade7f41796909",
+            "released": "2026-05-29T22:28:05+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-shoutbox"
+        },
+        {
+            "version": "v1.1.0",
+            "tag": "v1.1.0",
+            "upstream_commit": "2fcbbef149da2f2d75937bc04c1eb80da8601896",
+            "released": "2026-05-28T02:37:41+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-shoutbox"
+        },
+        {
+            "version": "v1.0.1",
+            "tag": "v1.0.1",
+            "upstream_commit": "07f476005f4820169207f01d2c4c52b56c7160be",
+            "released": "2026-05-10T19:07:48+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-shoutbox"
+        },
+        {
+            "version": "v1.0.0",
+            "tag": "v1.0.0",
+            "upstream_commit": "e3e262579eccd8d1a9ad3716f82ce946d8df3074",
+            "released": "2026-05-08T20:34:45+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-shoutbox"
+        }
+    ],
+    "archive_status": "host_unsupported",
+    "archive_notice": "Upstream repository is hosted outside GitHub. Release history and compatibility remain indexed via Packagist; source code archiving currently supports GitHub repositories only.",
+    "packagistUrl": "https://packagist.org/packages/kbexit/shoutbox",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null
+}

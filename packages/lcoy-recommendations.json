@@ -2,9 +2,53 @@
     "package": "lcoy/recommendations",
     "upstream": "https://gitee.com/lcoy/flarum-recommendations",
     "packagistUrl": "https://packagist.org/packages/lcoy/recommendations",
-    "archive_status": "license_restricted",
-    "archive_notice": "Code archiving omitted due to copyright or license restrictions (MIT). Metadata and release history indexed via Packagist.",
+    "archive_status": "host_unsupported",
+    "archive_notice": "Upstream repository is hosted outside GitHub. Release history and compatibility remain indexed via Packagist; source code archiving currently supports GitHub repositories only.",
     "versions": [
+        {
+            "version": "v1.9.1",
+            "tag": "v1.9.1",
+            "upstream_commit": "948de5a8ba837cc951c5103e6ff7a19535621979",
+            "released": "2026-12-21T10:10:49+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://gitee.com/lcoy/flarum-recommendations"
+        },
+        {
+            "version": "v1.9.0",
+            "tag": "v1.9.0",
+            "upstream_commit": "ce13a412821a81fd92547f0cdc5b53d38fe183c1",
+            "released": "2026-11-21T08:09:06+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://gitee.com/lcoy/flarum-recommendations"
+        },
+        {
+            "version": "v1.8.3",
+            "tag": "v1.8.3",
+            "upstream_commit": "6a41ad3893142e8c8228ac8cdae5f13b26868e20",
+            "released": "2026-10-31T16:18:18+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://gitee.com/lcoy/flarum-recommendations"
+        },
+        {
+            "version": "v1.8.2",
+            "tag": "v1.8.2",
+            "upstream_commit": "cfe091f3752231508d110bf6c48e50b9888c9d5d",
+            "released": "2026-10-18T08:37:52+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://gitee.com/lcoy/flarum-recommendations"
+        },
         {
             "version": "v1.8.1",
             "tag": "v1.8.1",
@@ -281,8 +325,6 @@
             "browse_url": "https://packagist.org/packages/lcoy/recommendations"
         }
     ],
-    "archive_repo": "lcoy-recommendations",
-    "archive_repo_url": "https://github.com/flarchive/lcoy-recommendations",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

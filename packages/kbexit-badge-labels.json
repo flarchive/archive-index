@@ -1,0 +1,166 @@
+{
+    "package": "kbexit/badge-labels",
+    "upstream": "https://linkrobins.com/Karl/flarum-badge-labels",
+    "versions": [
+        {
+            "version": "v3.0.0",
+            "tag": "v3.0.0",
+            "upstream_commit": "75e38cb777c992391b21f269f475edb5f3eb7fde",
+            "released": "2026-12-19T05:43:15+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-badge-labels"
+        },
+        {
+            "version": "v2.3.0",
+            "tag": "v2.3.0",
+            "upstream_commit": "aeb5eef455bbfc84ef8fdbbc6f0b2084a54bf929",
+            "released": "2026-08-15T18:06:13+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-badge-labels"
+        },
+        {
+            "version": "v2.2.1",
+            "tag": "v2.2.1",
+            "upstream_commit": "ccefe12e14a1c7b468729c9b7d72ed67e93e1987",
+            "released": "2026-08-12T23:35:42+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-badge-labels"
+        },
+        {
+            "version": "v1.4.0",
+            "tag": "v1.4.0",
+            "upstream_commit": "5dbf8b304dad68acc4e01aa93ef2d2053c631fc6",
+            "released": "2026-08-09T14:16:47+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^1.8",
+            "browse_url": "https://linkrobins.com/Karl/flarum-badge-labels"
+        },
+        {
+            "version": "v2.2.0",
+            "tag": "v2.2.0",
+            "upstream_commit": "c6298f7e3249cd28b6b7f13298c9891d2fe9412e",
+            "released": "2026-08-09T13:50:05+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-badge-labels"
+        },
+        {
+            "version": "v1.3.0",
+            "tag": "v1.3.0",
+            "upstream_commit": "ad97cc6436e58ae3c8173903a83f2de25ba4e45e",
+            "released": "2026-08-05T22:54:46+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^1.8",
+            "browse_url": "https://linkrobins.com/Karl/flarum-badge-labels"
+        },
+        {
+            "version": "v2.1.0",
+            "tag": "v2.1.0",
+            "upstream_commit": "346cba0027de88fd699bb43104f8f680591918b4",
+            "released": "2026-08-05T22:53:11+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-badge-labels"
+        },
+        {
+            "version": "v2.0.1",
+            "tag": "v2.0.1",
+            "upstream_commit": "2df69ae442435666c7685276a325f447f5b6f01a",
+            "released": "2026-08-02T17:36:13+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-badge-labels"
+        },
+        {
+            "version": "v1.2.1",
+            "tag": "v1.2.1",
+            "upstream_commit": "3a65ddffc75ab1638d4ce42bd4465993c6f22b2b",
+            "released": "2026-08-02T16:42:23+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^1.8",
+            "browse_url": "https://linkrobins.com/Karl/flarum-badge-labels"
+        },
+        {
+            "version": "v2.0.0",
+            "tag": "v2.0.0",
+            "upstream_commit": "fda47b6218b21b3e1cc9bdb0c241379e3dff9f64",
+            "released": "2026-08-02T16:40:14+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-badge-labels"
+        },
+        {
+            "version": "v1.2.0",
+            "tag": "v1.2.0",
+            "upstream_commit": "8ec7e52aff7f6befd12b5dcc719c2d995c5e32c7",
+            "released": "2026-08-02T16:23:25+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": ">=1.8.0 <3.0.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-badge-labels"
+        },
+        {
+            "version": "v1.1.0",
+            "tag": "v1.1.0",
+            "upstream_commit": "8e68df300ec4b8be49cf6f22df5a4273bda82b8e",
+            "released": "2026-08-01T20:27:25+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": ">=1.8.0 <3.0.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-badge-labels"
+        },
+        {
+            "version": "v1.0.1",
+            "tag": "v1.0.1",
+            "upstream_commit": "49fa337ed63af3935b06a30d047df3c53df42786",
+            "released": "2026-07-30T00:44:10+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": ">=1.8.0 <3.0.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-badge-labels"
+        },
+        {
+            "version": "v1.0.0",
+            "tag": "v1.0.0",
+            "upstream_commit": "caeaa64dff1a8f036e6ee0dbc5f2f5fcaf59a024",
+            "released": "2026-07-29T01:03:34+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": ">=1.8.0 <3.0.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-badge-labels"
+        }
+    ],
+    "archive_status": "host_unsupported",
+    "archive_notice": "Upstream repository is hosted outside GitHub. Release history and compatibility remain indexed via Packagist; source code archiving currently supports GitHub repositories only.",
+    "packagistUrl": "https://packagist.org/packages/kbexit/badge-labels",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null
+}

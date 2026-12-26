@@ -4,16 +4,26 @@
     "packagistUrl": "https://packagist.org/packages/flarum-lang/spanish-argentina",
     "versions": [
         {
-            "version": "1.0.0",
-            "tag": "1.0.0",
-            "upstream_commit": "c477a215d395161578ab68636cd5f23baaaa1709",
-            "released": "2026-09-30T07:31:00+00:00",
-            "archived": "2026-10-03",
+            "version": "1.0.1",
+            "tag": "1.0.1",
+            "upstream_commit": "abea0aa9a3048ac0fe6550f91b7674f952635570",
+            "released": "2026-11-23T08:10:47+00:00",
             "license": "MIT",
-            "flarum": "^1.6",
             "source": "upstream",
             "status": "trusted_upstream",
-            "browse_url": "https://github.com/flarum-lang/spanish-argentina/tree/1.0.0"
+            "flarum": "^1.6",
+            "browse_url": "https://github.com/flarum-lang/spanish-argentina/tree/1.0.1"
+        },
+        {
+            "version": "2.0.1",
+            "tag": "2.0.1",
+            "upstream_commit": "16f8f78c76b2837e751f284be53366bab5b05d56",
+            "released": "2026-11-23T05:47:34+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/flarum-lang/spanish-argentina/tree/2.0.1"
         },
         {
             "version": "2.0.0",
@@ -26,12 +36,22 @@
             "source": "upstream",
             "status": "trusted_upstream",
             "browse_url": "https://github.com/flarum-lang/spanish-argentina/tree/2.0.0"
+        },
+        {
+            "version": "1.0.0",
+            "tag": "1.0.0",
+            "upstream_commit": "c477a215d395161578ab68636cd5f23baaaa1709",
+            "released": "2026-09-30T07:31:00+00:00",
+            "archived": "2026-10-03",
+            "license": "MIT",
+            "flarum": "^1.6",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "browse_url": "https://github.com/flarum-lang/spanish-argentina/tree/1.0.0"
         }
     ],
     "archive_status": "trusted_upstream",
     "archive_notice": "Official Flarum localization repository maintained directly by Friends of Flarum / Flarum. Code archiving omitted; tracked from upstream.",
-    "archive_repo": "flarum-lang-spanish-argentina",
-    "archive_repo_url": "https://github.com/flarchive/flarum-lang-spanish-argentina",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

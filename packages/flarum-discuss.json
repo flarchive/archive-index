@@ -1,10 +1,64 @@
 {
     "package": "flarum/discuss",
     "upstream": "https://github.com/flarum/discuss",
-    "packagistUrl": "https://packagist.org/packages/flarum/discuss",
     "archive_status": "trusted_upstream",
     "archive_notice": "Maintained by official / recognized organizations (Flarum Foundation / Friends of Flarum). Code archiving omitted due to active upstream maintenance.",
     "versions": [
+        {
+            "version": "0.1.6",
+            "tag": "0.1.6",
+            "upstream_commit": "d85f7b38c9c4f583d11584fb72f2c82b7c14b444",
+            "released": "2026-10-10T21:26:29+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/flarum/discuss/tree/0.1.6"
+        },
+        {
+            "version": "0.1.5",
+            "tag": "0.1.5",
+            "upstream_commit": "8aea4e726956e126189642c0550ecc2299a2e794",
+            "released": "2026-10-07T23:32:18+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/flarum/discuss/tree/0.1.5"
+        },
+        {
+            "version": "0.1.4",
+            "tag": "0.1.4",
+            "upstream_commit": "fda579f4345b75c189deb1ce6bb85a08ab098438",
+            "released": "2026-10-03T16:07:17+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/flarum/discuss/tree/0.1.4"
+        },
+        {
+            "version": "0.1.3",
+            "tag": "0.1.3",
+            "upstream_commit": "1ee2e71a08f993c99a86cb30effabfe920a4e0dc",
+            "released": "2026-10-03T15:50:44+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/flarum/discuss/tree/0.1.3"
+        },
+        {
+            "version": "0.1.2",
+            "tag": "0.1.2",
+            "upstream_commit": "b1d6ecd09e351c087b406667368bc9bc7335b415",
+            "released": "2026-10-02T22:14:42+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/flarum/discuss/tree/0.1.2"
+        },
         {
             "version": "0.1.1",
             "tag": "0.1.1",
@@ -28,9 +82,9 @@
             "browse_url": "https://github.com/flarum/discuss/tree/0.1.0"
         }
     ],
-    "archive_repo": "flarum-discuss",
-    "archive_repo_url": "https://github.com/flarchive/flarum-discuss",
     "is_fork": false,
     "fork_parent": null,
-    "abandoned": null
+    "abandoned": null,
+    "deleted_on_packagist": true,
+    "upstream_deleted": true
 }

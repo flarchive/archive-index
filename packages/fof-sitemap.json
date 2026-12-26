@@ -6,6 +6,50 @@
     "archive_notice": "Maintained by official / recognized organizations (Flarum Foundation / Friends of Flarum). Code archiving omitted due to active upstream maintenance.",
     "versions": [
         {
+            "version": "3.3.0",
+            "tag": "3.3.0",
+            "upstream_commit": "69ed28560b3a83655e4826ea4ba3fd3552fe6616",
+            "released": "2026-12-21T07:14:50+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/sitemap/tree/3.3.0"
+        },
+        {
+            "version": "3.2.0",
+            "tag": "3.2.0",
+            "upstream_commit": "7049ec4d782f17902c0feca9ab6d483bdb364b7b",
+            "released": "2026-12-17T12:32:14+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/sitemap/tree/3.2.0"
+        },
+        {
+            "version": "3.1.0",
+            "tag": "3.1.0",
+            "upstream_commit": "b92755aaf862b876c604af6565eb938c6b2c00e2",
+            "released": "2026-11-06T09:04:05+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/sitemap/tree/3.1.0"
+        },
+        {
+            "version": "3.0.0",
+            "tag": "3.0.0",
+            "upstream_commit": "1971b04a4c1509e2bbd2f69624f63eeeb807a428",
+            "released": "2026-10-23T16:56:26+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/sitemap/tree/3.0.0"
+        },
+        {
             "version": "3.0.0-beta.6",
             "tag": "3.0.0-beta.6",
             "upstream_commit": "35840c9ec5a07506009cc8a5cf6135db2e67fe00",
@@ -468,8 +512,6 @@
             "browse_url": "https://github.com/FriendsOfFlarum/sitemap/tree/0.1.0-beta.1"
         }
     ],
-    "archive_repo": "friendsofflarum-sitemap",
-    "archive_repo_url": "https://github.com/flarchive/friendsofflarum-sitemap",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

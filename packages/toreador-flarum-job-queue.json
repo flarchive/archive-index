@@ -2,8 +2,6 @@
     "package": "toreador/flarum-job-queue",
     "upstream": "https://github.com/toreador34/flarum-job-queue",
     "packagistUrl": "https://packagist.org/packages/toreador/flarum-job-queue",
-    "archive_status": "dev_only",
-    "archive_notice": "No tagged releases published on Packagist (development branch only). Code archiving requires tagged releases.",
     "versions": [
         {
             "version": "v1.0.5",

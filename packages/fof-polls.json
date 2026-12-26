@@ -6,6 +6,83 @@
     "archive_notice": "Maintained by official / recognized organizations (Flarum Foundation / Friends of Flarum). Code archiving omitted due to active upstream maintenance.",
     "versions": [
         {
+            "version": "3.1.2",
+            "tag": "3.1.2",
+            "upstream_commit": "d219ad47b1d4b01cbfb3d0bbb38bdd7980f3a4b4",
+            "released": "2026-12-24T04:56:39+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/polls/tree/3.1.2"
+        },
+        {
+            "version": "3.1.1",
+            "tag": "3.1.1",
+            "upstream_commit": "fe600492fa6300cceab0d33ce149ab9a45922d91",
+            "released": "2026-12-21T07:38:22+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/polls/tree/3.1.1"
+        },
+        {
+            "version": "3.1.0",
+            "tag": "3.1.0",
+            "upstream_commit": "f5a8805213a4000de6fab6d29978c31226ff5ef1",
+            "released": "2026-11-27T07:38:21+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0-beta.1",
+            "browse_url": "https://github.com/FriendsOfFlarum/polls/tree/3.1.0"
+        },
+        {
+            "version": "2.3.7",
+            "tag": "2.3.7",
+            "upstream_commit": "fde2364c332010f07e9ac8bdb1cf9fe5a11fb56c",
+            "released": "2026-11-11T15:33:58+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^1.8.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/polls/tree/2.3.7"
+        },
+        {
+            "version": "2.3.6",
+            "tag": "2.3.6",
+            "upstream_commit": "2aa9e0358165055b09af8c483766d83568463829",
+            "released": "2026-11-02T15:29:49+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^1.8.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/polls/tree/2.3.6"
+        },
+        {
+            "version": "3.0.1",
+            "tag": "3.0.1",
+            "upstream_commit": "a746c7963c06f22e7e3906c1863b633f18f090ba",
+            "released": "2026-10-17T15:10:04+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/polls/tree/3.0.1"
+        },
+        {
+            "version": "3.0.0",
+            "tag": "3.0.0",
+            "upstream_commit": "692805ab6924716017797088ba18ab495167077a",
+            "released": "2026-10-10T21:45:47+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/polls/tree/3.0.0"
+        },
+        {
             "version": "3.0.0-rc.4",
             "tag": "3.0.0-rc.4",
             "upstream_commit": "3e1f4a7812dab98ffc92b3bf1aa02d8b92784720",
@@ -1051,8 +1128,6 @@
             "browse_url": "https://github.com/FriendsOfFlarum/polls/tree/0.1.0"
         }
     ],
-    "archive_repo": "friendsofflarum-polls",
-    "archive_repo_url": "https://github.com/flarchive/friendsofflarum-polls",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

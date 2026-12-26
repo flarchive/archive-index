@@ -4,16 +4,26 @@
     "packagistUrl": "https://packagist.org/packages/flarum-lang/basque",
     "versions": [
         {
-            "version": "1.0.0",
-            "tag": "1.0.0",
-            "upstream_commit": "b7406daec1bc91524a89b613de5db8eec7755034",
-            "released": "2026-09-30T07:32:14+00:00",
-            "archived": "2026-10-03",
+            "version": "1.0.1",
+            "tag": "1.0.1",
+            "upstream_commit": "a68bd89f2ffe645f409af2e94c892787ad95668b",
+            "released": "2026-11-23T08:11:44+00:00",
             "license": "MIT",
-            "flarum": "^1.5",
             "source": "upstream",
             "status": "trusted_upstream",
-            "browse_url": "https://github.com/flarum-lang/basque/tree/1.0.0"
+            "flarum": "^1.5",
+            "browse_url": "https://github.com/flarum-lang/basque/tree/1.0.1"
+        },
+        {
+            "version": "2.0.1",
+            "tag": "2.0.1",
+            "upstream_commit": "de12820acef594bc2e385631c4112377b73454c5",
+            "released": "2026-11-23T05:48:01+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/flarum-lang/basque/tree/2.0.1"
         },
         {
             "version": "2.0.0",
@@ -26,12 +36,22 @@
             "source": "upstream",
             "status": "trusted_upstream",
             "browse_url": "https://github.com/flarum-lang/basque/tree/2.0.0"
+        },
+        {
+            "version": "1.0.0",
+            "tag": "1.0.0",
+            "upstream_commit": "b7406daec1bc91524a89b613de5db8eec7755034",
+            "released": "2026-09-30T07:32:14+00:00",
+            "archived": "2026-10-03",
+            "license": "MIT",
+            "flarum": "^1.5",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "browse_url": "https://github.com/flarum-lang/basque/tree/1.0.0"
         }
     ],
     "archive_status": "trusted_upstream",
     "archive_notice": "Official Flarum localization repository maintained directly by Friends of Flarum / Flarum. Code archiving omitted; tracked from upstream.",
-    "archive_repo": "flarum-lang-basque",
-    "archive_repo_url": "https://github.com/flarchive/flarum-lang-basque",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

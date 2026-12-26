@@ -5,8 +5,6 @@
     "archive_status": "dev_only",
     "archive_notice": "No tagged releases published on Packagist (development branch only). Code archiving requires tagged releases.",
     "versions": [],
-    "archive_repo": "zephyrisle-formatting-pro",
-    "archive_repo_url": "https://github.com/flarchive/zephyrisle-formatting-pro",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

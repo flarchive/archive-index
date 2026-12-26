@@ -1,7 +1,6 @@
 {
     "package": "dizy/flarum-custom-smtp",
     "upstream": "https://github.com/dizyzeng/flarum-custom-smtp",
-    "packagistUrl": "https://packagist.org/packages/dizy/flarum-custom-smtp",
     "versions": [
         {
             "version": "v0.1.0",
@@ -20,5 +19,7 @@
     "archive_repo_url": "https://github.com/flarchive/dizyzeng-flarum-custom-smtp",
     "is_fork": false,
     "fork_parent": null,
-    "abandoned": null
+    "abandoned": null,
+    "deleted_on_packagist": true,
+    "upstream_deleted": true
 }

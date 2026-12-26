@@ -6,6 +6,138 @@
     "archive_notice": "Maintained by official / recognized organizations (Flarum Foundation / Friends of Flarum). Code archiving omitted due to active upstream maintenance.",
     "versions": [
         {
+            "version": "4.1.3",
+            "tag": "4.1.3",
+            "upstream_commit": "dbadad7c0d6ac11e14f24052e6921e8208c9e516",
+            "released": "2026-12-23T11:00:39+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/seo/tree/4.1.3"
+        },
+        {
+            "version": "4.1.2",
+            "tag": "4.1.2",
+            "upstream_commit": "1a8064edd98e38f1292f02c57f870b3a5d05f91c",
+            "released": "2026-12-22T14:31:40+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/seo/tree/4.1.2"
+        },
+        {
+            "version": "4.1.1",
+            "tag": "4.1.1",
+            "upstream_commit": "8d0a3b161eea793f16d92ebc1f729b0557ea2941",
+            "released": "2026-12-22T13:30:59+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/seo/tree/4.1.1"
+        },
+        {
+            "version": "4.1.0",
+            "tag": "4.1.0",
+            "upstream_commit": "93efcd997490df1989299100ec0de34fe28b2abc",
+            "released": "2026-12-21T08:41:03+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/seo/tree/4.1.0"
+        },
+        {
+            "version": "4.0.0-beta.16",
+            "tag": "4.0.0-beta.16",
+            "upstream_commit": "b12d3f630f5abdbca1d94c62b9fe14596691376a",
+            "released": "2026-10-23T08:20:48+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/seo/tree/4.0.0-beta.16"
+        },
+        {
+            "version": "4.0.0-beta.15",
+            "tag": "4.0.0-beta.15",
+            "upstream_commit": "d4ba60d2c3df4d215dba84f2527741bc680ba8ce",
+            "released": "2026-10-21T00:55:35+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/seo/tree/4.0.0-beta.15"
+        },
+        {
+            "version": "4.0.0-beta.14",
+            "tag": "4.0.0-beta.14",
+            "upstream_commit": "1e16dcc9abc00e87dd399e3ebad0e81fa8e122bd",
+            "released": "2026-10-13T18:57:33+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/seo/tree/4.0.0-beta.14"
+        },
+        {
+            "version": "4.0.0-beta.13",
+            "tag": "4.0.0-beta.13",
+            "upstream_commit": "5207b441617146ae060b188605ab87bb7d61ed31",
+            "released": "2026-10-13T17:21:23+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/seo/tree/4.0.0-beta.13"
+        },
+        {
+            "version": "4.0.0-beta.12",
+            "tag": "4.0.0-beta.12",
+            "upstream_commit": "bb61945c36dad85ae45323d07ae1037a6ccb0468",
+            "released": "2026-10-12T13:51:32+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/seo/tree/4.0.0-beta.12"
+        },
+        {
+            "version": "4.0.0-beta.11",
+            "tag": "4.0.0-beta.11",
+            "upstream_commit": "3881ca4694616bba6005dd13f72aa2a835a80d5e",
+            "released": "2026-10-08T11:43:34+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/seo/tree/4.0.0-beta.11"
+        },
+        {
+            "version": "4.0.0-beta.10",
+            "tag": "4.0.0-beta.10",
+            "upstream_commit": "d0acbc8e16744572bd9541279c01acfd55558e85",
+            "released": "2026-10-06T10:15:04+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/seo/tree/4.0.0-beta.10"
+        },
+        {
+            "version": "4.0.0-beta.9",
+            "tag": "4.0.0-beta.9",
+            "upstream_commit": "e67b9565e4f7e1d48bc22dd49db958ff7f02b32b",
+            "released": "2026-10-02T21:18:53+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/seo/tree/4.0.0-beta.9"
+        },
+        {
             "version": "4.0.0-beta.8",
             "tag": "4.0.0-beta.8",
             "upstream_commit": "fadcdddc8dfe7b9534c0dcd15b4045a609f0486a",
@@ -534,8 +666,6 @@
             "browse_url": "https://github.com/FriendsOfFlarum/seo/tree/0.1-beta"
         }
     ],
-    "archive_repo": "friendsofflarum-seo",
-    "archive_repo_url": "https://github.com/flarchive/friendsofflarum-seo",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

@@ -6,6 +6,39 @@
     "archive_notice": "Maintained by official / recognized organizations (Flarum Foundation / Friends of Flarum). Code archiving omitted due to active upstream maintenance.",
     "versions": [
         {
+            "version": "2.1.0",
+            "tag": "2.1.0",
+            "upstream_commit": "92df645b309fb01ff4d07e040f9a1af0abb43de3",
+            "released": "2026-11-27T07:31:29+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0-beta.1",
+            "browse_url": "https://github.com/FriendsOfFlarum/ban-ips/tree/2.1.0"
+        },
+        {
+            "version": "2.0.0",
+            "tag": "2.0.0",
+            "upstream_commit": "3e3a68ef56a0d405cd345af6c5518fe04aca6af0",
+            "released": "2026-11-24T14:20:56+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/ban-ips/tree/2.0.0"
+        },
+        {
+            "version": "1.2.1",
+            "tag": "1.2.1",
+            "upstream_commit": "842abfd71ce2d7a77110fdcc4612e252146e7466",
+            "released": "2026-11-06T07:01:59+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^1.8.3",
+            "browse_url": "https://github.com/FriendsOfFlarum/ban-ips/tree/1.2.1"
+        },
+        {
             "version": "2.0.0-beta.2",
             "tag": "2.0.0-beta.2",
             "upstream_commit": "710d4f1a2e7ef24b15b7481a503597c1891e97bb",
@@ -215,8 +248,6 @@
             "browse_url": "https://github.com/FriendsOfFlarum/ban-ips/tree/0.1.0"
         }
     ],
-    "archive_repo": "friendsofflarum-ban-ips",
-    "archive_repo_url": "https://github.com/flarchive/friendsofflarum-ban-ips",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

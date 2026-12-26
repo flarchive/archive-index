@@ -6,6 +6,28 @@
     "archive_notice": "Maintained by official / recognized organizations (Flarum Foundation / Friends of Flarum). Code archiving omitted due to active upstream maintenance.",
     "versions": [
         {
+            "version": "2.1.0",
+            "tag": "2.1.0",
+            "upstream_commit": "050206406a9c6478753b53c1233fdc890eefcbf9",
+            "released": "2026-11-27T07:43:56+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0-beta.1",
+            "browse_url": "https://github.com/FriendsOfFlarum/author-change/tree/2.1.0"
+        },
+        {
+            "version": "2.0.1",
+            "tag": "2.0.1",
+            "upstream_commit": "f147b888071ae0182b469810b712a281e492cc97",
+            "released": "2026-10-23T07:40:57+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/author-change/tree/2.0.1"
+        },
+        {
             "version": "1.0.0",
             "tag": "1.0.0",
             "upstream_commit": "4d1fafeb4807f9f2808d5f5cd01a5463a5d31a03",
@@ -28,8 +50,6 @@
             "browse_url": "https://github.com/FriendsOfFlarum/author-change/tree/2.0.0"
         }
     ],
-    "archive_repo": "friendsofflarum-author-change",
-    "archive_repo_url": "https://github.com/flarchive/friendsofflarum-author-change",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

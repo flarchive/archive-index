@@ -28,8 +28,6 @@
             "status": "unavailable"
         }
     ],
-    "archive_repo": "becodreyes-flarum-backtotop",
-    "archive_repo_url": "https://github.com/flarchive/becodreyes-flarum-backtotop",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": "1"

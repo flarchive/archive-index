@@ -1,0 +1,100 @@
+{
+    "package": "kbexit/op",
+    "upstream": "https://linkrobins.com/Karl/flarum-op",
+    "versions": [
+        {
+            "version": "v2.0.0",
+            "tag": "v2.0.0",
+            "upstream_commit": "8420cd48a6ada97645e9fc8de7a27d34b17e683b",
+            "released": "2026-12-19T05:36:18+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-op"
+        },
+        {
+            "version": "v1.1.4",
+            "tag": "v1.1.4",
+            "upstream_commit": "a74338b4d0cdd091a6b0d2a19157c0a67e750a7e",
+            "released": "2026-11-01T22:50:50+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-op"
+        },
+        {
+            "version": "v1.1.3",
+            "tag": "v1.1.3",
+            "upstream_commit": "cbb277c3de068dce8af8c5fe87cff3ac44ed4ebc",
+            "released": "2026-08-12T23:36:34+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-op"
+        },
+        {
+            "version": "v1.1.2",
+            "tag": "v1.1.2",
+            "upstream_commit": "c5e6d99f1672b2ddb90f53c83eac91e6322ec80d",
+            "released": "2026-07-04T19:22:43+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-op"
+        },
+        {
+            "version": "v1.1.1",
+            "tag": "v1.1.1",
+            "upstream_commit": "9c401ae252db446f3bb304d59cf093f5cac10bfe",
+            "released": "2026-05-31T00:21:22+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-op"
+        },
+        {
+            "version": "v1.1.0",
+            "tag": "v1.1.0",
+            "upstream_commit": "5696211de7b570b3f2be56b00dbdb3e66656af00",
+            "released": "2026-05-28T02:36:05+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-op"
+        },
+        {
+            "version": "v1.0.1",
+            "tag": "v1.0.1",
+            "upstream_commit": "5cfeaea26e845e08a17d58bc59d76bc369c9596e",
+            "released": "2026-05-12T01:12:22+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-op"
+        },
+        {
+            "version": "v1.0.0",
+            "tag": "v1.0.0",
+            "upstream_commit": "0235390e81a6945b5468cf5849a61ce957459efe",
+            "released": "2026-05-12T01:07:54+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-op"
+        }
+    ],
+    "archive_status": "host_unsupported",
+    "archive_notice": "Upstream repository is hosted outside GitHub. Release history and compatibility remain indexed via Packagist; source code archiving currently supports GitHub repositories only.",
+    "packagistUrl": "https://packagist.org/packages/kbexit/op",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null
+}

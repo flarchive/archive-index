@@ -6,6 +6,39 @@
     "archive_notice": "Maintained by official / recognized organizations (Flarum Foundation / Friends of Flarum). Code archiving omitted due to active upstream maintenance.",
     "versions": [
         {
+            "version": "2.1.1",
+            "tag": "2.1.1",
+            "upstream_commit": "e01c76b8aa4b65de7dd19cd4f41731f75629e0d8",
+            "released": "2026-11-28T11:26:19+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0-beta.1",
+            "browse_url": "https://github.com/FriendsOfFlarum/first-post-approval/tree/2.1.1"
+        },
+        {
+            "version": "2.1.0",
+            "tag": "2.1.0",
+            "upstream_commit": "0760b268736c2cc8ec4ddfdb37bef9650cd0516b",
+            "released": "2026-11-27T07:40:10+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0-beta.1",
+            "browse_url": "https://github.com/FriendsOfFlarum/first-post-approval/tree/2.1.0"
+        },
+        {
+            "version": "2.0.0",
+            "tag": "2.0.0",
+            "upstream_commit": "9ff9ba5e1b9174df731d962923d30dbad9dd8852",
+            "released": "2026-10-23T11:29:20+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/first-post-approval/tree/2.0.0"
+        },
+        {
             "version": "2.0.0-beta.1",
             "tag": "2.0.0-beta.1",
             "upstream_commit": "2755eb9c24b7c4b577ce64900ffc70842a691773",
@@ -28,8 +61,6 @@
             "browse_url": "https://github.com/FriendsOfFlarum/first-post-approval/tree/1.0.0"
         }
     ],
-    "archive_repo": "friendsofflarum-first-post-approval",
-    "archive_repo_url": "https://github.com/flarchive/friendsofflarum-first-post-approval",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

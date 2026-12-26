@@ -4,16 +4,37 @@
     "packagistUrl": "https://packagist.org/packages/flarum-lang/arabic",
     "versions": [
         {
-            "version": "1.0.0",
-            "tag": "1.0.0",
-            "upstream_commit": "85cdbd16edc52543b636ee17e267b9f5158f1674",
-            "released": "2026-09-30T07:23:44+00:00",
-            "archived": "2026-10-03",
+            "version": "2.0.2",
+            "tag": "2.0.2",
+            "upstream_commit": "044f60de37fc64d8c86b2539ed9bce09230f6275",
+            "released": "2026-12-25T18:01:46+00:00",
             "license": "MIT",
-            "flarum": "^1.3",
             "source": "upstream",
             "status": "trusted_upstream",
-            "browse_url": "https://github.com/flarum-lang/arabic/tree/1.0.0"
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/flarum-lang/arabic/tree/2.0.2"
+        },
+        {
+            "version": "1.0.1",
+            "tag": "1.0.1",
+            "upstream_commit": "257b1db04b8a61359743c4d9e6192f28ee5acf39",
+            "released": "2026-11-23T08:04:14+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^1.3",
+            "browse_url": "https://github.com/flarum-lang/arabic/tree/1.0.1"
+        },
+        {
+            "version": "2.0.1",
+            "tag": "2.0.1",
+            "upstream_commit": "77e19ac092b4cfadc010e4d238c949a6df4121dc",
+            "released": "2026-11-23T05:41:33+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/flarum-lang/arabic/tree/2.0.1"
         },
         {
             "version": "2.0.0",
@@ -28,28 +49,28 @@
             "browse_url": "https://github.com/flarum-lang/arabic/tree/2.0.0"
         },
         {
-            "version": "v0.1.0",
-            "tag": "v0.1.0",
-            "upstream_commit": "ef60652e86bb62d177c60485d9d74f963ab24794",
-            "released": "2021-07-08T04:50:11+00:00",
+            "version": "1.0.0",
+            "tag": "1.0.0",
+            "upstream_commit": "85cdbd16edc52543b636ee17e267b9f5158f1674",
+            "released": "2026-09-30T07:23:44+00:00",
             "archived": "2026-10-03",
             "license": "MIT",
-            "flarum": "^1.0",
+            "flarum": "^1.3",
             "source": "upstream",
             "status": "trusted_upstream",
-            "browse_url": "https://github.com/flarum-lang/arabic/tree/v0.1.0"
+            "browse_url": "https://github.com/flarum-lang/arabic/tree/1.0.0"
         },
         {
-            "version": "v0.1.1",
-            "tag": "v0.1.1",
-            "upstream_commit": "b384cd250fb9ee1b9ac1675ee1d69c1b28711e98",
-            "released": "2022-08-29T15:25:54+00:00",
+            "version": "v0.2.1",
+            "tag": "v0.2.1",
+            "upstream_commit": "c66af6177ee06c45a6e635b5dbba9cbc0a6a0ed4",
+            "released": "2022-10-13T01:47:29+00:00",
             "archived": "2026-10-03",
             "license": "MIT",
-            "flarum": "^1.0",
+            "flarum": "^1.3",
             "source": "upstream",
             "status": "trusted_upstream",
-            "browse_url": "https://github.com/flarum-lang/arabic/tree/v0.1.1"
+            "browse_url": "https://github.com/flarum-lang/arabic/tree/v0.2.1"
         },
         {
             "version": "v0.2.0",
@@ -64,22 +85,32 @@
             "browse_url": "https://github.com/flarum-lang/arabic/tree/v0.2.0"
         },
         {
-            "version": "v0.2.1",
-            "tag": "v0.2.1",
-            "upstream_commit": "c66af6177ee06c45a6e635b5dbba9cbc0a6a0ed4",
-            "released": "2022-10-13T01:47:29+00:00",
+            "version": "v0.1.1",
+            "tag": "v0.1.1",
+            "upstream_commit": "b384cd250fb9ee1b9ac1675ee1d69c1b28711e98",
+            "released": "2022-08-29T15:25:54+00:00",
             "archived": "2026-10-03",
             "license": "MIT",
-            "flarum": "^1.3",
+            "flarum": "^1.0",
             "source": "upstream",
             "status": "trusted_upstream",
-            "browse_url": "https://github.com/flarum-lang/arabic/tree/v0.2.1"
+            "browse_url": "https://github.com/flarum-lang/arabic/tree/v0.1.1"
+        },
+        {
+            "version": "v0.1.0",
+            "tag": "v0.1.0",
+            "upstream_commit": "ef60652e86bb62d177c60485d9d74f963ab24794",
+            "released": "2021-07-08T04:50:11+00:00",
+            "archived": "2026-10-03",
+            "license": "MIT",
+            "flarum": "^1.0",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "browse_url": "https://github.com/flarum-lang/arabic/tree/v0.1.0"
         }
     ],
     "archive_status": "trusted_upstream",
     "archive_notice": "Official Flarum localization repository maintained directly by Friends of Flarum / Flarum. Code archiving omitted; tracked from upstream.",
-    "archive_repo": "flarum-lang-arabic",
-    "archive_repo_url": "https://github.com/flarchive/flarum-lang-arabic",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

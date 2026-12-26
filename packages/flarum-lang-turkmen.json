@@ -4,16 +4,15 @@
     "packagistUrl": "https://packagist.org/packages/flarum-lang/turkmen",
     "versions": [
         {
-            "version": "1.0.0",
-            "tag": "1.0.0",
-            "upstream_commit": "37a413b61ed13b5a10a11b34e3d39cfb51aa0dc0",
-            "released": "2026-09-30T07:53:06+00:00",
-            "archived": "2026-10-03",
+            "version": "2.0.1",
+            "tag": "2.0.1",
+            "upstream_commit": "9d7fa0ba1dad3de1995987316db55b124ae2dc8c",
+            "released": "2026-12-12T20:15:43+00:00",
             "license": "MIT",
-            "flarum": "^1.7",
             "source": "upstream",
             "status": "trusted_upstream",
-            "browse_url": "https://github.com/flarum-lang/turkmen/tree/1.0.0"
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/flarum-lang/turkmen/tree/2.0.1"
         },
         {
             "version": "2.0.0",
@@ -26,12 +25,22 @@
             "source": "upstream",
             "status": "trusted_upstream",
             "browse_url": "https://github.com/flarum-lang/turkmen/tree/2.0.0"
+        },
+        {
+            "version": "1.0.0",
+            "tag": "1.0.0",
+            "upstream_commit": "37a413b61ed13b5a10a11b34e3d39cfb51aa0dc0",
+            "released": "2026-09-30T07:53:06+00:00",
+            "archived": "2026-10-03",
+            "license": "MIT",
+            "flarum": "^1.7",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "browse_url": "https://github.com/flarum-lang/turkmen/tree/1.0.0"
         }
     ],
     "archive_status": "trusted_upstream",
     "archive_notice": "Official Flarum localization repository maintained directly by Friends of Flarum / Flarum. Code archiving omitted; tracked from upstream.",
-    "archive_repo": "flarum-lang-turkmen",
-    "archive_repo_url": "https://github.com/flarchive/flarum-lang-turkmen",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

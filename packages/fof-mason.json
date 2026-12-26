@@ -6,6 +6,28 @@
     "archive_notice": "Maintained by official / recognized organizations (Flarum Foundation / Friends of Flarum). Code archiving omitted due to active upstream maintenance.",
     "versions": [
         {
+            "version": "2.0.0",
+            "tag": "2.0.0",
+            "upstream_commit": "209a3949c987d22263ec7a9bb597769b27b18187",
+            "released": "2026-10-23T10:13:08+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/mason/tree/2.0.0"
+        },
+        {
+            "version": "2.0.0-beta.1",
+            "tag": "2.0.0-beta.1",
+            "upstream_commit": "5defb402fc7d42c94641a56e5cc679c842d2eb98",
+            "released": "2026-10-15T23:27:26+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/mason/tree/2.0.0-beta.1"
+        },
+        {
             "version": "1.2.1",
             "tag": "1.2.1",
             "upstream_commit": "0c153937dd5bee4ff54abbc30e1ee929a3b10978",
@@ -171,8 +193,6 @@
             "browse_url": "https://github.com/FriendsOfFlarum/mason/tree/0.1.0"
         }
     ],
-    "archive_repo": "friendsofflarum-mason",
-    "archive_repo_url": "https://github.com/flarchive/friendsofflarum-mason",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

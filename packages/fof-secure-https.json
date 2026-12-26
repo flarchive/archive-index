@@ -6,6 +6,28 @@
     "archive_notice": "Maintained by official / recognized organizations (Flarum Foundation / Friends of Flarum). Code archiving omitted due to active upstream maintenance.",
     "versions": [
         {
+            "version": "2.0.0",
+            "tag": "2.0.0",
+            "upstream_commit": "2fddf3f615d14d1ddd9ea27e0c2c30a78b8e2a2a",
+            "released": "2026-12-15T15:09:33+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/secure-https/tree/2.0.0"
+        },
+        {
+            "version": "1.2.0",
+            "tag": "1.2.0",
+            "upstream_commit": "8698925941c15d02ec5530a255c6a6b8394f2a94",
+            "released": "2026-12-15T13:18:54+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^1.8.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/secure-https/tree/1.2.0"
+        },
+        {
             "version": "1.1.3",
             "tag": "1.1.3",
             "upstream_commit": "da2633f0be116b2c4b5bc4e4bbdba8eab53b58d0",
@@ -116,8 +138,6 @@
             "browse_url": "https://github.com/FriendsOfFlarum/secure-https/tree/v0.1.0"
         }
     ],
-    "archive_repo": "friendsofflarum-secure-https",
-    "archive_repo_url": "https://github.com/flarchive/friendsofflarum-secure-https",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

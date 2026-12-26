@@ -6,6 +6,28 @@
     "archive_notice": "Maintained by official / recognized organizations (Flarum Foundation / Friends of Flarum). Code archiving omitted due to active upstream maintenance.",
     "versions": [
         {
+            "version": "2.1.0",
+            "tag": "2.1.0",
+            "upstream_commit": "594efb82c66db3ef2777d1f392a867116bd649ee",
+            "released": "2026-12-17T22:13:04+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/online-users-widget/tree/2.1.0"
+        },
+        {
+            "version": "2.0.0",
+            "tag": "2.0.0",
+            "upstream_commit": "56bde63d5ba95efc7e05163fc17ecf12641f22da",
+            "released": "2026-10-10T14:23:05+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/online-users-widget/tree/2.0.0"
+        },
+        {
             "version": "2.0.0-beta.5",
             "tag": "2.0.0-beta.5",
             "upstream_commit": "2bf9068c970b4da932b4200776e7b0aa824f7da4",
@@ -72,8 +94,6 @@
             "browse_url": "https://github.com/FriendsOfFlarum/online-users-widget/tree/1.0.0"
         }
     ],
-    "archive_repo": "friendsofflarum-online-users-widget",
-    "archive_repo_url": "https://github.com/flarchive/friendsofflarum-online-users-widget",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

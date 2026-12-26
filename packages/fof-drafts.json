@@ -6,6 +6,72 @@
     "archive_notice": "Maintained by official / recognized organizations (Flarum Foundation / Friends of Flarum). Code archiving omitted due to active upstream maintenance.",
     "versions": [
         {
+            "version": "2.0.5",
+            "tag": "2.0.5",
+            "upstream_commit": "e238d71708ef2691d6ea07df3be7997297cc856f",
+            "released": "2026-12-21T07:36:01+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/drafts/tree/2.0.5"
+        },
+        {
+            "version": "2.0.4",
+            "tag": "2.0.4",
+            "upstream_commit": "1d156f7808cee4abbb2b1a83ec1c8d5fee2ed3b6",
+            "released": "2026-12-17T17:39:16+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0-beta.4",
+            "browse_url": "https://github.com/FriendsOfFlarum/drafts/tree/2.0.4"
+        },
+        {
+            "version": "2.0.3",
+            "tag": "2.0.3",
+            "upstream_commit": "780282674a60fef6ef3314c58917e9489dda2f6b",
+            "released": "2026-12-16T07:48:26+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0-beta.4",
+            "browse_url": "https://github.com/FriendsOfFlarum/drafts/tree/2.0.3"
+        },
+        {
+            "version": "2.0.2",
+            "tag": "2.0.2",
+            "upstream_commit": "10d768ef59d0fa86eefc1132ccd0883e048f5092",
+            "released": "2026-10-23T07:53:41+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/drafts/tree/2.0.2"
+        },
+        {
+            "version": "2.0.1",
+            "tag": "2.0.1",
+            "upstream_commit": "2e809471c78db3532897f26c3eeb5f52d2299a6c",
+            "released": "2026-10-16T22:51:50+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/drafts/tree/2.0.1"
+        },
+        {
+            "version": "2.0.0",
+            "tag": "2.0.0",
+            "upstream_commit": "c6e6266074eb11646a0bde73fef92f5444f575c6",
+            "released": "2026-10-03T08:19:03+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/drafts/tree/2.0.0"
+        },
+        {
             "version": "2.0.0-rc.1",
             "tag": "2.0.0-rc.1",
             "upstream_commit": "e8bba3f734b3806397262af88f0d790210fedbe8",
@@ -545,8 +611,6 @@
             "browse_url": "https://github.com/FriendsOfFlarum/drafts/tree/0.1.0"
         }
     ],
-    "archive_repo": "friendsofflarum-drafts",
-    "archive_repo_url": "https://github.com/flarchive/friendsofflarum-drafts",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

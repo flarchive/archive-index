@@ -6,6 +6,72 @@
     "archive_notice": "Maintained by official / recognized organizations (Flarum Foundation / Friends of Flarum). Code archiving omitted due to active upstream maintenance.",
     "versions": [
         {
+            "version": "2.0.4",
+            "tag": "2.0.4",
+            "upstream_commit": "16d1a03b1f626c8e9bfb9eea21644dc2a6358456",
+            "released": "2026-12-17T18:46:33+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/geoip/tree/2.0.4"
+        },
+        {
+            "version": "1.5.7",
+            "tag": "1.5.7",
+            "upstream_commit": "d6748b7c00f587770ded78527237a2f6d1587ea6",
+            "released": "2026-12-15T09:38:28+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^1.8.7",
+            "browse_url": "https://github.com/FriendsOfFlarum/geoip/tree/1.5.7"
+        },
+        {
+            "version": "2.0.3",
+            "tag": "2.0.3",
+            "upstream_commit": "31c7867e1986b1b8980baf80b595ea2eab04639f",
+            "released": "2026-12-09T11:13:44+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/geoip/tree/2.0.3"
+        },
+        {
+            "version": "2.0.2",
+            "tag": "2.0.2",
+            "upstream_commit": "37cf59fe5dab90d6f1be17ca03cd3899ecf5796d",
+            "released": "2026-10-23T07:24:28+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/geoip/tree/2.0.2"
+        },
+        {
+            "version": "2.0.1",
+            "tag": "2.0.1",
+            "upstream_commit": "04c55f1c66525dd5a8bead44a3c72f3c40d940b6",
+            "released": "2026-10-13T18:07:28+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/geoip/tree/2.0.1"
+        },
+        {
+            "version": "2.0.0",
+            "tag": "2.0.0",
+            "upstream_commit": "d6d75040fb8bb4740bf23d00ee02ae867d511d27",
+            "released": "2026-10-10T09:33:46+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/geoip/tree/2.0.0"
+        },
+        {
             "version": "1.5.6",
             "tag": "1.5.6",
             "upstream_commit": "f68e4b2aea768ea555104abc9f524c5cc293cecb",
@@ -600,8 +666,6 @@
             "browse_url": "https://github.com/FriendsOfFlarum/geoip/tree/0.1.0"
         }
     ],
-    "archive_repo": "friendsofflarum-geoip",
-    "archive_repo_url": "https://github.com/flarchive/friendsofflarum-geoip",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

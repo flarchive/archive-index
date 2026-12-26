@@ -64,8 +64,6 @@
             "status": "unavailable"
         }
     ],
-    "archive_repo": "tinaira-flarum-ext-albania",
-    "archive_repo_url": "https://github.com/flarchive/tinaira-flarum-ext-albania",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

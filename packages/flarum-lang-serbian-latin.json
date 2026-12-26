@@ -4,16 +4,48 @@
     "packagistUrl": "https://packagist.org/packages/flarum-lang/serbian-latin",
     "versions": [
         {
-            "version": "1.0.0",
-            "tag": "1.0.0",
-            "upstream_commit": "3b65decbd90a9e8fe15a7d76fa456e99ad278020",
-            "released": "2026-09-30T07:51:26+00:00",
-            "archived": "2026-10-03",
+            "version": "2.0.3",
+            "tag": "2.0.3",
+            "upstream_commit": "ac5c833d73f4763935b933fdc956fd90b623bbbe",
+            "released": "2026-12-12T20:14:41+00:00",
             "license": "MIT",
-            "flarum": "^1.4",
             "source": "upstream",
             "status": "trusted_upstream",
-            "browse_url": "https://github.com/flarum-lang/serbian-latin/tree/1.0.0"
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/flarum-lang/serbian-latin/tree/2.0.3"
+        },
+        {
+            "version": "1.0.1",
+            "tag": "1.0.1",
+            "upstream_commit": "9aadbe9d9f0fc2092c82d532d7394ecbed0e525c",
+            "released": "2026-11-23T08:31:14+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^1.4",
+            "browse_url": "https://github.com/flarum-lang/serbian-latin/tree/1.0.1"
+        },
+        {
+            "version": "2.0.2",
+            "tag": "2.0.2",
+            "upstream_commit": "f71a4143744d090fe8fd9a74d2f655afb8781f09",
+            "released": "2026-11-23T06:06:10+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/flarum-lang/serbian-latin/tree/2.0.2"
+        },
+        {
+            "version": "2.0.1",
+            "tag": "2.0.1",
+            "upstream_commit": "e692a121aa0c13df0190df5ec74517b36d62165c",
+            "released": "2026-10-27T09:39:24+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/flarum-lang/serbian-latin/tree/2.0.1"
         },
         {
             "version": "2.0.0",
@@ -26,12 +58,22 @@
             "source": "upstream",
             "status": "trusted_upstream",
             "browse_url": "https://github.com/flarum-lang/serbian-latin/tree/2.0.0"
+        },
+        {
+            "version": "1.0.0",
+            "tag": "1.0.0",
+            "upstream_commit": "3b65decbd90a9e8fe15a7d76fa456e99ad278020",
+            "released": "2026-09-30T07:51:26+00:00",
+            "archived": "2026-10-03",
+            "license": "MIT",
+            "flarum": "^1.4",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "browse_url": "https://github.com/flarum-lang/serbian-latin/tree/1.0.0"
         }
     ],
     "archive_status": "trusted_upstream",
     "archive_notice": "Official Flarum localization repository maintained directly by Friends of Flarum / Flarum. Code archiving omitted; tracked from upstream.",
-    "archive_repo": "flarum-lang-serbian-latin",
-    "archive_repo_url": "https://github.com/flarchive/flarum-lang-serbian-latin",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

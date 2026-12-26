@@ -4,16 +4,49 @@
     "packagistUrl": "https://packagist.org/packages/flarum-lang/azerbaijani",
     "versions": [
         {
-            "version": "1.0.1",
-            "tag": "1.0.1",
-            "upstream_commit": "df4ec8e45bb1a34254f671cec0228e5faecec2d4",
-            "released": "2021-09-09T15:10:17+00:00",
-            "archived": "2026-10-03",
+            "version": "2.0.2",
+            "tag": "2.0.2",
+            "upstream_commit": "ec3c5dcdc273c53178f91ae829294193a6b717f5",
+            "released": "2026-12-12T20:05:26+00:00",
             "license": "MIT",
-            "flarum": "^1.0",
             "source": "upstream",
             "status": "trusted_upstream",
-            "browse_url": "https://github.com/flarum-lang/azerbaijani/tree/1.0.1"
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/flarum-lang/azerbaijani/tree/2.0.2"
+        },
+        {
+            "version": "1.0.3",
+            "tag": "1.0.3",
+            "upstream_commit": "5d259feabd2c45beb5365ce54eea42d4ba0ad3ca",
+            "released": "2026-11-23T08:05:09+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^1.0",
+            "browse_url": "https://github.com/flarum-lang/azerbaijani/tree/1.0.3"
+        },
+        {
+            "version": "2.0.1",
+            "tag": "2.0.1",
+            "upstream_commit": "f69cb821e49d4b4f0d2257d0f3cc631ae699a7fa",
+            "released": "2026-11-23T05:42:29+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/flarum-lang/azerbaijani/tree/2.0.1"
+        },
+        {
+            "version": "2.0.0",
+            "tag": "2.0.0",
+            "upstream_commit": "ebe55a049317e42c5819c51c0be82a51e622e9a5",
+            "released": "2026-09-30T07:31:08+00:00",
+            "archived": "2026-10-03",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "browse_url": "https://github.com/flarum-lang/azerbaijani/tree/2.0.0"
         },
         {
             "version": "1.0.2",
@@ -28,22 +61,20 @@
             "browse_url": "https://github.com/flarum-lang/azerbaijani/tree/1.0.2"
         },
         {
-            "version": "2.0.0",
-            "tag": "2.0.0",
-            "upstream_commit": "ebe55a049317e42c5819c51c0be82a51e622e9a5",
-            "released": "2026-09-30T07:31:08+00:00",
+            "version": "1.0.1",
+            "tag": "1.0.1",
+            "upstream_commit": "df4ec8e45bb1a34254f671cec0228e5faecec2d4",
+            "released": "2021-09-09T15:10:17+00:00",
             "archived": "2026-10-03",
             "license": "MIT",
-            "flarum": "^2.0",
+            "flarum": "^1.0",
             "source": "upstream",
             "status": "trusted_upstream",
-            "browse_url": "https://github.com/flarum-lang/azerbaijani/tree/2.0.0"
+            "browse_url": "https://github.com/flarum-lang/azerbaijani/tree/1.0.1"
         }
     ],
     "archive_status": "trusted_upstream",
     "archive_notice": "Official Flarum localization repository maintained directly by Friends of Flarum / Flarum. Code archiving omitted; tracked from upstream.",
-    "archive_repo": "flarum-lang-azerbaijani",
-    "archive_repo_url": "https://github.com/flarchive/flarum-lang-azerbaijani",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

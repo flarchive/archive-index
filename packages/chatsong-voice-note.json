@@ -1,7 +1,6 @@
 {
     "package": "chatsong/voice-note",
     "upstream": "https://github.com/chatsong/voice-note",
-    "packagistUrl": "https://packagist.org/packages/chatsong/voice-note",
     "versions": [
         {
             "version": "1.0.0",
@@ -104,5 +103,7 @@
     "archive_repo_url": "https://github.com/flarchive/chatsong-voice-note",
     "is_fork": false,
     "fork_parent": null,
-    "abandoned": null
+    "abandoned": null,
+    "deleted_on_packagist": true,
+    "upstream_deleted": true
 }

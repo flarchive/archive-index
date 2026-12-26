@@ -6,6 +6,28 @@
     "archive_notice": "Maintained by official / recognized organizations (Flarum Foundation / Friends of Flarum). Code archiving omitted due to active upstream maintenance.",
     "versions": [
         {
+            "version": "2.0.0",
+            "tag": "2.0.0",
+            "upstream_commit": "704502549c69be38b28d4de2b3cd634774e4b288",
+            "released": "2026-12-21T07:34:35+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/sentry/tree/2.0.0"
+        },
+        {
+            "version": "2.0.0-beta.4",
+            "tag": "2.0.0-beta.4",
+            "upstream_commit": "5e50b2ab7c43f728259f960c7a6a62fa938c039e",
+            "released": "2026-10-07T17:04:01+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/sentry/tree/2.0.0-beta.4"
+        },
+        {
             "version": "2.0.0-beta.3",
             "tag": "2.0.0-beta.3",
             "upstream_commit": "53b8f77b364d553d5ca6d0602b98398342a4f90e",
@@ -435,8 +457,6 @@
             "browse_url": "https://github.com/FriendsOfFlarum/sentry/tree/0.1.0"
         }
     ],
-    "archive_repo": "friendsofflarum-sentry",
-    "archive_repo_url": "https://github.com/flarchive/friendsofflarum-sentry",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

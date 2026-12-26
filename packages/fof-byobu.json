@@ -6,6 +6,83 @@
     "archive_notice": "Maintained by official / recognized organizations (Flarum Foundation / Friends of Flarum). Code archiving omitted due to active upstream maintenance.",
     "versions": [
         {
+            "version": "2.1.2",
+            "tag": "2.1.2",
+            "upstream_commit": "36511b78620e1e2ddea10db98beed9f5593e6e9a",
+            "released": "2026-12-21T09:23:11+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/byobu/tree/2.1.2"
+        },
+        {
+            "version": "2.1.1",
+            "tag": "2.1.1",
+            "upstream_commit": "52a4481a71eb623616cd5217c0338059c62171b6",
+            "released": "2026-12-16T09:08:35+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0-beta.4",
+            "browse_url": "https://github.com/FriendsOfFlarum/byobu/tree/2.1.1"
+        },
+        {
+            "version": "2.1.0",
+            "tag": "2.1.0",
+            "upstream_commit": "3c2936bf8ea112e79c3556084f2b07627d485c8f",
+            "released": "2026-11-27T07:44:34+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0-beta.1",
+            "browse_url": "https://github.com/FriendsOfFlarum/byobu/tree/2.1.0"
+        },
+        {
+            "version": "2.0.3",
+            "tag": "2.0.3",
+            "upstream_commit": "388aed0b9d2559e4c47add2480ee61f750b3ae7b",
+            "released": "2026-11-23T12:11:16+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/byobu/tree/2.0.3"
+        },
+        {
+            "version": "2.0.2",
+            "tag": "2.0.2",
+            "upstream_commit": "d8ce7625682caefcee5e4c2e9b14547e0c9e091d",
+            "released": "2026-11-20T15:17:54+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/byobu/tree/2.0.2"
+        },
+        {
+            "version": "2.0.1",
+            "tag": "2.0.1",
+            "upstream_commit": "abda72389c478060aadc32a4540fcc2db262c299",
+            "released": "2026-10-23T07:45:01+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/byobu/tree/2.0.1"
+        },
+        {
+            "version": "2.0.0",
+            "tag": "2.0.0",
+            "upstream_commit": "387a8bfe3014b1bd5070fff6d6c8008758feacf7",
+            "released": "2026-10-17T20:35:28+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/byobu/tree/2.0.0"
+        },
+        {
             "version": "2.0.0-rc.1",
             "tag": "2.0.0-rc.1",
             "upstream_commit": "384fe36b3d155a658b75c3775136542186314ea1",
@@ -1216,8 +1293,6 @@
             "browse_url": "https://github.com/FriendsOfFlarum/byobu/tree/0.1.0-beta.1"
         }
     ],
-    "archive_repo": "friendsofflarum-byobu",
-    "archive_repo_url": "https://github.com/flarchive/friendsofflarum-byobu",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

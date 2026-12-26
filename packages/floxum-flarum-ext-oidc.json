@@ -2,9 +2,42 @@
     "package": "floxum/flarum-ext-oidc",
     "upstream": "https://1x.ax/floxum/library/flarum/extensions/oidc",
     "packagistUrl": "https://packagist.org/packages/floxum/flarum-ext-oidc",
-    "archive_status": "license_restricted",
-    "archive_notice": "Code archiving omitted due to copyright or license restrictions (MIT). Metadata and release history indexed via Packagist.",
+    "archive_status": "host_unsupported",
+    "archive_notice": "Upstream repository is hosted outside GitHub. Release history and compatibility remain indexed via Packagist; source code archiving currently supports GitHub repositories only.",
     "versions": [
+        {
+            "version": "2.1",
+            "tag": "2.1",
+            "upstream_commit": "5da4cd96949707aeb1bd83818dba20a6c23c6266",
+            "released": "2026-11-05T18:17:14+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://1x.ax/floxum/library/flarum/extensions/oidc"
+        },
+        {
+            "version": "2.0",
+            "tag": "2.0",
+            "upstream_commit": "0b1ddfad65dd3f326bb62612d3b6a9ee8081ee35",
+            "released": "2026-10-26T05:41:03+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://1x.ax/floxum/library/flarum/extensions/oidc"
+        },
+        {
+            "version": "1.21",
+            "tag": "1.21",
+            "upstream_commit": "8051ce218ced8f0760019e5a453c465e6752bbc8",
+            "released": "2026-10-26T05:23:03+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "1.8.*",
+            "browse_url": "https://1x.ax/floxum/library/flarum/extensions/oidc"
+        },
         {
             "version": "1.20",
             "tag": "1.20",
@@ -226,8 +259,6 @@
             "browse_url": "https://packagist.org/packages/floxum/flarum-ext-oidc"
         }
     ],
-    "archive_repo": "floxum-flarum-ext-oidc",
-    "archive_repo_url": "https://github.com/flarchive/floxum-flarum-ext-oidc",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

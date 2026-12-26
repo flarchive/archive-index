@@ -6,6 +6,50 @@
     "archive_notice": "Maintained by official / recognized organizations (Flarum Foundation / Friends of Flarum). Code archiving omitted due to active upstream maintenance.",
     "versions": [
         {
+            "version": "3.1.1",
+            "tag": "3.1.1",
+            "upstream_commit": "87bed5a66f414456ca5f73af4f6b9ece1ea3e6c7",
+            "released": "2026-12-21T07:34:51+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/masquerade/tree/3.1.1"
+        },
+        {
+            "version": "3.1.0",
+            "tag": "3.1.0",
+            "upstream_commit": "443c12383a1ca9d7e2c600029f8372e2d32e9f23",
+            "released": "2026-11-27T07:54:42+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0-beta.1",
+            "browse_url": "https://github.com/FriendsOfFlarum/masquerade/tree/3.1.0"
+        },
+        {
+            "version": "3.0.1",
+            "tag": "3.0.1",
+            "upstream_commit": "134a71c422061b215e9d7877548c9c293cb9258b",
+            "released": "2026-10-21T18:27:23+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/masquerade/tree/3.0.1"
+        },
+        {
+            "version": "3.0.0",
+            "tag": "3.0.0",
+            "upstream_commit": "e37d05d3e8c3713f2f034739a814d720540f8646",
+            "released": "2026-10-16T22:57:54+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/masquerade/tree/3.0.0"
+        },
+        {
             "version": "3.0.0-rc.2",
             "tag": "3.0.0-rc.2",
             "upstream_commit": "c50f5acb06a604399af786cbaffdf9a4f959990b",
@@ -490,8 +534,6 @@
             "browse_url": "https://github.com/FriendsOfFlarum/masquerade/tree/0.1.0-beta.1"
         }
     ],
-    "archive_repo": "friendsofflarum-masquerade",
-    "archive_repo_url": "https://github.com/flarchive/friendsofflarum-masquerade",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

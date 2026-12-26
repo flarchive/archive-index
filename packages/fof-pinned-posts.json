@@ -1,0 +1,56 @@
+{
+    "package": "fof/pinned-posts",
+    "upstream": "https://github.com/FriendsOfFlarum/pinned-posts",
+    "versions": [
+        {
+            "version": "1.0.3",
+            "tag": "1.0.3",
+            "upstream_commit": "a4461de632510f062fe79713521a03cea68edc58",
+            "released": "2026-12-18T14:52:06+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0-beta.5",
+            "browse_url": "https://github.com/FriendsOfFlarum/pinned-posts/tree/1.0.3"
+        },
+        {
+            "version": "1.0.2",
+            "tag": "1.0.2",
+            "upstream_commit": "64fa8902fd2ce8ef7956d547a151fd9242e2943d",
+            "released": "2026-12-17T21:21:18+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0-beta.5",
+            "browse_url": "https://github.com/FriendsOfFlarum/pinned-posts/tree/1.0.2"
+        },
+        {
+            "version": "1.0.1",
+            "tag": "1.0.1",
+            "upstream_commit": "17f2662884dba7abc8c45b89f6c257dfa013c3e8",
+            "released": "2026-12-17T20:36:07+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0-beta.5",
+            "browse_url": "https://github.com/FriendsOfFlarum/pinned-posts/tree/1.0.1"
+        },
+        {
+            "version": "1.0.0",
+            "tag": "1.0.0",
+            "upstream_commit": "0e530a0338f5b772e0057463f0cf8dce6d182829",
+            "released": "2026-12-17T20:27:53+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0-beta.5",
+            "browse_url": "https://github.com/FriendsOfFlarum/pinned-posts/tree/1.0.0"
+        }
+    ],
+    "archive_status": "trusted_upstream",
+    "archive_notice": "Maintained by official / recognized organizations (Flarum Foundation / Friends of Flarum). Code archiving omitted due to active upstream maintenance.",
+    "packagistUrl": "https://packagist.org/packages/fof/pinned-posts",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null
+}

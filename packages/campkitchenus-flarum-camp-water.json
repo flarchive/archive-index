@@ -1,0 +1,23 @@
+{
+    "package": "campkitchenus/flarum-camp-water",
+    "upstream": "https://gitlab.com/campkitchenus1/flarum-camp-water",
+    "versions": [
+        {
+            "version": "v1.0.0",
+            "tag": "v1.0.0",
+            "upstream_commit": "4e9676c2a5887732d47dfe7311132a58bd793a5b",
+            "released": "2026-11-16T02:48:21+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^1.8.0 || ^2.0.0",
+            "browse_url": "https://gitlab.com/campkitchenus1/flarum-camp-water"
+        }
+    ],
+    "archive_status": "host_unsupported",
+    "archive_notice": "Upstream repository is hosted outside GitHub. Release history and compatibility remain indexed via Packagist; source code archiving currently supports GitHub repositories only.",
+    "packagistUrl": "https://packagist.org/packages/campkitchenus/flarum-camp-water",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null
+}

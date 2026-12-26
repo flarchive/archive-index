@@ -6,6 +6,94 @@
     "archive_notice": "Maintained by official / recognized organizations (Flarum Foundation / Friends of Flarum). Code archiving omitted due to active upstream maintenance.",
     "versions": [
         {
+            "version": "2.1.4",
+            "tag": "2.1.4",
+            "upstream_commit": "daa4d24f38eeb1947b665d4387f26b3312c934f5",
+            "released": "2026-12-25T05:34:31+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/best-answer/tree/2.1.4"
+        },
+        {
+            "version": "2.1.3",
+            "tag": "2.1.3",
+            "upstream_commit": "2db9e48858f6e985a26c150740d2db76f38d3d54",
+            "released": "2026-12-24T23:30:17+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/best-answer/tree/2.1.3"
+        },
+        {
+            "version": "2.1.2",
+            "tag": "2.1.2",
+            "upstream_commit": "475af9074c5c862b585451e6dcb5aba67acf8d51",
+            "released": "2026-12-20T21:29:36+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0-beta.1",
+            "browse_url": "https://github.com/FriendsOfFlarum/best-answer/tree/2.1.2"
+        },
+        {
+            "version": "2.1.1",
+            "tag": "2.1.1",
+            "upstream_commit": "bce0e0aaca147352cafff6c93f47778a2dc76658",
+            "released": "2026-12-17T12:40:34+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0-beta.1",
+            "browse_url": "https://github.com/FriendsOfFlarum/best-answer/tree/2.1.1"
+        },
+        {
+            "version": "2.1.0",
+            "tag": "2.1.0",
+            "upstream_commit": "5e7f81693163b78322d3db61af10e0802b92d996",
+            "released": "2026-11-27T07:52:28+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0-beta.1",
+            "browse_url": "https://github.com/FriendsOfFlarum/best-answer/tree/2.1.0"
+        },
+        {
+            "version": "2.0.1",
+            "tag": "2.0.1",
+            "upstream_commit": "a6e20e0fe2b746a53fd392589ee22d7fa5b02f81",
+            "released": "2026-11-20T15:20:56+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/best-answer/tree/2.0.1"
+        },
+        {
+            "version": "1.7.4",
+            "tag": "1.7.4",
+            "upstream_commit": "318b155c13dea27c7f918f0a14aa6c835bf2a246",
+            "released": "2026-11-02T16:14:01+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^1.8.3",
+            "browse_url": "https://github.com/FriendsOfFlarum/best-answer/tree/1.7.4"
+        },
+        {
+            "version": "2.0.0",
+            "tag": "2.0.0",
+            "upstream_commit": "3c3e710a71d3b8119b3eb9f14fb4ba48d38fb491",
+            "released": "2026-10-13T17:30:32+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/best-answer/tree/2.0.0"
+        },
+        {
             "version": "2.0.0-beta.8",
             "tag": "2.0.0-beta.8",
             "upstream_commit": "f6051e048231b45764509d56923d0ee252fbfc99",
@@ -897,8 +985,6 @@
             "browse_url": "https://github.com/FriendsOfFlarum/best-answer/tree/0.1.0"
         }
     ],
-    "archive_repo": "friendsofflarum-best-answer",
-    "archive_repo_url": "https://github.com/flarchive/friendsofflarum-best-answer",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

@@ -4,16 +4,26 @@
     "packagistUrl": "https://packagist.org/packages/flarum-lang/galician",
     "versions": [
         {
-            "version": "1.0.0",
-            "tag": "1.0.0",
-            "upstream_commit": "d026a81efdfe21eea8db6a86d74927e73270e098",
-            "released": "2026-09-30T07:36:21+00:00",
-            "archived": "2026-10-03",
+            "version": "1.0.1",
+            "tag": "1.0.1",
+            "upstream_commit": "ac2352fafa2420a6737ece5fa1aca4b6a72952c0",
+            "released": "2026-11-23T08:14:34+00:00",
             "license": "MIT",
-            "flarum": "^1.5",
             "source": "upstream",
             "status": "trusted_upstream",
-            "browse_url": "https://github.com/flarum-lang/galician/tree/1.0.0"
+            "flarum": "^1.5",
+            "browse_url": "https://github.com/flarum-lang/galician/tree/1.0.1"
+        },
+        {
+            "version": "2.0.1",
+            "tag": "2.0.1",
+            "upstream_commit": "66f4b9f339625ee7e385ce927359900a4938e943",
+            "released": "2026-11-23T05:50:21+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/flarum-lang/galician/tree/2.0.1"
         },
         {
             "version": "2.0.0",
@@ -26,12 +36,22 @@
             "source": "upstream",
             "status": "trusted_upstream",
             "browse_url": "https://github.com/flarum-lang/galician/tree/2.0.0"
+        },
+        {
+            "version": "1.0.0",
+            "tag": "1.0.0",
+            "upstream_commit": "d026a81efdfe21eea8db6a86d74927e73270e098",
+            "released": "2026-09-30T07:36:21+00:00",
+            "archived": "2026-10-03",
+            "license": "MIT",
+            "flarum": "^1.5",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "browse_url": "https://github.com/flarum-lang/galician/tree/1.0.0"
         }
     ],
     "archive_status": "trusted_upstream",
     "archive_notice": "Official Flarum localization repository maintained directly by Friends of Flarum / Flarum. Code archiving omitted; tracked from upstream.",
-    "archive_repo": "flarum-lang-galician",
-    "archive_repo_url": "https://github.com/flarchive/flarum-lang-galician",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

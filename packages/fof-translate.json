@@ -1,0 +1,67 @@
+{
+    "package": "fof/translate",
+    "upstream": "https://github.com/FriendsOfFlarum/translate",
+    "versions": [
+        {
+            "version": "2.1.2",
+            "tag": "2.1.2",
+            "upstream_commit": "6075eadde66758ffa08dd82a0254180a6dc1c504",
+            "released": "2026-12-22T17:34:02+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0-beta.3",
+            "browse_url": "https://github.com/FriendsOfFlarum/translate/tree/2.1.2"
+        },
+        {
+            "version": "2.1.1",
+            "tag": "2.1.1",
+            "upstream_commit": "cfcaffb75ab971b49d7939c4b1db0566abd6871c",
+            "released": "2026-12-18T07:21:37+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0-beta.3",
+            "browse_url": "https://github.com/FriendsOfFlarum/translate/tree/2.1.1"
+        },
+        {
+            "version": "2.1.0",
+            "tag": "2.1.0",
+            "upstream_commit": "577afa468b21f25d1f41cb04afce27ea94f5a88f",
+            "released": "2026-12-07T14:40:33+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0-beta.3",
+            "browse_url": "https://github.com/FriendsOfFlarum/translate/tree/2.1.0"
+        },
+        {
+            "version": "2.0.1",
+            "tag": "2.0.1",
+            "upstream_commit": "6eac8b26573c7b5d84b1a5bd1f0a5371d358c3b3",
+            "released": "2026-11-20T15:38:06+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/translate/tree/2.0.1"
+        },
+        {
+            "version": "2.0.0",
+            "tag": "2.0.0",
+            "upstream_commit": "39af4fcbb54e0a754122ec8078278d6d9930911f",
+            "released": "2026-10-27T21:48:30+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/translate/tree/2.0.0"
+        }
+    ],
+    "archive_status": "trusted_upstream",
+    "archive_notice": "Maintained by official / recognized organizations (Flarum Foundation / Friends of Flarum). Code archiving omitted due to active upstream maintenance.",
+    "packagistUrl": "https://packagist.org/packages/fof/translate",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null
+}

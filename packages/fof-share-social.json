@@ -6,6 +6,39 @@
     "archive_notice": "Maintained by official / recognized organizations (Flarum Foundation / Friends of Flarum). Code archiving omitted due to active upstream maintenance.",
     "versions": [
         {
+            "version": "2.0.2",
+            "tag": "2.0.2",
+            "upstream_commit": "7603334d16ad8b9c35ad066cbda9a027ec2e409c",
+            "released": "2026-12-17T21:49:55+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/share-social/tree/2.0.2"
+        },
+        {
+            "version": "2.0.1",
+            "tag": "2.0.1",
+            "upstream_commit": "86cbab560c5578dc067a08ff53280a681b28c949",
+            "released": "2026-10-23T10:21:35+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/share-social/tree/2.0.1"
+        },
+        {
+            "version": "2.0.0",
+            "tag": "2.0.0",
+            "upstream_commit": "0b1e605bdea98b0c489743598fbee54ae41564fe",
+            "released": "2026-10-07T21:59:09+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/share-social/tree/2.0.0"
+        },
+        {
             "version": "2.0.0-beta.1",
             "tag": "2.0.0-beta.1",
             "upstream_commit": "a37f1e8f80e5570b57873f73bbccc5bb99690be1",
@@ -116,8 +149,6 @@
             "browse_url": "https://github.com/FriendsOfFlarum/share-social/tree/1.0.0"
         }
     ],
-    "archive_repo": "friendsofflarum-share-social",
-    "archive_repo_url": "https://github.com/flarchive/friendsofflarum-share-social",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

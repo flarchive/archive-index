@@ -2,8 +2,8 @@
     "package": "quademu/flarum-tinker",
     "upstream": "https://git.quademu.com/external/flarum-tinker",
     "packagistUrl": "https://packagist.org/packages/quademu/flarum-tinker",
-    "archive_status": "license_restricted",
-    "archive_notice": "Code archiving omitted due to copyright or license restrictions (MIT). Metadata and release history indexed via Packagist.",
+    "archive_status": "host_unsupported",
+    "archive_notice": "Upstream repository is hosted outside GitHub. Release history and compatibility remain indexed via Packagist; source code archiving currently supports GitHub repositories only.",
     "versions": [
         {
             "version": "v1.1.1",
@@ -39,8 +39,6 @@
             "browse_url": "https://packagist.org/packages/quademu/flarum-tinker"
         }
     ],
-    "archive_repo": "quademu-flarum-tinker",
-    "archive_repo_url": "https://github.com/flarchive/quademu-flarum-tinker",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

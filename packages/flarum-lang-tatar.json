@@ -4,6 +4,28 @@
     "packagistUrl": "https://packagist.org/packages/flarum-lang/tatar",
     "versions": [
         {
+            "version": "1.0.1",
+            "tag": "1.0.1",
+            "upstream_commit": "5634eaad137e1c1013516a48f8618ec81e2306cb",
+            "released": "2026-11-23T08:33:35+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^1.7",
+            "browse_url": "https://github.com/flarum-lang/tatar/tree/1.0.1"
+        },
+        {
+            "version": "2.0.1",
+            "tag": "2.0.1",
+            "upstream_commit": "a88152d876d8151204a981774caf68245a0d37f0",
+            "released": "2026-11-23T06:08:30+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/flarum-lang/tatar/tree/2.0.1"
+        },
+        {
             "version": "1.0.0",
             "tag": "1.0.0",
             "upstream_commit": "cedf6d10491563df2096f7602bc518c12761f0bf",
@@ -30,8 +52,6 @@
     ],
     "archive_status": "trusted_upstream",
     "archive_notice": "Official Flarum localization repository maintained directly by Friends of Flarum / Flarum. Code archiving omitted; tracked from upstream.",
-    "archive_repo": "flarum-lang-tatar",
-    "archive_repo_url": "https://github.com/flarchive/flarum-lang-tatar",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

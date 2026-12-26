@@ -6,6 +6,94 @@
     "archive_notice": "Maintained by official / recognized organizations (Flarum Foundation / Friends of Flarum). Code archiving omitted due to active upstream maintenance.",
     "versions": [
         {
+            "version": "2.1.3",
+            "tag": "2.1.3",
+            "upstream_commit": "c63f88d26e1d66282c7dc2560b01046106df5154",
+            "released": "2026-12-24T19:46:50+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/pwa/tree/2.1.3"
+        },
+        {
+            "version": "2.1.2",
+            "tag": "2.1.2",
+            "upstream_commit": "e8b1edf847ecbbe24f2471b467546c617215f99d",
+            "released": "2026-12-23T18:39:14+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/pwa/tree/2.1.2"
+        },
+        {
+            "version": "2.1.1",
+            "tag": "2.1.1",
+            "upstream_commit": "303675f190dba0c882d641b28088422cbdf40365",
+            "released": "2026-12-21T07:36:38+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/pwa/tree/2.1.1"
+        },
+        {
+            "version": "2.1.0",
+            "tag": "2.1.0",
+            "upstream_commit": "d31f5c45a202cb2a2e68cd20e804d44f1a1bfb16",
+            "released": "2026-12-21T00:41:03+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/pwa/tree/2.1.0"
+        },
+        {
+            "version": "2.1.0-beta.2",
+            "tag": "2.1.0-beta.2",
+            "upstream_commit": "9eea50d83d591b86f9b35b15f67300f36b5720c6",
+            "released": "2026-12-04T15:51:57+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0-beta.1",
+            "browse_url": "https://github.com/FriendsOfFlarum/pwa/tree/2.1.0-beta.2"
+        },
+        {
+            "version": "2.1.0-beta.1",
+            "tag": "2.1.0-beta.1",
+            "upstream_commit": "27ba0dadb5d7eade0362bac7cc09eaedb1180fbf",
+            "released": "2026-11-27T07:12:00+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0-beta.1",
+            "browse_url": "https://github.com/FriendsOfFlarum/pwa/tree/2.1.0-beta.1"
+        },
+        {
+            "version": "2.0.1",
+            "tag": "2.0.1",
+            "upstream_commit": "4109adc670b1dc2da95d89342699f4d8e722ee88",
+            "released": "2026-10-28T23:38:20+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/pwa/tree/2.0.1"
+        },
+        {
+            "version": "2.0.0",
+            "tag": "2.0.0",
+            "upstream_commit": "711c50b1175ae32e3d97a6ae61fe664200279b26",
+            "released": "2026-10-11T12:35:01+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/pwa/tree/2.0.0"
+        },
+        {
             "version": "1.2.1",
             "tag": "1.2.1",
             "upstream_commit": "4794a68c89746900a4e996ca046d6acfe6fdb040",
@@ -127,8 +215,6 @@
             "browse_url": "https://github.com/FriendsOfFlarum/pwa/tree/1.0.0"
         }
     ],
-    "archive_repo": "friendsofflarum-pwa",
-    "archive_repo_url": "https://github.com/flarchive/friendsofflarum-pwa",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

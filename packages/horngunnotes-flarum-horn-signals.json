@@ -1,0 +1,34 @@
+{
+    "package": "horngunnotes/flarum-horn-signals",
+    "upstream": "https://gitlab.com/horngun-glossary/flarum-horn-signals",
+    "versions": [
+        {
+            "version": "v1.0.1",
+            "tag": "v1.0.1",
+            "upstream_commit": "f493fe6b90a6cc38764572aa048c6ffa39e224c6",
+            "released": "2026-11-14T17:35:28+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^1.8.0 || ^2.0.0",
+            "browse_url": "https://gitlab.com/horngun-glossary/flarum-horn-signals"
+        },
+        {
+            "version": "v1.0.0",
+            "tag": "v1.0.0",
+            "upstream_commit": "8e74788ccc19bf18e259211f73d693cf31e718e2",
+            "released": "2026-11-14T16:32:24+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^1.8.0 || ^2.0.0",
+            "browse_url": "https://gitlab.com/horngun-glossary/flarum-horn-signals"
+        }
+    ],
+    "archive_status": "host_unsupported",
+    "archive_notice": "Upstream repository is hosted outside GitHub. Release history and compatibility remain indexed via Packagist; source code archiving currently supports GitHub repositories only.",
+    "packagistUrl": "https://packagist.org/packages/horngunnotes/flarum-horn-signals",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null
+}

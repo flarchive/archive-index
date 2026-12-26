@@ -100,8 +100,6 @@
             "status": "unavailable"
         }
     ],
-    "archive_repo": "zerosonesfun-link-decisions",
-    "archive_repo_url": "https://github.com/flarchive/zerosonesfun-link-decisions",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": "1"

@@ -6,6 +6,28 @@
     "archive_notice": "Maintained by official / recognized organizations (Flarum Foundation / Friends of Flarum). Code archiving omitted due to active upstream maintenance.",
     "versions": [
         {
+            "version": "3.0.1",
+            "tag": "3.0.1",
+            "upstream_commit": "2600a67c469f943213e21fd3cad400677b5ed807",
+            "released": "2026-10-23T07:53:18+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/doorman/tree/3.0.1"
+        },
+        {
+            "version": "3.0.0",
+            "tag": "3.0.0",
+            "upstream_commit": "0c508ea61c55140bf96c9fb6cb57a17ea75bda0c",
+            "released": "2026-10-10T19:09:27+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/doorman/tree/3.0.0"
+        },
+        {
             "version": "3.0.0-beta.1",
             "tag": "3.0.0-beta.1",
             "upstream_commit": "f9b4ee8eb56cbc9501d05cdf0504c3800e7bca01",
@@ -292,8 +314,6 @@
             "browse_url": "https://github.com/FriendsOfFlarum/doorman/tree/0.1.0-beta.1"
         }
     ],
-    "archive_repo": "friendsofflarum-doorman",
-    "archive_repo_url": "https://github.com/flarchive/friendsofflarum-doorman",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

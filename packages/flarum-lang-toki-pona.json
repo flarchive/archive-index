@@ -4,16 +4,26 @@
     "packagistUrl": "https://packagist.org/packages/flarum-lang/toki-pona",
     "versions": [
         {
-            "version": "1.0.0",
-            "tag": "1.0.0",
-            "upstream_commit": "cf9b53c9fa66dafb73d5407530586121ce4769da",
-            "released": "2026-09-30T07:54:12+00:00",
-            "archived": "2026-10-03",
+            "version": "1.0.1",
+            "tag": "1.0.1",
+            "upstream_commit": "11663299a5d2428e7f28bbcc88ff14a866b99a85",
+            "released": "2026-11-23T08:32:39+00:00",
             "license": "MIT",
-            "flarum": "^1.7",
             "source": "upstream",
             "status": "trusted_upstream",
-            "browse_url": "https://github.com/flarum-lang/toki-pona/tree/1.0.0"
+            "flarum": "^1.7",
+            "browse_url": "https://github.com/flarum-lang/toki-pona/tree/1.0.1"
+        },
+        {
+            "version": "2.0.1",
+            "tag": "2.0.1",
+            "upstream_commit": "1d58cd97203053e9ec02ba57477d7319dda7c236",
+            "released": "2026-11-23T06:08:02+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/flarum-lang/toki-pona/tree/2.0.1"
         },
         {
             "version": "2.0.0",
@@ -26,12 +36,22 @@
             "source": "upstream",
             "status": "trusted_upstream",
             "browse_url": "https://github.com/flarum-lang/toki-pona/tree/2.0.0"
+        },
+        {
+            "version": "1.0.0",
+            "tag": "1.0.0",
+            "upstream_commit": "cf9b53c9fa66dafb73d5407530586121ce4769da",
+            "released": "2026-09-30T07:54:12+00:00",
+            "archived": "2026-10-03",
+            "license": "MIT",
+            "flarum": "^1.7",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "browse_url": "https://github.com/flarum-lang/toki-pona/tree/1.0.0"
         }
     ],
     "archive_status": "trusted_upstream",
     "archive_notice": "Official Flarum localization repository maintained directly by Friends of Flarum / Flarum. Code archiving omitted; tracked from upstream.",
-    "archive_repo": "flarum-lang-toki-pona",
-    "archive_repo_url": "https://github.com/flarchive/flarum-lang-toki-pona",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

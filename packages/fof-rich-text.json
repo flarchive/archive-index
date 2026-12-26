@@ -6,6 +6,61 @@
     "archive_notice": "Maintained by official / recognized organizations (Flarum Foundation / Friends of Flarum). Code archiving omitted due to active upstream maintenance.",
     "versions": [
         {
+            "version": "2.2.0",
+            "tag": "2.2.0",
+            "upstream_commit": "c04bc8142069f60914efa7e443c09d3274df647c",
+            "released": "2026-12-09T08:17:32+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0-beta.4",
+            "browse_url": "https://github.com/FriendsOfFlarum/rich-text/tree/2.2.0"
+        },
+        {
+            "version": "2.1.1",
+            "tag": "2.1.1",
+            "upstream_commit": "9e4a63dfebc8dd08996291502f08906bdf2d04da",
+            "released": "2026-10-30T13:01:18+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/rich-text/tree/2.1.1"
+        },
+        {
+            "version": "2.1.0",
+            "tag": "2.1.0",
+            "upstream_commit": "363a4739a64bb320927086a0ef0866d42b1a87b9",
+            "released": "2026-10-25T16:30:21+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/rich-text/tree/2.1.0"
+        },
+        {
+            "version": "1.0.1",
+            "tag": "1.0.1",
+            "upstream_commit": "99a9cc58eaffe28eae224771f06abc5de20ccf06",
+            "released": "2026-10-25T16:24:01+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^1.8.3",
+            "browse_url": "https://github.com/FriendsOfFlarum/rich-text/tree/1.0.1"
+        },
+        {
+            "version": "2.0.0",
+            "tag": "2.0.0",
+            "upstream_commit": "6d0fcb805548538e151d1cc2d78b0b3d430ab5cd",
+            "released": "2026-10-23T08:18:22+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/rich-text/tree/2.0.0"
+        },
+        {
             "version": "2.0.0-beta.6",
             "tag": "2.0.0-beta.6",
             "upstream_commit": "1388fa8c7d892c775ab048cb50efadd1328847f8",
@@ -83,8 +138,6 @@
             "browse_url": "https://github.com/FriendsOfFlarum/rich-text/tree/1.0.0"
         }
     ],
-    "archive_repo": "friendsofflarum-rich-text",
-    "archive_repo_url": "https://github.com/flarchive/friendsofflarum-rich-text",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

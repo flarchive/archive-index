@@ -1,0 +1,34 @@
+{
+    "package": "kbexit/auto-lock",
+    "upstream": "https://linkrobins.com/Karl/flarum-auto-lock",
+    "versions": [
+        {
+            "version": "v2.0.0",
+            "tag": "v2.0.0",
+            "upstream_commit": "f2ff3f671e73268575ebb305bd8ccd4317b444e6",
+            "released": "2026-12-19T05:38:31+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-auto-lock"
+        },
+        {
+            "version": "v1.0.0",
+            "tag": "v1.0.0",
+            "upstream_commit": "119e5d60faa4043e4be653a92e34f5d02975fb65",
+            "released": "2026-08-12T23:35:39+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-auto-lock"
+        }
+    ],
+    "archive_status": "host_unsupported",
+    "archive_notice": "Upstream repository is hosted outside GitHub. Release history and compatibility remain indexed via Packagist; source code archiving currently supports GitHub repositories only.",
+    "packagistUrl": "https://packagist.org/packages/kbexit/auto-lock",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null
+}

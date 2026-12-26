@@ -16,8 +16,6 @@
             "status": "unavailable"
         }
     ],
-    "archive_repo": "pplulee-flarum-userip",
-    "archive_repo_url": "https://github.com/flarchive/pplulee-flarum-userip",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

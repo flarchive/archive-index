@@ -1,0 +1,23 @@
+{
+    "package": "leopardphonecases/flarum-case-fit-badge",
+    "upstream": "https://codeberg.org/leopardphonecases/flarum-case-fit-badge",
+    "versions": [
+        {
+            "version": "v1.0.0",
+            "tag": "v1.0.0",
+            "upstream_commit": "aec8e89563bfc0ea0f0b305d5cf624ff8e860eda",
+            "released": "2026-12-26T00:26:45+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^1.2.0",
+            "browse_url": "https://codeberg.org/leopardphonecases/flarum-case-fit-badge"
+        }
+    ],
+    "archive_status": "host_unsupported",
+    "archive_notice": "Upstream repository is hosted outside GitHub. Release history and compatibility remain indexed via Packagist; source code archiving currently supports GitHub repositories only.",
+    "packagistUrl": "https://packagist.org/packages/leopardphonecases/flarum-case-fit-badge",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null
+}

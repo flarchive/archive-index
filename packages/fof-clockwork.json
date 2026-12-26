@@ -6,6 +6,17 @@
     "archive_notice": "Maintained by official / recognized organizations (Flarum Foundation / Friends of Flarum). Code archiving omitted due to active upstream maintenance.",
     "versions": [
         {
+            "version": "2.0.0",
+            "tag": "2.0.0",
+            "upstream_commit": "5f0eea23facdf53d3570dd606ea095c76f1220c8",
+            "released": "2026-10-10T18:01:10+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/clockwork/tree/2.0.0"
+        },
+        {
             "version": "2.0.0-beta.3",
             "tag": "2.0.0-beta.3",
             "upstream_commit": "391e0b4cbdd58c400a932b0b41808cfd834346ec",
@@ -160,8 +171,6 @@
             "browse_url": "https://github.com/FriendsOfFlarum/clockwork/tree/0.1"
         }
     ],
-    "archive_repo": "friendsofflarum-clockwork",
-    "archive_repo_url": "https://github.com/flarchive/friendsofflarum-clockwork",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

@@ -52,8 +52,6 @@
             "status": "unavailable"
         }
     ],
-    "archive_repo": "kk14569-flarum-moderno",
-    "archive_repo_url": "https://github.com/flarchive/kk14569-flarum-moderno",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

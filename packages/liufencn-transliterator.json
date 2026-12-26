@@ -1,7 +1,6 @@
 {
     "package": "liufencn/transliterator",
     "upstream": "https://github.com/LiuFenCN/transliterator",
-    "packagistUrl": "https://packagist.org/packages/liufencn/transliterator",
     "versions": [
         {
             "version": "0.1.0",
@@ -80,5 +79,7 @@
     "archive_repo_url": "https://github.com/flarchive/liufencn-transliterator",
     "is_fork": false,
     "fork_parent": null,
-    "abandoned": null
+    "abandoned": null,
+    "deleted_on_packagist": true,
+    "upstream_deleted": true
 }

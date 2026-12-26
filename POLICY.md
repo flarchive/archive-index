@@ -2,7 +2,7 @@
 
 **Extension Archive for Flarum** (the "Archive")
 
-Last updated: 2026-10-02
+Last updated: 2026-12-26
 
 This document defines what the Archive does, what it does not do, and how
 requests such as takedowns and exclusions are handled. The Archive is run by a
@@ -120,8 +120,8 @@ Authors and rights holders may ask that their package be excluded.
   permit archiving).
 - **Scope exclusions:** packages maintained by organized groups with their own
   release and preservation infrastructure are not archived. Currently:
-  official Flarum packages (`flarum/*`) and FriendsOfFlarum packages (`fof/*`).
-  Other vendors, including `flarum-lang/*`, are unaffected.
+  official Flarum packages (`flarum/*`), FriendsOfFlarum packages (`fof/*`),
+  and Flarum Localization packages (`flarum-lang/*`).
 - **Invalid vendor names (mirrors):** packages under pseudo-vendor names or
   unofficial mirrors (such as `0.1.x-dev/*`) are not archived.
 - Exclusions apply to code copies. The Archive may keep minimal factual

@@ -2,11 +2,9 @@
     "package": "fof/extension-releases",
     "upstream": "",
     "packagistUrl": "https://packagist.org/packages/fof/extension-releases",
-    "archive_status": "dev_only",
-    "archive_notice": "No tagged releases published on Packagist (development branch only). Code archiving requires tagged releases.",
+    "archive_status": "trusted_upstream",
+    "archive_notice": "Maintained by official / recognized organizations (Flarum Foundation / Friends of Flarum). Code archiving omitted due to active upstream maintenance.",
     "versions": [],
-    "archive_repo": "fof-extension-releases",
-    "archive_repo_url": "https://github.com/flarchive/fof-extension-releases",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

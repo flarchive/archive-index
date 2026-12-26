@@ -6,6 +6,17 @@
     "archive_notice": "Maintained by official / recognized organizations (Flarum Foundation / Friends of Flarum). Code archiving omitted due to active upstream maintenance.",
     "versions": [
         {
+            "version": "2.0.0",
+            "tag": "2.0.0",
+            "upstream_commit": "240b226937d7a6b9e3ff16dc5abf276154dc5a11",
+            "released": "2026-10-23T17:13:18+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/socialprofile/tree/2.0.0"
+        },
+        {
             "version": "2.0.0-beta.3",
             "tag": "2.0.0-beta.3",
             "upstream_commit": "d05493906d497e22060abf31fe89b08cee46a368",
@@ -237,8 +248,6 @@
             "browse_url": "https://github.com/FriendsOfFlarum/socialprofile/tree/0.1.0"
         }
     ],
-    "archive_repo": "friendsofflarum-socialprofile",
-    "archive_repo_url": "https://github.com/flarchive/friendsofflarum-socialprofile",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

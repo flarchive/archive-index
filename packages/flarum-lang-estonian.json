@@ -4,16 +4,114 @@
     "packagistUrl": "https://packagist.org/packages/flarum-lang/estonian",
     "versions": [
         {
-            "version": "1.0.0",
-            "tag": "1.0.0",
-            "upstream_commit": "2c1cd30935ac265b9d0ed205fdc2c3212c3a29b8",
-            "released": "2026-09-30T07:31:48+00:00",
-            "archived": "2026-10-03",
+            "version": "2.0.7",
+            "tag": "2.0.7",
+            "upstream_commit": "395ab2ac5318046f5565942d034495e4408e9fbf",
+            "released": "2026-12-19T11:41:43+00:00",
             "license": "MIT",
-            "flarum": "^1.4",
             "source": "upstream",
             "status": "trusted_upstream",
-            "browse_url": "https://github.com/flarum-lang/estonian/tree/1.0.0"
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/flarum-lang/estonian/tree/2.0.7"
+        },
+        {
+            "version": "1.0.3",
+            "tag": "1.0.3",
+            "upstream_commit": "956b22e83f0356f32d7595a5312cea4bbc68db88",
+            "released": "2026-12-14T00:01:13+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^1.4",
+            "browse_url": "https://github.com/flarum-lang/estonian/tree/1.0.3"
+        },
+        {
+            "version": "2.0.6",
+            "tag": "2.0.6",
+            "upstream_commit": "dbc90312f26027ed47bc39c4a5a816fd78e7baa9",
+            "released": "2026-12-10T22:52:03+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/flarum-lang/estonian/tree/2.0.6"
+        },
+        {
+            "version": "1.0.2",
+            "tag": "1.0.2",
+            "upstream_commit": "0ed471e532297ed075da9649f0a93305f257e060",
+            "released": "2026-12-01T16:51:31+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^1.4",
+            "browse_url": "https://github.com/flarum-lang/estonian/tree/1.0.2"
+        },
+        {
+            "version": "2.0.5",
+            "tag": "2.0.5",
+            "upstream_commit": "eb023fbc4c987e0285f8ae0a63500e020cdc2bb9",
+            "released": "2026-12-01T16:22:12+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/flarum-lang/estonian/tree/2.0.5"
+        },
+        {
+            "version": "1.0.1",
+            "tag": "1.0.1",
+            "upstream_commit": "fa5067ae3d0e37bbf13c3a91c1da5d7c357fb356",
+            "released": "2026-11-23T08:11:15+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^1.4",
+            "browse_url": "https://github.com/flarum-lang/estonian/tree/1.0.1"
+        },
+        {
+            "version": "2.0.4",
+            "tag": "2.0.4",
+            "upstream_commit": "59bad2b69df44a4fadaaae29349b6d074079a487",
+            "released": "2026-11-21T20:52:33+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/flarum-lang/estonian/tree/2.0.4"
+        },
+        {
+            "version": "2.0.3",
+            "tag": "2.0.3",
+            "upstream_commit": "563d973dd28465d894243f91500a2d53f458ac84",
+            "released": "2026-11-10T16:50:19+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/flarum-lang/estonian/tree/2.0.3"
+        },
+        {
+            "version": "2.0.2",
+            "tag": "2.0.2",
+            "upstream_commit": "d6f0967194751e5e994b6371f858c62612277c26",
+            "released": "2026-11-02T10:56:27+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/flarum-lang/estonian/tree/2.0.2"
+        },
+        {
+            "version": "2.0.1",
+            "tag": "2.0.1",
+            "upstream_commit": "c3682db221f39fbc1af91e5631463a041f650150",
+            "released": "2026-10-20T09:14:22+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/flarum-lang/estonian/tree/2.0.1"
         },
         {
             "version": "2.0.0",
@@ -26,12 +124,22 @@
             "source": "upstream",
             "status": "trusted_upstream",
             "browse_url": "https://github.com/flarum-lang/estonian/tree/2.0.0"
+        },
+        {
+            "version": "1.0.0",
+            "tag": "1.0.0",
+            "upstream_commit": "2c1cd30935ac265b9d0ed205fdc2c3212c3a29b8",
+            "released": "2026-09-30T07:31:48+00:00",
+            "archived": "2026-10-03",
+            "license": "MIT",
+            "flarum": "^1.4",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "browse_url": "https://github.com/flarum-lang/estonian/tree/1.0.0"
         }
     ],
     "archive_status": "trusted_upstream",
     "archive_notice": "Official Flarum localization repository maintained directly by Friends of Flarum / Flarum. Code archiving omitted; tracked from upstream.",
-    "archive_repo": "flarum-lang-estonian",
-    "archive_repo_url": "https://github.com/flarchive/flarum-lang-estonian",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

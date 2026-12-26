@@ -64,8 +64,6 @@
             "status": "unavailable"
         }
     ],
-    "archive_repo": "nodeloc-lottery",
-    "archive_repo_url": "https://github.com/flarchive/nodeloc-lottery",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

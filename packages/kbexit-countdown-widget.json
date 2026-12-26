@@ -1,0 +1,155 @@
+{
+    "package": "kbexit/countdown-widget",
+    "upstream": "https://linkrobins.com/KBExit/flarum-countdown-widget",
+    "versions": [
+        {
+            "version": "v2.0.2",
+            "tag": "v2.0.2",
+            "upstream_commit": "db484a3d36b6f99db2cfc0b3f8750af84f7bd825",
+            "released": "2026-12-26T00:11:44+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/KBExit/flarum-countdown-widget"
+        },
+        {
+            "version": "v2.0.1",
+            "tag": "v2.0.1",
+            "upstream_commit": "fd4c5589be929af956346c1fd05cc583dd82b47d",
+            "released": "2026-12-26T00:03:03+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/KBExit/flarum-countdown-widget"
+        },
+        {
+            "version": "v2.0.0",
+            "tag": "v2.0.0",
+            "upstream_commit": "2b6f5b72b859ac055e8abc18e133df03571934c2",
+            "released": "2026-12-19T05:37:38+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-countdown-widget"
+        },
+        {
+            "version": "v1.2.2",
+            "tag": "v1.2.2",
+            "upstream_commit": "ed8365d632f2a689ced9cc239a8d77a735651e8a",
+            "released": "2026-11-04T01:44:32+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-countdown-widget"
+        },
+        {
+            "version": "v1.2.1",
+            "tag": "v1.2.1",
+            "upstream_commit": "d1807d8a73b762760231f9d5c47734c97fdf3bc3",
+            "released": "2026-10-10T23:14:40+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-countdown-widget"
+        },
+        {
+            "version": "v1.2.0",
+            "tag": "v1.2.0",
+            "upstream_commit": "9527b904fb7a5ab669c460b7f2ad6c73b93ee011",
+            "released": "2026-09-28T01:20:58+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-countdown-widget"
+        },
+        {
+            "version": "v1.1.5",
+            "tag": "v1.1.5",
+            "upstream_commit": "707ce61200ddad70371a312ba5d8b10d3c2520aa",
+            "released": "2026-08-12T23:36:25+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-countdown-widget"
+        },
+        {
+            "version": "v1.1.4",
+            "tag": "v1.1.4",
+            "upstream_commit": "a8c15ccb593b04d2ce9203fa368f1cc44646207d",
+            "released": "2026-07-24T17:05:19+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-countdown-widget"
+        },
+        {
+            "version": "v1.1.3",
+            "tag": "v1.1.3",
+            "upstream_commit": "c0cc94296a5ef6259d048701e15f9b1cac7ba62b",
+            "released": "2026-07-04T19:22:44+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-countdown-widget"
+        },
+        {
+            "version": "v1.1.2",
+            "tag": "v1.1.2",
+            "upstream_commit": "5e15e7a2e79c72932ea9ca5911568a514381e4c9",
+            "released": "2026-06-05T02:36:03+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-countdown-widget"
+        },
+        {
+            "version": "v1.1.1",
+            "tag": "v1.1.1",
+            "upstream_commit": "303c711e0cc0e4b3c6144ae953d28c54fdb75727",
+            "released": "2026-05-31T00:21:13+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-countdown-widget"
+        },
+        {
+            "version": "v1.1.0",
+            "tag": "v1.1.0",
+            "upstream_commit": "505afb060e5a729935603aecef6434cd8b6c2214",
+            "released": "2026-05-28T02:37:15+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-countdown-widget"
+        },
+        {
+            "version": "v1.0.0",
+            "tag": "v1.0.0",
+            "upstream_commit": "aa5aeaaabaa13a2c88f74f34ddfec2092e64077a",
+            "released": "2026-05-11T01:35:58+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-countdown-widget"
+        }
+    ],
+    "archive_status": "host_unsupported",
+    "archive_notice": "Upstream repository is hosted outside GitHub. Release history and compatibility remain indexed via Packagist; source code archiving currently supports GitHub repositories only.",
+    "packagistUrl": "https://packagist.org/packages/kbexit/countdown-widget",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null
+}

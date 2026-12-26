@@ -6,6 +6,50 @@
     "archive_notice": "Maintained by official / recognized organizations (Flarum Foundation / Friends of Flarum). Code archiving omitted due to active upstream maintenance.",
     "versions": [
         {
+            "version": "1.0.5",
+            "tag": "1.0.5",
+            "upstream_commit": "711e789a5ad8db70003403a8448465607f202c2a",
+            "released": "2026-10-10T17:42:56+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^1.8.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/upgrade-advisor/tree/1.0.5"
+        },
+        {
+            "version": "2.0.0",
+            "tag": "2.0.0",
+            "upstream_commit": "e0425f2a9f104c49337129542d833b8b4bd100b4",
+            "released": "2026-10-10T17:11:43+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/upgrade-advisor/tree/2.0.0"
+        },
+        {
+            "version": "1.0.4",
+            "tag": "1.0.4",
+            "upstream_commit": "014c6f579ea0db4cb2616a669a1a4672dc7eec83",
+            "released": "2026-10-10T15:13:56+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^1.8.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/upgrade-advisor/tree/1.0.4"
+        },
+        {
+            "version": "1.0.3",
+            "tag": "1.0.3",
+            "upstream_commit": "7471d7f7da512b4930833a762b57d9a41d852912",
+            "released": "2026-10-07T11:32:03+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^1.8.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/upgrade-advisor/tree/1.0.3"
+        },
+        {
             "version": "1.0.2",
             "tag": "1.0.2",
             "upstream_commit": "a12599759fce2c31f2898ac4237299a2a45ba09f",
@@ -39,8 +83,6 @@
             "browse_url": "https://github.com/FriendsOfFlarum/upgrade-advisor/tree/1.0.0"
         }
     ],
-    "archive_repo": "friendsofflarum-upgrade-advisor",
-    "archive_repo_url": "https://github.com/flarchive/friendsofflarum-upgrade-advisor",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

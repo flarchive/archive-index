@@ -6,6 +6,61 @@
     "archive_notice": "Code archiving omitted due to copyright or license restrictions (proprietary). Metadata and release history indexed via Packagist.",
     "versions": [
         {
+            "version": "1.0.5",
+            "tag": "1.0.5",
+            "upstream_commit": "eed5c72221eb4e770aeea6bfd4cbba73fc6ad941",
+            "released": "2026-12-01T18:43:04+00:00",
+            "license": "proprietary",
+            "source": "metadata-only",
+            "status": "license_restricted",
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/ernestdefoe/courier/tree/1.0.5"
+        },
+        {
+            "version": "1.0.4",
+            "tag": "1.0.4",
+            "upstream_commit": "60e8b258ca19bae1107ddcc9e2d13512e2662173",
+            "released": "2026-11-19T16:41:08+00:00",
+            "license": "proprietary",
+            "source": "metadata-only",
+            "status": "license_restricted",
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/ernestdefoe/courier/tree/1.0.4"
+        },
+        {
+            "version": "1.0.3",
+            "tag": "1.0.3",
+            "upstream_commit": "f89c20c86b6b44610389ce2e8dd5f21d5fdba0c9",
+            "released": "2026-11-02T20:26:49+00:00",
+            "license": "proprietary",
+            "source": "metadata-only",
+            "status": "license_restricted",
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/ernestdefoe/courier/tree/1.0.3"
+        },
+        {
+            "version": "1.0.2",
+            "tag": "1.0.2",
+            "upstream_commit": "361c5fff908f015a31e0de2185c4bd5d4b7b245c",
+            "released": "2026-10-05T16:10:34+00:00",
+            "license": "proprietary",
+            "source": "metadata-only",
+            "status": "license_restricted",
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/ernestdefoe/courier/tree/1.0.2"
+        },
+        {
+            "version": "1.0.1",
+            "tag": "1.0.1",
+            "upstream_commit": "0c741bf10c9a3d3b94b2f81d1d38243d08ca1cdb",
+            "released": "2026-10-05T13:47:40+00:00",
+            "license": "proprietary",
+            "source": "metadata-only",
+            "status": "license_restricted",
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/ernestdefoe/courier/tree/1.0.1"
+        },
+        {
             "version": "1.0.0",
             "tag": "1.0.0",
             "upstream_commit": "5e626f5cbfe4c9f7ac8607b9eeb8a5ecde7740d3",
@@ -17,8 +72,6 @@
             "browse_url": "https://github.com/ernestdefoe/courier/tree/1.0.0"
         }
     ],
-    "archive_repo": "ernestdefoe-courier",
-    "archive_repo_url": "https://github.com/flarchive/ernestdefoe-courier",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

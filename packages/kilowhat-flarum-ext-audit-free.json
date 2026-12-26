@@ -149,8 +149,6 @@
             "browse_url": "https://github.com/kilowhat/flarum-ext-audit-free/tree/1.1.0"
         }
     ],
-    "archive_repo": "kilowhat-flarum-ext-audit-free",
-    "archive_repo_url": "https://github.com/flarchive/kilowhat-flarum-ext-audit-free",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": "flarum/audit"

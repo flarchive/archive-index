@@ -6,6 +6,17 @@
     "archive_notice": "Maintained by official / recognized organizations (Flarum Foundation / Friends of Flarum). Code archiving omitted due to active upstream maintenance.",
     "versions": [
         {
+            "version": "2.0.0",
+            "tag": "2.0.0",
+            "upstream_commit": "cd0cabb5c677140044e964454ea34555d7ae5f88",
+            "released": "2026-10-23T08:44:21+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/moderator-notes/tree/2.0.0"
+        },
+        {
             "version": "2.0.0-rc.1",
             "tag": "2.0.0-rc.1",
             "upstream_commit": "1d643dbbf5cdfb7bbafff49c60d3546c85dbc771",
@@ -380,8 +391,6 @@
             "browse_url": "https://github.com/FriendsOfFlarum/moderator-notes/tree/0.1.0"
         }
     ],
-    "archive_repo": "friendsofflarum-moderator-notes",
-    "archive_repo_url": "https://github.com/flarchive/friendsofflarum-moderator-notes",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

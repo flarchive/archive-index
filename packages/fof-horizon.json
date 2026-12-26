@@ -6,6 +6,50 @@
     "archive_notice": "Maintained by official / recognized organizations (Flarum Foundation / Friends of Flarum). Code archiving omitted due to active upstream maintenance.",
     "versions": [
         {
+            "version": "v2.1.2",
+            "tag": "v2.1.2",
+            "upstream_commit": "64c2991d8e96ff00c85c3cfa1d90acc2d1c6d8d0",
+            "released": "2026-12-23T00:04:47+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/horizon/tree/v2.1.2"
+        },
+        {
+            "version": "v2.1.1",
+            "tag": "v2.1.1",
+            "upstream_commit": "9ce75b6dcc174ccb8d4537df17b5ee6fcd0bd635",
+            "released": "2026-12-21T07:35:02+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/horizon/tree/v2.1.1"
+        },
+        {
+            "version": "v2.1.0",
+            "tag": "v2.1.0",
+            "upstream_commit": "ff179bf60a146de7c74f49753e853c8baeaedf7d",
+            "released": "2026-11-27T07:17:27+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0-beta.1",
+            "browse_url": "https://github.com/FriendsOfFlarum/horizon/tree/v2.1.0"
+        },
+        {
+            "version": "v2.0.0",
+            "tag": "v2.0.0",
+            "upstream_commit": "9b444101c746f4630ef2c078e89137679592db2a",
+            "released": "2026-10-09T19:37:18+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/horizon/tree/v2.0.0"
+        },
+        {
             "version": "v2.0.0-rc.2",
             "tag": "v2.0.0-rc.2",
             "upstream_commit": "38fa2b0d4cd7f14f28b88382ecc85774e9908a81",
@@ -204,8 +248,6 @@
             "browse_url": "https://github.com/FriendsOfFlarum/horizon/tree/v1.0.0"
         }
     ],
-    "archive_repo": "friendsofflarum-horizon",
-    "archive_repo_url": "https://github.com/flarchive/friendsofflarum-horizon",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

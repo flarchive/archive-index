@@ -1,7 +1,6 @@
 {
     "package": "ulasimarsiv/upload-exif",
     "upstream": "https://github.com/framiodev/ulasimarsiv-upload-exif",
-    "packagistUrl": "https://packagist.org/packages/ulasimarsiv/upload-exif",
     "versions": [
         {
             "version": "1.0.0",
@@ -332,5 +331,7 @@
     "archive_repo_url": "https://github.com/flarchive/framiodev-ulasimarsiv-upload-exif",
     "is_fork": false,
     "fork_parent": null,
-    "abandoned": null
+    "abandoned": null,
+    "deleted_on_packagist": true,
+    "upstream_deleted": true
 }

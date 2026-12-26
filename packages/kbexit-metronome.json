@@ -1,0 +1,45 @@
+{
+    "package": "kbexit/metronome",
+    "upstream": "https://linkrobins.com/Karl/flarum-metronome",
+    "versions": [
+        {
+            "version": "v2.0.0",
+            "tag": "v2.0.0",
+            "upstream_commit": "9b0ca92523da45566951a49c7878cdfc1f880673",
+            "released": "2026-12-19T05:36:55+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-metronome"
+        },
+        {
+            "version": "v1.1.0",
+            "tag": "v1.1.0",
+            "upstream_commit": "467149e55facb73692e9656f90f2bda38495d04b",
+            "released": "2026-08-31T23:08:54+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-metronome"
+        },
+        {
+            "version": "v1.0.0",
+            "tag": "v1.0.0",
+            "upstream_commit": "cb66f08d367f5f1dea336921c377114acc29bc4d",
+            "released": "2026-08-31T02:20:06+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/Karl/flarum-metronome"
+        }
+    ],
+    "archive_status": "host_unsupported",
+    "archive_notice": "Upstream repository is hosted outside GitHub. Release history and compatibility remain indexed via Packagist; source code archiving currently supports GitHub repositories only.",
+    "packagistUrl": "https://packagist.org/packages/kbexit/metronome",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null
+}

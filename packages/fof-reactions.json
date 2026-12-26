@@ -6,6 +6,94 @@
     "archive_notice": "Maintained by official / recognized organizations (Flarum Foundation / Friends of Flarum). Code archiving omitted due to active upstream maintenance.",
     "versions": [
         {
+            "version": "2.1.4",
+            "tag": "2.1.4",
+            "upstream_commit": "eeb70ff0a7a60daa00efce8ec7d49e68f79ded36",
+            "released": "2026-12-24T12:39:14+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/reactions/tree/2.1.4"
+        },
+        {
+            "version": "2.1.3",
+            "tag": "2.1.3",
+            "upstream_commit": "3c374e399a278b39c45ae8ff89429633b75cda8a",
+            "released": "2026-12-24T07:56:30+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/reactions/tree/2.1.3"
+        },
+        {
+            "version": "2.1.2",
+            "tag": "2.1.2",
+            "upstream_commit": "58d3a07d13b841d80ffb55eaeca0d6e83220ff43",
+            "released": "2026-12-21T09:10:51+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/reactions/tree/2.1.2"
+        },
+        {
+            "version": "2.1.1",
+            "tag": "2.1.1",
+            "upstream_commit": "f8aa280a91d7ecb4d86e2d7fd881b9db80a28852",
+            "released": "2026-12-21T07:35:07+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/reactions/tree/2.1.1"
+        },
+        {
+            "version": "2.1.0",
+            "tag": "2.1.0",
+            "upstream_commit": "b6d6eda087f67e2f0a2b7374ec8f5f5531f907b7",
+            "released": "2026-12-17T23:05:16+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0-beta.5",
+            "browse_url": "https://github.com/FriendsOfFlarum/reactions/tree/2.1.0"
+        },
+        {
+            "version": "1.4.2",
+            "tag": "1.4.2",
+            "upstream_commit": "8a3fe66bbc5f9c06cdd0221504d42ad4f9c75f55",
+            "released": "2026-11-05T15:51:34+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^1.2.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/reactions/tree/1.4.2"
+        },
+        {
+            "version": "2.0.1",
+            "tag": "2.0.1",
+            "upstream_commit": "9ccad3b435dd987ee242dcb761a5ef4946197734",
+            "released": "2026-10-23T16:57:30+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/reactions/tree/2.0.1"
+        },
+        {
+            "version": "2.0.0",
+            "tag": "2.0.0",
+            "upstream_commit": "9820d6a9ab551529e9d2bd2802c4d34bc40f9c1e",
+            "released": "2026-10-18T09:11:02+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/reactions/tree/2.0.0"
+        },
+        {
             "version": "2.0.0-beta.9",
             "tag": "2.0.0-beta.9",
             "upstream_commit": "410e7c8b59765fbd87996457914008cc3d3655cb",
@@ -578,8 +666,6 @@
             "browse_url": "https://github.com/FriendsOfFlarum/reactions/tree/0.1.0"
         }
     ],
-    "archive_repo": "friendsofflarum-reactions",
-    "archive_repo_url": "https://github.com/flarchive/friendsofflarum-reactions",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

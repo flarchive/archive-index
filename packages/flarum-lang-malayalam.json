@@ -4,16 +4,26 @@
     "packagistUrl": "https://packagist.org/packages/flarum-lang/malayalam",
     "versions": [
         {
-            "version": "1.0.0",
-            "tag": "1.0.0",
-            "upstream_commit": "504bbb90ce53956a99df7f73ce90ed766e1cada7",
-            "released": "2026-09-30T07:44:36+00:00",
-            "archived": "2026-10-03",
+            "version": "1.0.1",
+            "tag": "1.0.1",
+            "upstream_commit": "22646d5fac4faa822867ed61d8a7bfd0f9cc4980",
+            "released": "2026-11-23T08:23:13+00:00",
             "license": "MIT",
-            "flarum": "^1.0",
             "source": "upstream",
             "status": "trusted_upstream",
-            "browse_url": "https://github.com/flarum-lang/malayalam/tree/1.0.0"
+            "flarum": "^1.0",
+            "browse_url": "https://github.com/flarum-lang/malayalam/tree/1.0.1"
+        },
+        {
+            "version": "2.0.1",
+            "tag": "2.0.1",
+            "upstream_commit": "0751621e334a5983cdd0b7e13e70224476b742dd",
+            "released": "2026-11-23T05:58:18+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/flarum-lang/malayalam/tree/2.0.1"
         },
         {
             "version": "2.0.0",
@@ -26,12 +36,22 @@
             "source": "upstream",
             "status": "trusted_upstream",
             "browse_url": "https://github.com/flarum-lang/malayalam/tree/2.0.0"
+        },
+        {
+            "version": "1.0.0",
+            "tag": "1.0.0",
+            "upstream_commit": "504bbb90ce53956a99df7f73ce90ed766e1cada7",
+            "released": "2026-09-30T07:44:36+00:00",
+            "archived": "2026-10-03",
+            "license": "MIT",
+            "flarum": "^1.0",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "browse_url": "https://github.com/flarum-lang/malayalam/tree/1.0.0"
         }
     ],
     "archive_status": "trusted_upstream",
     "archive_notice": "Official Flarum localization repository maintained directly by Friends of Flarum / Flarum. Code archiving omitted; tracked from upstream.",
-    "archive_repo": "flarum-lang-malayalam",
-    "archive_repo_url": "https://github.com/flarchive/flarum-lang-malayalam",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

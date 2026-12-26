@@ -2,8 +2,8 @@
     "package": "hystar/flarum-ext-auth-keycloak",
     "upstream": "https://gitee.com/AEXDragon/flarum-ext-auth-keycloak",
     "packagistUrl": "https://packagist.org/packages/hystar/flarum-ext-auth-keycloak",
-    "archive_status": "license_restricted",
-    "archive_notice": "Code archiving omitted due to copyright or license restrictions (MIT). Metadata and release history indexed via Packagist.",
+    "archive_status": "host_unsupported",
+    "archive_notice": "Upstream repository is hosted outside GitHub. Release history and compatibility remain indexed via Packagist; source code archiving currently supports GitHub repositories only.",
     "versions": [
         {
             "version": "1.0.0.6",
@@ -160,8 +160,6 @@
             "browse_url": "https://packagist.org/packages/hystar/flarum-ext-auth-keycloak"
         }
     ],
-    "archive_repo": "hystar-flarum-ext-auth-keycloak",
-    "archive_repo_url": "https://github.com/flarchive/hystar-flarum-ext-auth-keycloak",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null

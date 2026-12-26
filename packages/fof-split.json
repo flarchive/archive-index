@@ -6,6 +6,39 @@
     "archive_notice": "Maintained by official / recognized organizations (Flarum Foundation / Friends of Flarum). Code archiving omitted due to active upstream maintenance.",
     "versions": [
         {
+            "version": "2.0.2",
+            "tag": "2.0.2",
+            "upstream_commit": "53cec61c582ece855a3469bb882bb573c36fa220",
+            "released": "2026-12-21T07:33:24+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/split/tree/2.0.2"
+        },
+        {
+            "version": "2.0.1",
+            "tag": "2.0.1",
+            "upstream_commit": "ff34d3460b5566f05132a224cb9fed45ae049cac",
+            "released": "2026-10-23T08:49:08+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/split/tree/2.0.1"
+        },
+        {
+            "version": "2.0.0",
+            "tag": "2.0.0",
+            "upstream_commit": "dcd9bacd13785696260d426c6dfbf5c84d8f5123",
+            "released": "2026-10-17T15:23:53+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/split/tree/2.0.0"
+        },
+        {
             "version": "2.0.0-beta.4",
             "tag": "2.0.0-beta.4",
             "upstream_commit": "dd0719a2115f647a8f10678e107a5e0a9f91bc38",
@@ -237,8 +270,6 @@
             "browse_url": "https://github.com/FriendsOfFlarum/split/tree/0.2"
         }
     ],
-    "archive_repo": "friendsofflarum-split",
-    "archive_repo_url": "https://github.com/flarchive/friendsofflarum-split",
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null
