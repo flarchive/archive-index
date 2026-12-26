@@ -438,5 +438,6 @@
     ],
     "is_fork": false,
     "fork_parent": null,
-    "abandoned": "1"
+    "abandoned": "1",
+    "upstream_deleted": true
 }
