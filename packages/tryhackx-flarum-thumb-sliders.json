@@ -62,6 +62,18 @@
             "flarum": "^2.1",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "v2.4.0",
+            "tag": "archive/v2.4.0",
+            "upstream_commit": "7047056336dbb5ab10289e163a95804be8bc0cfc",
+            "archive_commit": "4e8ff0f6d4130115254ead82f4b4ab75fa9eef06",
+            "released": "2026-12-26T12:12:02+00:00",
+            "archived": "2026-12-26",
+            "license": "MIT",
+            "flarum": "^2.1",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "tryhackx-flarum-thumb-sliders",
