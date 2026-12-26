@@ -174,5 +174,6 @@
     ],
     "is_fork": false,
     "fork_parent": null,
-    "abandoned": null
+    "abandoned": null,
+    "upstream_deleted": true
 }
