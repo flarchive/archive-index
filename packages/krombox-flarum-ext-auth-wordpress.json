@@ -32,5 +32,5 @@
     "archive_repo_url": "https://github.com/flarchive/krombox-flarum-ext-auth-wordpress",
     "is_fork": false,
     "fork_parent": null,
-    "abandoned": "1"
+    "abandoned": "krombox/flarum-ext-oauth-wordpress"
 }

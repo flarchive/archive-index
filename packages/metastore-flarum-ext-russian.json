@@ -18,5 +18,6 @@
     ],
     "is_fork": false,
     "fork_parent": null,
-    "abandoned": "marketplace/flarum-l10n-core-russian"
+    "abandoned": "marketplace/flarum-l10n-core-russian",
+    "upstream_deleted": true
 }

@@ -158,6 +158,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "2.1.4",
+            "tag": "archive/v2.1.4",
+            "upstream_commit": "cf1ee3e6a5e9eb7efed21516c3eaec5ea9000d9d",
+            "archive_commit": "8cf2ff0960e834aaa83d4e7deeadcf0a455cb9ac",
+            "released": "2026-12-26T15:48:43+00:00",
+            "archived": "2026-12-26",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ernestdefoe-federation",
