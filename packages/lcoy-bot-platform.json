@@ -1,0 +1,24 @@
+{
+    "package": "lcoy/bot-platform",
+    "upstream": "https://github.com/Lcoy2004/Flarum-bot-platform",
+    "archive_repo": "lcoy2004-flarum-bot-platform",
+    "archive_repo_url": "https://github.com/flarchive/lcoy2004-flarum-bot-platform",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null,
+    "packagistUrl": "https://packagist.org/packages/lcoy/bot-platform",
+    "versions": [
+        {
+            "version": "v1.0.0",
+            "tag": "archive/v1.0.0",
+            "upstream_commit": "3a4561a3389315c641e746e21b0a523e429aaed8",
+            "archive_commit": "19551e15e79b108f3de3f26172b85b825f1ecaea",
+            "released": "2026-12-26T04:02:44+00:00",
+            "archived": "2026-12-26",
+            "license": "MIT",
+            "flarum": "^2.0.0",
+            "source": "archived",
+            "status": "ok"
+        }
+    ]
+}
