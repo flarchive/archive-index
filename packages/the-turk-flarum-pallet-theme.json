@@ -54,5 +54,6 @@
     ],
     "is_fork": false,
     "fork_parent": null,
-    "abandoned": "madeyedeer/flarum-pallet-theme"
+    "abandoned": "madeyedeer/flarum-pallet-theme",
+    "upstream_deleted": true
 }

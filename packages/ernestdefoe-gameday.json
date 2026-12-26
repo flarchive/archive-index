@@ -362,6 +362,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "1.9.3",
+            "tag": "archive/v1.9.3",
+            "upstream_commit": "e8feb2b14109ecea5ce26c8ed6f35858652801f7",
+            "archive_commit": "898a2201f5a2c0806be257b25be40f4a9afc6d30",
+            "released": "2026-12-26T00:32:22+00:00",
+            "archived": "2026-12-26",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ernestdefoe-gameday",
