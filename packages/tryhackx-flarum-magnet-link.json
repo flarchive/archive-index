@@ -38,6 +38,18 @@
             "flarum": "^2.0.2",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "2.11.0",
+            "tag": "archive/v2.11.0",
+            "upstream_commit": "5f50f25a254b9a7efadfd440441d3541b69fb5af",
+            "archive_commit": "6fcea6916dab6ae409fe42888e553d82b897c4dc",
+            "released": "2026-12-26T09:55:57+00:00",
+            "archived": "2026-12-26",
+            "license": "MIT",
+            "flarum": "^2.1",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "tryhackx-flarum-magnet-link",
