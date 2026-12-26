@@ -1,0 +1,24 @@
+{
+    "package": "lcoy/directory-bot",
+    "upstream": "https://github.com/Lcoy2004/Flarum-directory-bot",
+    "archive_repo": "lcoy2004-flarum-directory-bot",
+    "archive_repo_url": "https://github.com/flarchive/lcoy2004-flarum-directory-bot",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null,
+    "packagistUrl": "https://packagist.org/packages/lcoy/directory-bot",
+    "versions": [
+        {
+            "version": "v1.0.0",
+            "tag": "archive/v1.0.0",
+            "upstream_commit": "7813d7110e0b37bdbed015f0f0bebdd690517f48",
+            "archive_commit": "8e14603122a196f44235753069d687773d4082ce",
+            "released": "2026-12-26T03:49:28+00:00",
+            "archived": "2026-12-26",
+            "license": "MIT",
+            "flarum": "^2.0.0",
+            "source": "archived",
+            "status": "ok"
+        }
+    ]
+}
