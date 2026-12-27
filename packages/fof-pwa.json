@@ -6,6 +6,17 @@
     "archive_notice": "Maintained by official / recognized organizations (Flarum Foundation / Friends of Flarum). Code archiving omitted due to active upstream maintenance.",
     "versions": [
         {
+            "version": "2.1.4",
+            "tag": "2.1.4",
+            "upstream_commit": "ff5dbef5f293b68371e47d60f1afaf6626891948",
+            "released": "2026-12-27T21:28:26+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/pwa/tree/2.1.4"
+        },
+        {
             "version": "2.1.3",
             "tag": "2.1.3",
             "upstream_commit": "c63f88d26e1d66282c7dc2560b01046106df5154",
