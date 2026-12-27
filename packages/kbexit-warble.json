@@ -3,6 +3,17 @@
     "upstream": "https://linkrobins.com/KBExit/flarum-warble",
     "versions": [
         {
+            "version": "v2.0.2",
+            "tag": "v2.0.2",
+            "upstream_commit": "7d4d127eb186c7b6b92cdd0417c0c33b13849f74",
+            "released": "2026-12-27T01:13:59+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/KBExit/flarum-warble"
+        },
+        {
             "version": "v2.0.1",
             "tag": "v2.0.1",
             "upstream_commit": "2c40f51265e42ae7b8bdb344ebfc2634b21503fa",
