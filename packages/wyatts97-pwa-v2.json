@@ -32,5 +32,6 @@
     "archive_repo_url": "https://github.com/flarchive/wyatts97-pwa-v2",
     "is_fork": false,
     "fork_parent": null,
-    "abandoned": null
+    "abandoned": null,
+    "upstream_deleted": true
 }
