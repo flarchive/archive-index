@@ -554,6 +554,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "v2.14.0",
+            "tag": "archive/v2.14.0",
+            "upstream_commit": "d131b74b07496c03c4a943b2eaf6b211061331ed",
+            "archive_commit": "1c4c8ec77e7aab6caef6a007efd15b3bad4f9937",
+            "released": "2026-12-27T19:38:35+00:00",
+            "archived": "2026-12-27",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ernestdefoe-calendar",
