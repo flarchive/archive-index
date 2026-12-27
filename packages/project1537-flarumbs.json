@@ -1196,5 +1196,6 @@
     "archive_repo_url": "https://github.com/flarchive/project1537-flarumbs",
     "is_fork": false,
     "fork_parent": null,
-    "abandoned": null
+    "abandoned": null,
+    "upstream_deleted": true
 }
