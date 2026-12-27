@@ -1,0 +1,24 @@
+{
+    "package": "unirate/flarum-currency",
+    "upstream": "https://github.com/rob-unirateapi/flarum-unirate",
+    "archive_repo": "rob-unirateapi-flarum-unirate",
+    "archive_repo_url": "https://github.com/flarchive/rob-unirateapi-flarum-unirate",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null,
+    "packagistUrl": "https://packagist.org/packages/unirate/flarum-currency",
+    "versions": [
+        {
+            "version": "v0.1.0",
+            "tag": "archive/v0.1.0",
+            "upstream_commit": "6460b8d08164f7a9e059a0ffc365af90c218ece8",
+            "archive_commit": "3b1d49e4ca63032d81b27a00c1fa3ce3b740bd2a",
+            "released": "2026-12-27T06:39:49+00:00",
+            "archived": "2026-12-27",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
+        }
+    ]
+}
