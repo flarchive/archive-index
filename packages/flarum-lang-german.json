@@ -4,6 +4,17 @@
     "packagistUrl": "https://packagist.org/packages/flarum-lang/german",
     "versions": [
         {
+            "version": "2.0.44",
+            "tag": "2.0.44",
+            "upstream_commit": "fb9eab5ab0f639500ab36c81ee1399fd3dfea11a",
+            "released": "2026-12-27T19:27:40+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/flarum-lang/german/tree/2.0.44"
+        },
+        {
             "version": "2.0.43",
             "tag": "2.0.43",
             "upstream_commit": "14a14c0612b8404cfe63832ed3389740ccba9f06",

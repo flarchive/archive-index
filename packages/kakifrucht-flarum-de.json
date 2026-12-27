@@ -2030,6 +2030,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "2.0.44",
+            "tag": "archive/v2.0.44",
+            "upstream_commit": "fb9eab5ab0f639500ab36c81ee1399fd3dfea11a",
+            "archive_commit": "d080483e33159c97bb4aee67a638b390eb534c13",
+            "released": "2026-12-27T19:27:40+00:00",
+            "archived": "2026-12-27",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "kakifrucht-flarum-de",
