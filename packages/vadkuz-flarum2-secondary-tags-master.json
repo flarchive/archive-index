@@ -68,5 +68,6 @@
     "archive_repo_url": "https://github.com/flarchive/vadkuz-flarum2-secondary-tags-master",
     "is_fork": false,
     "fork_parent": null,
-    "abandoned": null
+    "abandoned": null,
+    "upstream_deleted": true
 }
