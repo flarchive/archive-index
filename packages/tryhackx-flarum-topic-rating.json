@@ -98,6 +98,18 @@
             "flarum": "^2.1",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "v2.7.3",
+            "tag": "archive/v2.7.3",
+            "upstream_commit": "ea2c8498145cc063245a2a6df9ae4637cca95318",
+            "archive_commit": "d840f9b938f9bfe5307839a7ce4b9133e450a7c9",
+            "released": "2026-12-27T15:37:12+00:00",
+            "archived": "2026-12-27",
+            "license": "MIT",
+            "flarum": "^2.1",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "tryhackx-flarum-topic-rating",
