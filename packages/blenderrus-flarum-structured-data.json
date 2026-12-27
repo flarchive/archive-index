@@ -1,0 +1,24 @@
+{
+    "package": "blenderrus/flarum-structured-data",
+    "upstream": "https://github.com/BlenderRUS/flarum-structured-data",
+    "archive_repo": "blenderrus-flarum-structured-data",
+    "archive_repo_url": "https://github.com/flarchive/blenderrus-flarum-structured-data",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null,
+    "packagistUrl": "https://packagist.org/packages/blenderrus/flarum-structured-data",
+    "versions": [
+        {
+            "version": "v1.0.0",
+            "tag": "archive/v1.0.0",
+            "upstream_commit": "5c2b0d2a1c42408225d92f04b0e8442e69a546f0",
+            "archive_commit": "e55734679a4d1ac705a6b091fe0c51d89c4fc693",
+            "released": "2026-12-27T09:07:07+00:00",
+            "archived": "2026-12-27",
+            "license": "MIT",
+            "flarum": "^2.1",
+            "source": "archived",
+            "status": "ok"
+        }
+    ]
+}
