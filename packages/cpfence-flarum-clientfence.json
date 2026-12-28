@@ -1,0 +1,24 @@
+{
+    "package": "cpfence/flarum-clientfence",
+    "upstream": "https://github.com/cPFence/flarum-clientfence",
+    "archive_repo": "cpfence-flarum-clientfence",
+    "archive_repo_url": "https://github.com/flarchive/cpfence-flarum-clientfence",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null,
+    "packagistUrl": "https://packagist.org/packages/cpfence/flarum-clientfence",
+    "versions": [
+        {
+            "version": "v1.0.0",
+            "tag": "archive/v1.0.0",
+            "upstream_commit": "0220ece3361c80c4a1fe279610976e3d1fa6c948",
+            "archive_commit": "539c720b3969d8d8f619989483ab993920a9b6a4",
+            "released": "2026-12-28T05:27:11+00:00",
+            "archived": "2026-12-28",
+            "license": "MIT",
+            "flarum": "^2.1",
+            "source": "archived",
+            "status": "ok"
+        }
+    ]
+}
