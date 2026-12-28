@@ -4,6 +4,17 @@
     "packagistUrl": "https://packagist.org/packages/flarum-lang/french",
     "versions": [
         {
+            "version": "5.0.24",
+            "tag": "5.0.24",
+            "upstream_commit": "d9b890493084fe7209364bc8a5fa838bd95454e8",
+            "released": "2026-12-28T15:20:44+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/flarum-lang/french/tree/5.0.24"
+        },
+        {
             "version": "5.0.23",
             "tag": "5.0.23",
             "upstream_commit": "6a08f6f65572c7a86ee732ec217e8f3338f4647d",

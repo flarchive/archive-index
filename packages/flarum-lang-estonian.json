@@ -4,6 +4,17 @@
     "packagistUrl": "https://packagist.org/packages/flarum-lang/estonian",
     "versions": [
         {
+            "version": "2.0.8",
+            "tag": "2.0.8",
+            "upstream_commit": "725f19e0b4ea50e11b42d94a0eead16462059ae8",
+            "released": "2026-12-28T15:20:05+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/flarum-lang/estonian/tree/2.0.8"
+        },
+        {
             "version": "1.0.4",
             "tag": "1.0.4",
             "upstream_commit": "c07c096c81d10e8da3c63c7f864a7ba727742e4d",
