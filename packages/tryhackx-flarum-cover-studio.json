@@ -122,6 +122,18 @@
             "flarum": "^2.1",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "v2.4.6",
+            "tag": "archive/v2.4.6",
+            "upstream_commit": "25c5519b6e78084ec16b4315479b1d7f0cd9e94f",
+            "archive_commit": "adbeeeb7cb74334dc0d2d27c0f05fdd662f94910",
+            "released": "2026-12-28T21:05:53+00:00",
+            "archived": "2026-12-28",
+            "license": "MIT",
+            "flarum": "^2.1",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "tryhackx-flarum-cover-studio",
