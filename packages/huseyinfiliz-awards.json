@@ -74,6 +74,18 @@
             "flarum": "^2.0.0-beta",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "2.1.0",
+            "tag": "archive/v2.1.0",
+            "upstream_commit": "5851bd8130fde91b2b59e9b401617aa8faed1932",
+            "archive_commit": "901bd76a2caac13ae91b55accf84ca95e3a6642a",
+            "released": "2026-12-28T11:33:28+00:00",
+            "archived": "2026-12-28",
+            "license": "MIT",
+            "flarum": "^2.1",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "huseyinfiliz-awards",
