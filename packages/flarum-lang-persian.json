@@ -4,6 +4,17 @@
     "packagistUrl": "https://packagist.org/packages/flarum-lang/persian",
     "versions": [
         {
+            "version": "1.0.5",
+            "tag": "1.0.5",
+            "upstream_commit": "bba1d51b170fd7cb1c37d11a5d960d903c5128c8",
+            "released": "2026-12-28T15:05:36+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^1.0",
+            "browse_url": "https://github.com/flarum-lang/persian/tree/1.0.5"
+        },
+        {
             "version": "2.0.10",
             "tag": "2.0.10",
             "upstream_commit": "2d4cb0513b59c5f50dde0cc6c6fc8a9c99425f46",

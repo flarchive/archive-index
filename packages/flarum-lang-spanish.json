@@ -4,6 +4,17 @@
     "packagistUrl": "https://packagist.org/packages/flarum-lang/spanish",
     "versions": [
         {
+            "version": "1.13.6",
+            "tag": "1.13.6",
+            "upstream_commit": "d7830db2959316695907ef0068bd38baaa22a0b4",
+            "released": "2026-12-28T15:04:34+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^1.2.0",
+            "browse_url": "https://github.com/flarum-lang/spanish/tree/1.13.6"
+        },
+        {
             "version": "2.0.7",
             "tag": "2.0.7",
             "upstream_commit": "40c63e8ed5378ed8ca5e8c869ea07a1b234be877",

@@ -4,6 +4,17 @@
     "packagistUrl": "https://packagist.org/packages/flarum-lang/chinese-simplified",
     "versions": [
         {
+            "version": "1.6.5",
+            "tag": "1.6.5",
+            "upstream_commit": "dbbcde758080b7fc70f07bffd285da78c58231b8",
+            "released": "2026-12-28T15:06:36+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^1.0.0",
+            "browse_url": "https://github.com/flarum-lang/chinese-simplified/tree/1.6.5"
+        },
+        {
             "version": "2.0.7",
             "tag": "2.0.7",
             "upstream_commit": "5c5ad32e6dfd422db4d3fd96b5695951b9d5a4d3",

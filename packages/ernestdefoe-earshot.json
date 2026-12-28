@@ -74,6 +74,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "1.0.6",
+            "tag": "archive/v1.0.6",
+            "upstream_commit": "420a9562c2e09e0157cb1c5fdf59e08147594579",
+            "archive_commit": "b8dd2aa1ddc56d398955ecce67b3e847af5cc006",
+            "released": "2026-12-28T14:54:06+00:00",
+            "archived": "2026-12-28",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ernestdefoe-earshot",

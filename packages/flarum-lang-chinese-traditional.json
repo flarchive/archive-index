@@ -4,6 +4,17 @@
     "packagistUrl": "https://packagist.org/packages/flarum-lang/chinese-traditional",
     "versions": [
         {
+            "version": "1.28.9",
+            "tag": "1.28.9",
+            "upstream_commit": "a80fe140447f2cce3667b85dcb8cae70a32242b1",
+            "released": "2026-12-28T15:07:09+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^1.5",
+            "browse_url": "https://github.com/flarum-lang/chinese-traditional/tree/1.28.9"
+        },
+        {
             "version": "2.0.17",
             "tag": "2.0.17",
             "upstream_commit": "6d32401144d29a7f5cee7b84b9520f11bf1b92bd",

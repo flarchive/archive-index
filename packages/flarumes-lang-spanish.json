@@ -482,6 +482,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "1.13.6",
+            "tag": "archive/v1.13.6",
+            "upstream_commit": "d7830db2959316695907ef0068bd38baaa22a0b4",
+            "archive_commit": "59f2483606145caecf533ffce8135d4530470241",
+            "released": "2026-12-28T15:04:34+00:00",
+            "archived": "2026-12-28",
+            "license": "MIT",
+            "flarum": "^1.2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "flarumes-lang-spanish",
