@@ -3,6 +3,17 @@
     "upstream": "https://linkrobins.com/Karl/flarum-auto-verify",
     "versions": [
         {
+            "version": "v2.0.1",
+            "tag": "v2.0.1",
+            "upstream_commit": "fcda139c9c1cb78566b552ad5ee17583f50a66ee",
+            "released": "2026-12-27T01:42:38+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/KBExit/flarum-auto-verify"
+        },
+        {
             "version": "v2.0.0",
             "tag": "v2.0.0",
             "upstream_commit": "127db0afc351e79d0c505d1ff26f4b9d350cc451",

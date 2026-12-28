@@ -3,6 +3,17 @@
     "upstream": "https://linkrobins.com/Karl/flarum-discussion-banners",
     "versions": [
         {
+            "version": "v3.0.1",
+            "tag": "v3.0.1",
+            "upstream_commit": "6e7ffa9e1661af133116fdcdf95643da126d5779",
+            "released": "2026-12-27T01:42:58+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/KBExit/flarum-discussion-banners"
+        },
+        {
             "version": "v3.0.0",
             "tag": "v3.0.0",
             "upstream_commit": "3674f9aa9c82930a282ece1f1570b0e3e5933670",

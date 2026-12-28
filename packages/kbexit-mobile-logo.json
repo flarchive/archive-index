@@ -3,6 +3,17 @@
     "upstream": "https://linkrobins.com/Karl/flarum-mobile-logo",
     "versions": [
         {
+            "version": "v2.0.1",
+            "tag": "v2.0.1",
+            "upstream_commit": "1760d644731bde3db1f87d402cd73d8afc774b89",
+            "released": "2026-12-27T01:43:25+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/KBExit/flarum-mobile-logo"
+        },
+        {
             "version": "v2.0.0",
             "tag": "v2.0.0",
             "upstream_commit": "12b1824503fe39425530eae6b72dba68c26d855d",

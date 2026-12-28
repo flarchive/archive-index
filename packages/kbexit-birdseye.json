@@ -3,6 +3,17 @@
     "upstream": "https://linkrobins.com/Karl/flarum-birdseye",
     "versions": [
         {
+            "version": "v3.0.1",
+            "tag": "v3.0.1",
+            "upstream_commit": "44fe6f1eeb35ad404e2fd8fd144ef88e038164af",
+            "released": "2026-12-27T01:42:46+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/KBExit/flarum-birdseye"
+        },
+        {
             "version": "v3.0.0",
             "tag": "v3.0.0",
             "upstream_commit": "beb3fa8c9b1fedf7954a1d376f0efe4a02688a5f",

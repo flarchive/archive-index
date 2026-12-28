@@ -3,6 +3,17 @@
     "upstream": "https://linkrobins.com/Karl/flarum-wiki",
     "versions": [
         {
+            "version": "v2.0.1",
+            "tag": "v2.0.1",
+            "upstream_commit": "3d038207739a4022bf1d9691fdedb0035226f704",
+            "released": "2026-12-27T01:43:50+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/KBExit/flarum-wiki"
+        },
+        {
             "version": "v2.0.0",
             "tag": "v2.0.0",
             "upstream_commit": "8acd04f5960e43ad5e65ec51bd05238f99a44930",

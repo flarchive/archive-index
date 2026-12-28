@@ -3,6 +3,17 @@
     "upstream": "https://linkrobins.com/Karl/flarum-link-gate",
     "versions": [
         {
+            "version": "v3.0.1",
+            "tag": "v3.0.1",
+            "upstream_commit": "8a2dd9a4586c6f453e91094b5841d5fee061c09f",
+            "released": "2026-12-27T01:43:13+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/KBExit/flarum-link-gate"
+        },
+        {
             "version": "v3.0.0",
             "tag": "v3.0.0",
             "upstream_commit": "53986392402b36ff5a22674e0cebc7953feae1d2",

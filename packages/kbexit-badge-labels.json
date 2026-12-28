@@ -3,6 +3,17 @@
     "upstream": "https://linkrobins.com/Karl/flarum-badge-labels",
     "versions": [
         {
+            "version": "v3.0.1",
+            "tag": "v3.0.1",
+            "upstream_commit": "850a26d2f6b37ffdfc4b87f9206669e4ab135db9",
+            "released": "2026-12-27T01:42:42+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/KBExit/flarum-badge-labels"
+        },
+        {
             "version": "v3.0.0",
             "tag": "v3.0.0",
             "upstream_commit": "75e38cb777c992391b21f269f475edb5f3eb7fde",

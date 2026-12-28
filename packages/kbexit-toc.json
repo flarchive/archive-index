@@ -3,6 +3,17 @@
     "upstream": "https://linkrobins.com/Karl/flarum-toc",
     "versions": [
         {
+            "version": "v2.0.1",
+            "tag": "v2.0.1",
+            "upstream_commit": "032588b7049fca86ff2b6966c0e8ae0182d1f16c",
+            "released": "2026-12-27T01:43:45+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/KBExit/flarum-toc"
+        },
+        {
             "version": "v2.0.0",
             "tag": "v2.0.0",
             "upstream_commit": "c9a4f0f8279405c2089987aea9e5822c1e4488dd",

@@ -3,6 +3,17 @@
     "upstream": "https://linkrobins.com/Karl/flarum-referral",
     "versions": [
         {
+            "version": "v2.0.1",
+            "tag": "v2.0.1",
+            "upstream_commit": "74fdbe6f0a369fe36c229b47372fc17cdbccdf18",
+            "released": "2026-12-27T01:43:33+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/KBExit/flarum-referral"
+        },
+        {
             "version": "v2.0.0",
             "tag": "v2.0.0",
             "upstream_commit": "192a7196463aedaa33409d946b4f2c485e2e6943",

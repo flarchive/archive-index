@@ -3,6 +3,17 @@
     "upstream": "https://linkrobins.com/Karl/flarum-metronome",
     "versions": [
         {
+            "version": "v2.0.1",
+            "tag": "v2.0.1",
+            "upstream_commit": "1f6309324d72640ea1e75b33d09a8e7ca198be49",
+            "released": "2026-12-27T01:43:21+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/KBExit/flarum-metronome"
+        },
+        {
             "version": "v2.0.0",
             "tag": "v2.0.0",
             "upstream_commit": "9b0ca92523da45566951a49c7878cdfc1f880673",
