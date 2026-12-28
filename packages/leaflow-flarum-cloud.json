@@ -3,6 +3,17 @@
     "upstream": "https://github.com/LeaflowNET/flarum-ext-leaflow-cloud",
     "versions": [
         {
+            "version": "v1.0.2",
+            "tag": "v1.0.2",
+            "upstream_commit": "6f8ec0ac7b2522f98279d06898476b7dc242d928",
+            "released": "2026-12-20T11:34:00+00:00",
+            "license": "proprietary",
+            "source": "metadata-only",
+            "status": "license_restricted",
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/LeaflowNET/flarum-ext-leaflow-cloud/tree/v1.0.2"
+        },
+        {
             "version": "v1.0.1",
             "tag": "v1.0.1",
             "upstream_commit": "16c17fc4fa82355978b7c5fc30d799c5fbbf0a7b",

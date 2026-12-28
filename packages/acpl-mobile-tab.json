@@ -445,6 +445,18 @@
             "flarum": "^2.1.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "2.1.1",
+            "tag": "archive/v2.1.1",
+            "upstream_commit": "56f79bc8d8ff52bdea00cd2d3f5801de32820d5f",
+            "archive_commit": "af1c69d4fa48e352068f5ca979571782f0647f80",
+            "released": "2026-12-28T08:51:56+00:00",
+            "archived": "2026-12-28",
+            "license": "MIT",
+            "flarum": "^2.1.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "packagistUrl": "https://packagist.org/packages/acpl/mobile-tab",
