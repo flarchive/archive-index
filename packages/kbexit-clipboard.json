@@ -3,6 +3,17 @@
     "upstream": "https://linkrobins.com/KBExit/flarum-clipboard",
     "versions": [
         {
+            "version": "v2.1.1",
+            "tag": "v2.1.1",
+            "upstream_commit": "a98112d8667ac4c97755e01c4856fed9c3538f9a",
+            "released": "2026-12-27T01:42:50+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/KBExit/flarum-clipboard"
+        },
+        {
             "version": "v2.1.0",
             "tag": "v2.1.0",
             "upstream_commit": "3c41eb2fec48ae70143d1980ac3dfe555618d77f",

@@ -3,6 +3,17 @@
     "upstream": "https://linkrobins.com/KBExit/flarum-markdown-widget",
     "versions": [
         {
+            "version": "v2.0.3",
+            "tag": "v2.0.3",
+            "upstream_commit": "b2d676197d6bc363368115d2624cbb4b13a63c10",
+            "released": "2026-12-27T01:43:17+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/KBExit/flarum-markdown-widget"
+        },
+        {
             "version": "v2.0.2",
             "tag": "v2.0.2",
             "upstream_commit": "cf9cc459d4117288d9484c82379aa7d6167cd012",

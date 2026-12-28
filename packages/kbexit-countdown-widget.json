@@ -3,6 +3,17 @@
     "upstream": "https://linkrobins.com/KBExit/flarum-countdown-widget",
     "versions": [
         {
+            "version": "v2.0.3",
+            "tag": "v2.0.3",
+            "upstream_commit": "4922c32869f9dd26d0e5cf400d3974cdfa7abfac",
+            "released": "2026-12-27T01:42:54+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/KBExit/flarum-countdown-widget"
+        },
+        {
             "version": "v2.0.2",
             "tag": "v2.0.2",
             "upstream_commit": "db484a3d36b6f99db2cfc0b3f8750af84f7bd825",

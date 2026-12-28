@@ -3,6 +3,17 @@
     "upstream": "https://linkrobins.com/KBExit/flarum-support",
     "versions": [
         {
+            "version": "v2.1.1",
+            "tag": "v2.1.1",
+            "upstream_commit": "f0bd17c9afe60abcedfedcde64cfc8a5b8a960b5",
+            "released": "2026-12-28T22:09:59+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.1",
+            "browse_url": "https://linkrobins.com/KBExit/flarum-support"
+        },
+        {
             "version": "v2.1.0",
             "tag": "v2.1.0",
             "upstream_commit": "b5e8386058cc176a3892efa8fd21f22c2df20a20",

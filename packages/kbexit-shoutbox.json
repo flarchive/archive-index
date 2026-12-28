@@ -3,6 +3,17 @@
     "upstream": "https://linkrobins.com/KBExit/flarum-shoutbox",
     "versions": [
         {
+            "version": "v2.0.3",
+            "tag": "v2.0.3",
+            "upstream_commit": "1ce40ef59f253c6deff5e6212184510d13f54ac3",
+            "released": "2026-12-27T01:43:37+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/KBExit/flarum-shoutbox"
+        },
+        {
             "version": "v2.0.2",
             "tag": "v2.0.2",
             "upstream_commit": "5b980d0b06ca896a11b08712ead29b30697ec2c9",

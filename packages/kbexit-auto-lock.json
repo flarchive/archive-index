@@ -3,6 +3,17 @@
     "upstream": "https://linkrobins.com/Karl/flarum-auto-lock",
     "versions": [
         {
+            "version": "v2.0.2",
+            "tag": "v2.0.2",
+            "upstream_commit": "4feeeb5a57aa52787209cdba134d0406f40ecf00",
+            "released": "2026-12-27T01:42:33+00:00",
+            "license": "MIT",
+            "source": "metadata-only",
+            "status": "host_unsupported",
+            "flarum": "^2.0",
+            "browse_url": "https://linkrobins.com/KBExit/flarum-auto-lock"
+        },
+        {
             "version": "v2.0.1",
             "tag": "v2.0.1",
             "upstream_commit": "0e2c6e6068adda1ff79e4ba2a9589593281d4fcc",
