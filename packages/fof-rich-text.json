@@ -6,6 +6,17 @@
     "archive_notice": "Maintained by official / recognized organizations (Flarum Foundation / Friends of Flarum). Code archiving omitted due to active upstream maintenance.",
     "versions": [
         {
+            "version": "2.2.1",
+            "tag": "2.2.1",
+            "upstream_commit": "39ffe1eb7e5c1724778195a51ce7360c850481f8",
+            "released": "2026-12-28T13:58:57+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0-beta.4",
+            "browse_url": "https://github.com/FriendsOfFlarum/rich-text/tree/2.2.1"
+        },
+        {
             "version": "2.2.0",
             "tag": "2.2.0",
             "upstream_commit": "c04bc8142069f60914efa7e443c09d3274df647c",

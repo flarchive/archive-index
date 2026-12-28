@@ -7,17 +7,33 @@
     "versions": [
         {
             "version": "0.1",
-            "tag": "0.1",
+            "tag": null,
             "upstream_commit": "2195f712ba4976c874588446b4ce47592e787099",
             "released": "2024-12-24T12:23:27+00:00",
             "license": "GPL-1.0-or-later",
             "source": "metadata-only",
-            "status": "license_restricted",
+            "status": "ok",
             "flarum": "^1.2.0",
-            "browse_url": "https://github.com/huseyinfiliz/flagify/tree/0.1"
+            "browse_url": "https://github.com/huseyinfiliz/flagify/tree/0.1",
+            "archive_commit": null,
+            "archived": null
+        },
+        {
+            "version": "2.1.0",
+            "tag": "archive/v2.1.0",
+            "upstream_commit": "45133df8dcf48f6d2044922d6d4e9014520a23aa",
+            "archive_commit": "5c4f62bf17849913ab2715309a9d9cf80959b854",
+            "released": "2026-12-28T13:34:36+00:00",
+            "archived": "2026-12-28",
+            "license": "MIT",
+            "flarum": "^2.1",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "is_fork": false,
     "fork_parent": null,
-    "abandoned": null
+    "abandoned": null,
+    "archive_repo": "huseyinfiliz-flagify",
+    "archive_repo_url": "https://github.com/flarchive/huseyinfiliz-flagify"
 }
