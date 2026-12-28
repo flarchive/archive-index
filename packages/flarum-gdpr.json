@@ -6,6 +6,17 @@
     "archive_notice": "Maintained by official / recognized organizations (Flarum Foundation / Friends of Flarum). Code archiving omitted due to active upstream maintenance.",
     "versions": [
         {
+            "version": "v2.1.1",
+            "tag": "v2.1.1",
+            "upstream_commit": "3db6a1d11c50b5b90ad5b37ef089cbc4ac9d4eb7",
+            "released": "2026-12-28T08:13:28+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.1",
+            "browse_url": "https://github.com/flarum/gdpr/tree/v2.1.1"
+        },
+        {
             "version": "v2.1.0",
             "tag": "v2.1.0",
             "upstream_commit": "ad9628db82922bb8343c4c98c661593a5851758c",

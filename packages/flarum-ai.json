@@ -3,6 +3,17 @@
     "upstream": "https://github.com/flarum/ai",
     "versions": [
         {
+            "version": "v2.1.1",
+            "tag": "v2.1.1",
+            "upstream_commit": "d91c01f8e166e6bdbfebf9dc4084ed6a8c636ab8",
+            "released": "2026-12-28T08:13:28+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.1",
+            "browse_url": "https://github.com/flarum/ai/tree/v2.1.1"
+        },
+        {
             "version": "v2.1.0",
             "tag": "v2.1.0",
             "upstream_commit": "113846f64b68eafac783a52dfa576e88a539eb93",

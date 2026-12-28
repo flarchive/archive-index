@@ -3,6 +3,17 @@
     "upstream": "https://github.com/flarum/mcp",
     "versions": [
         {
+            "version": "v2.1.1",
+            "tag": "v2.1.1",
+            "upstream_commit": "f26c5234a9f7309cad0086a8502679083428ec63",
+            "released": "2026-12-28T08:13:28+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.1",
+            "browse_url": "https://github.com/flarum/mcp/tree/v2.1.1"
+        },
+        {
             "version": "v2.1.0",
             "tag": "v2.1.0",
             "upstream_commit": "eb08ebb7c1dfa998c4e596984860ed3c864a13b4",
