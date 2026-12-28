@@ -4,6 +4,17 @@
     "packagistUrl": "https://packagist.org/packages/flarum-lang/polish",
     "versions": [
         {
+            "version": "2.0.21",
+            "tag": "2.0.21",
+            "upstream_commit": "dde54814cd0f7e3a54fd7a813e841a52592eb098",
+            "released": "2026-12-28T10:04:06+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/flarum-lang/polish/tree/2.0.21"
+        },
+        {
             "version": "2.0.20",
             "tag": "2.0.20",
             "upstream_commit": "d6fdc7b8618691ac783e4a1b657bdc3de9bbbaad",
