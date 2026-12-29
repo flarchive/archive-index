@@ -74,6 +74,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "2.1.1",
+            "tag": "archive/v2.1.1",
+            "upstream_commit": "d8d2aea0e8bc359b4f5689a354ae32980d1244f5",
+            "archive_commit": "741dc4b02f0dc475edae66c9c09afec45bb88b22",
+            "released": "2026-12-29T11:26:19+00:00",
+            "archived": "2026-12-29",
+            "license": "MIT",
+            "flarum": "^2.1.1",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "huseyinfiliz-discussion-ban",
