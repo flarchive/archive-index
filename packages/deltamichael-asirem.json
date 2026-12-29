@@ -290,6 +290,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "0.2.10",
+            "tag": "archive/v0.2.10",
+            "upstream_commit": "ab791aa6fca0994e38dd031949143c5f0f4a0a48",
+            "archive_commit": "d6eeadddc6bf98596d35689d394007d7656d4dcd",
+            "released": "2026-12-29T12:05:00+00:00",
+            "archived": "2026-12-29",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "deltamichael-asirem",
