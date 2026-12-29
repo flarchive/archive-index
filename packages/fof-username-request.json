@@ -6,6 +6,28 @@
     "archive_notice": "Maintained by official / recognized organizations (Flarum Foundation / Friends of Flarum). Code archiving omitted due to active upstream maintenance.",
     "versions": [
         {
+            "version": "2.1.1",
+            "tag": "2.1.1",
+            "upstream_commit": "b54154670f767924ca6cc48e4896ca3d3a9e56f2",
+            "released": "2026-12-29T15:52:46+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/username-request/tree/2.1.1"
+        },
+        {
+            "version": "1.2.6",
+            "tag": "1.2.6",
+            "upstream_commit": "a0cb1fa7a06873828c57a0c10077989081b9e1b2",
+            "released": "2026-12-29T14:50:36+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^1.8.3",
+            "browse_url": "https://github.com/FriendsOfFlarum/username-request/tree/1.2.6"
+        },
+        {
             "version": "2.1.0",
             "tag": "2.1.0",
             "upstream_commit": "a923a0ee22836ed90af168e7a0c8871bb14ea8ab",
