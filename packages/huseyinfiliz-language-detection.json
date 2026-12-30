@@ -62,6 +62,18 @@
             "flarum": "^2.0.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "2.1.1",
+            "tag": "archive/v2.1.1",
+            "upstream_commit": "9036b4072fda74b5cc34a51ab88dd08997984140",
+            "archive_commit": "9b6db37667c2e4711e51c5a4556eb4f28f9429de",
+            "released": "2026-12-30T11:56:02+00:00",
+            "archived": "2026-12-30",
+            "license": "MIT",
+            "flarum": "^2.1",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "huseyinfiliz-language-detection",
