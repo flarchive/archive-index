@@ -110,6 +110,18 @@
             "flarum": "^2.0.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "v3.3.0",
+            "tag": "archive/v3.3.0",
+            "upstream_commit": "0223863182b0e8bcd53ad0cf927f413ff2969904",
+            "archive_commit": "7fae0ce380da8d418bb2ef974edd41990e390116",
+            "released": "2026-12-30T10:45:32+00:00",
+            "archived": "2026-12-30",
+            "license": "MIT",
+            "flarum": "^2.1",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "huseyinfiliz-traderfeedback",
