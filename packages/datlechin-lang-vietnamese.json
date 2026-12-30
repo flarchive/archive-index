@@ -686,6 +686,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "2.0.19",
+            "tag": "archive/v2.0.19",
+            "upstream_commit": "e188f197be84440230320dd5988e5acf8bc25803",
+            "archive_commit": "e3fcb40462cd67556757b5c58d09239a836d4ecd",
+            "released": "2026-12-30T14:44:36+00:00",
+            "archived": "2026-12-30",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "flarum-lang-vietnamese",
