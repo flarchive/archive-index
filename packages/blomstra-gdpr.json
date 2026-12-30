@@ -626,6 +626,18 @@
             "flarum": "^2.1.1",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "v2.1.2",
+            "tag": "archive/v2.1.2",
+            "upstream_commit": "f8177d67a9cc856e306cf5c985171e1836ae764b",
+            "archive_commit": "513ef7588d0563475af92a8d8d14a6bcba572cb5",
+            "released": "2026-12-30T10:33:55+00:00",
+            "archived": "2026-12-30",
+            "license": "MIT",
+            "flarum": "^2.1.2",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "flarum-gdpr",

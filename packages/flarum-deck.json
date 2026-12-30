@@ -3,6 +3,17 @@
     "upstream": "https://github.com/flarum/deck",
     "versions": [
         {
+            "version": "v2.1.2",
+            "tag": "v2.1.2",
+            "upstream_commit": "058aaaf020f5c067f1bf2c1bde2abf7c576a397a",
+            "released": "2026-12-30T10:33:55+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.2",
+            "browse_url": "https://github.com/flarum/deck/tree/v2.1.2"
+        },
+        {
             "version": "v2.1.1",
             "tag": "v2.1.1",
             "upstream_commit": "e7dfa5fb3646c80fb7077e8017ff70a1447ce25e",

@@ -3,6 +3,17 @@
     "upstream": "https://github.com/flarum/oauth-provider",
     "versions": [
         {
+            "version": "v2.1.2",
+            "tag": "v2.1.2",
+            "upstream_commit": "d559df5eabccbbc66a63a64cf78a0f35ff5e1e7b",
+            "released": "2026-12-30T12:39:29+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.2",
+            "browse_url": "https://github.com/flarum/oauth-provider/tree/v2.1.2"
+        },
+        {
             "version": "v2.1.1",
             "tag": "v2.1.1",
             "upstream_commit": "b3d8359962709b1c83389fa04e3f70249ee1bf83",
