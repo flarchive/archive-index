@@ -1,0 +1,24 @@
+{
+    "package": "automatio/flarum-automatio",
+    "upstream": "https://github.com/automatio-co/flarum-automatio",
+    "archive_repo": "automatio-co-flarum-automatio",
+    "archive_repo_url": "https://github.com/flarchive/automatio-co-flarum-automatio",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null,
+    "packagistUrl": "https://packagist.org/packages/automatio/flarum-automatio",
+    "versions": [
+        {
+            "version": "v1.0.0",
+            "tag": "archive/v1.0.0",
+            "upstream_commit": "9cd18798bac87b0a3e56404c7c65a1eae1cfa5a9",
+            "archive_commit": "06ec923a4d21cd76f06c8f807b6ea847113a8c1a",
+            "released": "2026-12-30T07:33:00+00:00",
+            "archived": "2026-12-30",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
+        }
+    ]
+}
