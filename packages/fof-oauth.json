@@ -6,6 +6,17 @@
     "archive_notice": "Maintained by official / recognized organizations (Flarum Foundation / Friends of Flarum). Code archiving omitted due to active upstream maintenance.",
     "versions": [
         {
+            "version": "2.1.5",
+            "tag": "2.1.5",
+            "upstream_commit": "8b04e1de4fbbeb1e8c98e0f947a927d9dfb26652",
+            "released": "2026-12-30T16:44:18+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0-beta.1",
+            "browse_url": "https://github.com/FriendsOfFlarum/oauth/tree/2.1.5"
+        },
+        {
             "version": "2.1.4",
             "tag": "2.1.4",
             "upstream_commit": "6504a9a09ac5aee02ab47832ce02d077c3798e86",
