@@ -122,6 +122,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "2.0.2",
+            "tag": "archive/v2.0.2",
+            "upstream_commit": "028a293e853e048704e701da3e0794096b9a8c1a",
+            "archive_commit": "ecf6cdafd51b7b7c1db54dcda94cea4aa936d272",
+            "released": "2026-12-31T15:37:16+00:00",
+            "archived": "2026-12-31",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "flectar-flarum-ext-turnstile",
