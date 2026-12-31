@@ -86,6 +86,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "2.3.2",
+            "tag": "archive/v2.3.2",
+            "upstream_commit": "b17624a4f6cdde2ca8fbad09296f483d2d756b6e",
+            "archive_commit": "eebb927fbc3e0204d29e75a60def5ccd1f7d4f33",
+            "released": "2026-12-31T06:05:13+00:00",
+            "archived": "2026-12-31",
+            "license": "MIT",
+            "flarum": "^2.1",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "huseyinfiliz-rewind",
