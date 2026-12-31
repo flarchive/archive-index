@@ -146,6 +146,18 @@
             "flarum": "^2.1.1",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "2.1.2",
+            "tag": "archive/v2.1.2",
+            "upstream_commit": "201e7cc63a1a0c8faffeb73d66a2bb4e2ef9d702",
+            "archive_commit": "68ababb1493735cd86e0abacdecf37fec21556a2",
+            "released": "2026-12-31T06:05:16+00:00",
+            "archived": "2026-12-31",
+            "license": "MIT",
+            "flarum": "^2.1.1",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "huseyinfiliz-sticky-title",
