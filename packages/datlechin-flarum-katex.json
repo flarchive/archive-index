@@ -1,0 +1,24 @@
+{
+    "package": "datlechin/flarum-katex",
+    "upstream": "https://github.com/datlechin/flarum-katex",
+    "archive_repo": "datlechin-flarum-katex",
+    "archive_repo_url": "https://github.com/flarchive/datlechin-flarum-katex",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null,
+    "packagistUrl": "https://packagist.org/packages/datlechin/flarum-katex",
+    "versions": [
+        {
+            "version": "v1.0.0",
+            "tag": "archive/v1.0.0",
+            "upstream_commit": "318625ed26b8c79eaad50b1c831255d7268c617a",
+            "archive_commit": "3d3e92c1b8ffd226696bad352860dbaf4096e0cc",
+            "released": "2027-01-01T13:15:12+00:00",
+            "archived": "2027-01-01",
+            "license": "MIT",
+            "flarum": "^2.1",
+            "source": "archived",
+            "status": "ok"
+        }
+    ]
+}

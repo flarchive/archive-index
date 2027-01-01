@@ -26,6 +26,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "v1.2.0",
+            "tag": "archive/v1.2.0",
+            "upstream_commit": "e7fcfb679e767e7581cfdfb66d41662ef3cb52b4",
+            "archive_commit": "ead206ebf0a996d9c950363f904b08e6fe367216",
+            "released": "2027-01-01T13:27:22+00:00",
+            "archived": "2027-01-01",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "datlechin-flarum-mermaid",
