@@ -56,5 +56,5 @@
             "status": "ok"
         }
     ],
-    "deleted_on_packagist": true
+    "packagistUrl": "https://packagist.org/packages/tacraft-sociality/flarum-onebot-notify"
 }
