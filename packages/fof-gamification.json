@@ -6,6 +6,17 @@
     "archive_notice": "Maintained by official / recognized organizations (Flarum Foundation / Friends of Flarum). Code archiving omitted due to active upstream maintenance.",
     "versions": [
         {
+            "version": "2.1.0",
+            "tag": "2.1.0",
+            "upstream_commit": "8673ba893a2e13fd9096831b2f89a6d68cc1d2f9",
+            "released": "2027-01-01T15:37:19+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.1",
+            "browse_url": "https://github.com/FriendsOfFlarum/gamification/tree/2.1.0"
+        },
+        {
             "version": "2.0.0",
             "tag": "2.0.0",
             "upstream_commit": "cb77ffc7cb604c9ca5e606674d1fa61c9b018359",
