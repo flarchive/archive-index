@@ -6,6 +6,17 @@
     "archive_notice": "Maintained by official / recognized organizations (Flarum Foundation / Friends of Flarum). Code archiving omitted due to active upstream maintenance.",
     "versions": [
         {
+            "version": "2.1.5",
+            "tag": "2.1.5",
+            "upstream_commit": "71b513d1ea1c0c70e3784a0bc233b6221276ad38",
+            "released": "2027-01-01T14:21:00+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/reactions/tree/2.1.5"
+        },
+        {
             "version": "2.1.4",
             "tag": "2.1.4",
             "upstream_commit": "eeb70ff0a7a60daa00efce8ec7d49e68f79ded36",

@@ -1,0 +1,24 @@
+{
+    "package": "datlechin/flarum-anonymous",
+    "upstream": "https://github.com/datlechin/flarum-anonymous",
+    "archive_repo": "datlechin-flarum-anonymous",
+    "archive_repo_url": "https://github.com/flarchive/datlechin-flarum-anonymous",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null,
+    "packagistUrl": "https://packagist.org/packages/datlechin/flarum-anonymous",
+    "versions": [
+        {
+            "version": "v1.0.0",
+            "tag": "archive/v1.0.0",
+            "upstream_commit": "f16024de9347a660e6da7c581a9643880395dc5c",
+            "archive_commit": "b79bce9639142f4c2c75fbc7d699723f9bda28d0",
+            "released": "2027-01-01T14:32:46+00:00",
+            "archived": "2027-01-01",
+            "license": "MIT",
+            "flarum": "^2.1",
+            "source": "archived",
+            "status": "ok"
+        }
+    ]
+}
