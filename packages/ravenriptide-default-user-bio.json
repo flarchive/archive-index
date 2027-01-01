@@ -1,0 +1,24 @@
+{
+    "package": "ravenriptide/default-user-bio",
+    "upstream": "https://github.com/RavenRiptide/default-user-bio",
+    "archive_repo": "ravenriptide-default-user-bio",
+    "archive_repo_url": "https://github.com/flarchive/ravenriptide-default-user-bio",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null,
+    "packagistUrl": "https://packagist.org/packages/ravenriptide/default-user-bio",
+    "versions": [
+        {
+            "version": "v1.0.0",
+            "tag": "archive/v1.0.0",
+            "upstream_commit": "93a83da745659f58ba0df39ba46cd3fb6b9a3b0f",
+            "archive_commit": "68b8bf143b84d4211aa49cfe1bd3b26d18b320a5",
+            "released": "2027-01-01T18:25:08+00:00",
+            "archived": "2027-01-01",
+            "license": "MIT",
+            "flarum": "^1.8 || ^2.0",
+            "source": "archived",
+            "status": "ok"
+        }
+    ]
+}
