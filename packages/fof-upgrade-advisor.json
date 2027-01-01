@@ -6,6 +6,28 @@
     "archive_notice": "Maintained by official / recognized organizations (Flarum Foundation / Friends of Flarum). Code archiving omitted due to active upstream maintenance.",
     "versions": [
         {
+            "version": "2.0.1",
+            "tag": "2.0.1",
+            "upstream_commit": "bb3dd53666bdf88f3acc137f614ac92e92e2709a",
+            "released": "2027-01-01T11:59:32+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/upgrade-advisor/tree/2.0.1"
+        },
+        {
+            "version": "1.0.6",
+            "tag": "1.0.6",
+            "upstream_commit": "db073e34ab43d21e26f6c72b86364017aa246116",
+            "released": "2027-01-01T11:59:04+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^1.8.0",
+            "browse_url": "https://github.com/FriendsOfFlarum/upgrade-advisor/tree/1.0.6"
+        },
+        {
             "version": "1.0.5",
             "tag": "1.0.5",
             "upstream_commit": "711e789a5ad8db70003403a8448465607f202c2a",
