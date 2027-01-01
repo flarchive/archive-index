@@ -1,0 +1,24 @@
+{
+    "package": "datlechin/flarum-mail-health",
+    "upstream": "https://github.com/datlechin/flarum-mail-health",
+    "archive_repo": "datlechin-flarum-mail-health",
+    "archive_repo_url": "https://github.com/flarchive/datlechin-flarum-mail-health",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null,
+    "packagistUrl": "https://packagist.org/packages/datlechin/flarum-mail-health",
+    "versions": [
+        {
+            "version": "v1.0.0",
+            "tag": "archive/v1.0.0",
+            "upstream_commit": "e80e8551a1ee0381bd746b484be2a7ba70deb3af",
+            "archive_commit": "8e30917cb5ddba42e96afdcefbf2b4f69b055a7a",
+            "released": "2027-01-01T16:42:25+00:00",
+            "archived": "2027-01-01",
+            "license": "MIT",
+            "flarum": "^2.1.1",
+            "source": "archived",
+            "status": "ok"
+        }
+    ]
+}
