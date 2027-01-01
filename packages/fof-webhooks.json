@@ -6,6 +6,17 @@
     "archive_notice": "Maintained by official / recognized organizations (Flarum Foundation / Friends of Flarum). Code archiving omitted due to active upstream maintenance.",
     "versions": [
         {
+            "version": "2.1.0",
+            "tag": "2.1.0",
+            "upstream_commit": "d21d2f9fe94cf656fb630a843e1e28d30cce67db",
+            "released": "2027-01-01T11:26:01+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.1",
+            "browse_url": "https://github.com/FriendsOfFlarum/webhooks/tree/2.1.0"
+        },
+        {
             "version": "2.0.1",
             "tag": "2.0.1",
             "upstream_commit": "cbd3ee7816c73a9aae0042842d50a603af503816",

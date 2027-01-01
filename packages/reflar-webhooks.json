@@ -566,6 +566,18 @@
             "flarum": "^2.0.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "2.1.0",
+            "tag": "archive/v2.1.0",
+            "upstream_commit": "d21d2f9fe94cf656fb630a843e1e28d30cce67db",
+            "archive_commit": "bc97bcdafb8214e81365a34b92cb95714423b94d",
+            "released": "2027-01-01T11:26:01+00:00",
+            "archived": "2027-01-01",
+            "license": "MIT",
+            "flarum": "^2.1.1",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "friendsofflarum-webhooks",
