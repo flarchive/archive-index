@@ -182,11 +182,23 @@
             "upstream_commit": "b5ea3fa009aace2d2438aa37552dfc3e993d097c",
             "archive_commit": "2dd4e0a08f6a38850b6f90b4eca2cc963f70a5c8",
             "released": "2026-12-31T23:21:37+00:00",
-            "archived": "2026-12-31",
+            "archived": "2027-01-01",
             "license": "GPL-2.0-or-later",
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "1.1.5",
+            "tag": null,
+            "upstream_commit": "e138a7f24471b2d10a2462ffac3f63e113d11197",
+            "archive_commit": null,
+            "released": "2027-01-01T14:48:43+00:00",
+            "archived": null,
+            "license": "GPL-2.0-or-later",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "unavailable"
         }
     ]
 }
