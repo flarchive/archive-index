@@ -1,0 +1,24 @@
+{
+    "package": "datlechin/flarum-bulk-actions",
+    "upstream": "https://github.com/datlechin/flarum-bulk-actions",
+    "archive_repo": "datlechin-flarum-bulk-actions",
+    "archive_repo_url": "https://github.com/flarchive/datlechin-flarum-bulk-actions",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null,
+    "packagistUrl": "https://packagist.org/packages/datlechin/flarum-bulk-actions",
+    "versions": [
+        {
+            "version": "v1.0.0",
+            "tag": "archive/v1.0.0",
+            "upstream_commit": "214ed3704b3665a7ea2de44d928b7eaae4653fa3",
+            "archive_commit": "4804e525a3447200ac105f810517f21fe0c63b73",
+            "released": "2027-01-01T12:49:04+00:00",
+            "archived": "2027-01-01",
+            "license": "MIT",
+            "flarum": "^2.1",
+            "source": "archived",
+            "status": "ok"
+        }
+    ]
+}
