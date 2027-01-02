@@ -122,6 +122,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "v0.2.7",
+            "tag": "archive/v0.2.7",
+            "upstream_commit": "2189029e374b40693b752accfbff4c23e7d15a0c",
+            "archive_commit": "4c5594cac5be3d0f28a8831bbbdcc8ff7e2130b3",
+            "released": "2027-01-02T03:24:01+00:00",
+            "archived": "2027-01-02",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ernestdefoe-topic-map",
