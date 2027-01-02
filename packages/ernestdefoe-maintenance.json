@@ -122,6 +122,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "1.1.9",
+            "tag": "archive/v1.1.9",
+            "upstream_commit": "dc1ebae6da1d6efa785446b599ae648a6a9da0a0",
+            "archive_commit": "04af7f7cced58be7397cd6f167ce65c9a264a146",
+            "released": "2026-12-29T22:18:30+00:00",
+            "archived": "2027-01-02",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ernestdefoe-maintenance",
