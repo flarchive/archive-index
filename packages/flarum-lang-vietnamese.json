@@ -4,6 +4,17 @@
     "packagistUrl": "https://packagist.org/packages/flarum-lang/vietnamese",
     "versions": [
         {
+            "version": "2.0.20",
+            "tag": "2.0.20",
+            "upstream_commit": "4f919469e42a83c5394cc39a85f9a8facf96dabc",
+            "released": "2027-01-02T10:43:11+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.0",
+            "browse_url": "https://github.com/flarum-lang/vietnamese/tree/2.0.20"
+        },
+        {
             "version": "2.0.19",
             "tag": "2.0.19",
             "upstream_commit": "e188f197be84440230320dd5988e5acf8bc25803",
