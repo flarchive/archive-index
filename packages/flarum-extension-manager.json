@@ -6,6 +6,17 @@
     "archive_notice": "Maintained by official / recognized organizations (Flarum Foundation / Friends of Flarum). Code archiving omitted due to active upstream maintenance.",
     "versions": [
         {
+            "version": "v2.1.3.1",
+            "tag": "v2.1.3.1",
+            "upstream_commit": "8bd71ea6fa4ce3cc4c14f32cc55db3244c5fff67",
+            "released": "2027-01-02T14:35:34+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.0",
+            "browse_url": "https://github.com/flarum/extension-manager/tree/v2.1.3.1"
+        },
+        {
             "version": "v2.1.3",
             "tag": "v2.1.3",
             "upstream_commit": "154ac0c86b4809a7d45159ab90af40c2befdd04a",
