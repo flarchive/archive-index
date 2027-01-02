@@ -122,6 +122,18 @@
             "flarum": "^2.1",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "2.1.3",
+            "tag": "archive/v2.1.3",
+            "upstream_commit": "36feaa302943ac5564dbc2ed21af7b75cd50ac73",
+            "archive_commit": "d6ba872c5e4398f24346828ec28abeac2cdbd05b",
+            "released": "2027-01-02T07:53:34+00:00",
+            "archived": "2027-01-02",
+            "license": "MIT",
+            "flarum": "^2.1",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "huseyinfiliz-notificationhub",

@@ -50,6 +50,18 @@
             "flarum": "^2.1",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "2.1.3",
+            "tag": "archive/v2.1.3",
+            "upstream_commit": "34f0a4ce2eecb099cf767d4e4d77805f667d4b01",
+            "archive_commit": "8ee534be92771217f8c044fb4e67f8258643b948",
+            "released": "2027-01-02T08:09:30+00:00",
+            "archived": "2027-01-02",
+            "license": "MIT",
+            "flarum": "^2.1",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "huseyinfiliz-pickem",

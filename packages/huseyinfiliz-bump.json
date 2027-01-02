@@ -98,6 +98,18 @@
             "flarum": "^2.1",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "2.1.3",
+            "tag": "archive/v2.1.3",
+            "upstream_commit": "0b26ca2edfce012e4da2be02a427d839b13bd231",
+            "archive_commit": "b55ef62b066090fe5b17698faccf995742ca1a35",
+            "released": "2027-01-02T08:08:54+00:00",
+            "archived": "2027-01-02",
+            "license": "MIT",
+            "flarum": "^2.1",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "huseyinfiliz-bump",

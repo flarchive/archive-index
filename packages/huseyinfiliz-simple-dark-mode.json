@@ -14,6 +14,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "2.1.3",
+            "tag": "archive/v2.1.3",
+            "upstream_commit": "4bb91c09bab379259b21c86cc0bea1842d0a5241",
+            "archive_commit": "cb3677416c9515e728e98f8fb081c33faac30629",
+            "released": "2027-01-02T08:37:11+00:00",
+            "archived": "2027-01-02",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "huseyinfiliz-simple-dark-mode",

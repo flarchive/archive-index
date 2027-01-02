@@ -98,6 +98,18 @@
             "flarum": "^2.1",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "2.1.3",
+            "tag": "archive/v2.1.3",
+            "upstream_commit": "9d4b3a186cc0168f72851c608d56778b19630598",
+            "archive_commit": "ade153dab14c2afb7ee7a512308ef7ac032e5ea0",
+            "released": "2027-01-02T08:09:30+00:00",
+            "archived": "2027-01-02",
+            "license": "MIT",
+            "flarum": "^2.1",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "huseyinfiliz-custom-profile-page",

@@ -74,6 +74,18 @@
             "flarum": "^2.1",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "2.1.3",
+            "tag": "archive/v2.1.3",
+            "upstream_commit": "405251ce846df3e07ecae08a886b114733ebecf2",
+            "archive_commit": "9a72e4720ff45cbfd94cc2acecc0b612de9941f8",
+            "released": "2027-01-02T08:36:59+00:00",
+            "archived": "2027-01-02",
+            "license": "MIT",
+            "flarum": "^2.1",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "huseyinfiliz-private-profile",
