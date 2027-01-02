@@ -5,7 +5,7 @@
     "archive_repo_url": "https://github.com/flarchive/peopleinside-festive-decorations",
     "is_fork": false,
     "fork_parent": null,
-    "abandoned": null,
+    "abandoned": "1",
     "packagistUrl": "https://packagist.org/packages/peopleinside/festive-decorations",
     "versions": [
         {
