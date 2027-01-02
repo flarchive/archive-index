@@ -1,0 +1,24 @@
+{
+    "package": "launchyay/flarum-launch-check",
+    "upstream": "https://github.com/LaunchYay/flarum-launch-check",
+    "archive_repo": "launchyay-flarum-launch-check",
+    "archive_repo_url": "https://github.com/flarchive/launchyay-flarum-launch-check",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null,
+    "packagistUrl": "https://packagist.org/packages/launchyay/flarum-launch-check",
+    "versions": [
+        {
+            "version": "v1.0.0",
+            "tag": "archive/v1.0.0",
+            "upstream_commit": "f96e74070075a76b8cc0f0021626622e6f68c61e",
+            "archive_commit": "eef5d11b9008699f81af9dab5e0c55e5ebf7d9a9",
+            "released": "2027-01-02T00:35:44+00:00",
+            "archived": "2027-01-02",
+            "license": "MIT",
+            "flarum": "^1.8 || ^2.0",
+            "source": "archived",
+            "status": "ok"
+        }
+    ]
+}
