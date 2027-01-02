@@ -158,6 +158,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "v1.1.2",
+            "tag": "archive/v1.1.2",
+            "upstream_commit": "4258f24a07c461198f5384257102f1cf8e20c7e6",
+            "archive_commit": "8c7f89d728acb5719f6637db1cfe234ce92f9978",
+            "released": "2027-01-02T03:24:01+00:00",
+            "archived": "2027-01-02",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ernestdefoe-tributary",
