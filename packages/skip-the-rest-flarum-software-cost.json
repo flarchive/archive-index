@@ -1,0 +1,24 @@
+{
+    "package": "skip-the-rest/flarum-software-cost",
+    "upstream": "https://github.com/LaunchYay/flarum-software-cost",
+    "archive_repo": "launchyay-flarum-software-cost",
+    "archive_repo_url": "https://github.com/flarchive/launchyay-flarum-software-cost",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null,
+    "packagistUrl": "https://packagist.org/packages/skip-the-rest/flarum-software-cost",
+    "versions": [
+        {
+            "version": "v1.0.0",
+            "tag": "archive/v1.0.0",
+            "upstream_commit": "a17ebb4d1e0b53d79c7090a20ba4ddbd0a6b736f",
+            "archive_commit": "86923a1a7efe61b47e6b886c582609f759855033",
+            "released": "2027-01-02T00:42:28+00:00",
+            "archived": "2027-01-02",
+            "license": "MIT",
+            "flarum": "^1.8 || ^2.0",
+            "source": "archived",
+            "status": "ok"
+        }
+    ]
+}
