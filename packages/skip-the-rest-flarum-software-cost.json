@@ -6,7 +6,6 @@
     "is_fork": false,
     "fork_parent": null,
     "abandoned": null,
-    "packagistUrl": "https://packagist.org/packages/skip-the-rest/flarum-software-cost",
     "versions": [
         {
             "version": "v1.0.0",
@@ -20,5 +19,6 @@
             "source": "archived",
             "status": "ok"
         }
-    ]
+    ],
+    "deleted_on_packagist": true
 }
