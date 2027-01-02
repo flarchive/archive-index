@@ -38,6 +38,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "v0.2.2",
+            "tag": "archive/v0.2.2",
+            "upstream_commit": "05912373bff4eaad1bdf9f4e111afc6b48786b5e",
+            "archive_commit": "a49a69c5ec06628aa7818a267a5ff8399dc1353c",
+            "released": "2026-12-13T07:33:15+00:00",
+            "archived": "2027-01-02",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ernestdefoe-seamless-refresh",
