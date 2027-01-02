@@ -6,6 +6,17 @@
     "archive_notice": "Maintained by official / recognized organizations (Flarum Foundation / Friends of Flarum). Code archiving omitted due to active upstream maintenance.",
     "versions": [
         {
+            "version": "v2.1.3",
+            "tag": "v2.1.3",
+            "upstream_commit": "0245e2838e79bc3e05a18af9ae3f60df6dbce561",
+            "released": "2027-01-02T12:09:05+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.3",
+            "browse_url": "https://github.com/flarum/statistics/tree/v2.1.3"
+        },
+        {
             "version": "v2.1.2",
             "tag": "v2.1.2",
             "upstream_commit": "d8c9e7f6a2650ef6c42cd80dbfef3ac4af54bf22",

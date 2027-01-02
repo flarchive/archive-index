@@ -6,6 +6,17 @@
     "archive_notice": "Maintained by official / recognized organizations (Flarum Foundation / Friends of Flarum). Code archiving omitted due to active upstream maintenance.",
     "versions": [
         {
+            "version": "v2.1.3",
+            "tag": "v2.1.3",
+            "upstream_commit": "f41255d55b109067333a7b530afef344d136687a",
+            "released": "2027-01-02T12:09:05+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.3",
+            "browse_url": "https://github.com/flarum/bbcode/tree/v2.1.3"
+        },
+        {
             "version": "v2.1.2",
             "tag": "v2.1.2",
             "upstream_commit": "24d10a0939883977ba5617ad9b2f3a33fc933eeb",

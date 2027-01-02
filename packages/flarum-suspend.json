@@ -6,6 +6,17 @@
     "archive_notice": "Maintained by official / recognized organizations (Flarum Foundation / Friends of Flarum). Code archiving omitted due to active upstream maintenance.",
     "versions": [
         {
+            "version": "v2.1.3",
+            "tag": "v2.1.3",
+            "upstream_commit": "3c39445b7405b1785c092314aa8a8fe3f67ac383",
+            "released": "2027-01-02T12:09:05+00:00",
+            "license": "MIT",
+            "source": "upstream",
+            "status": "trusted_upstream",
+            "flarum": "^2.1.3",
+            "browse_url": "https://github.com/flarum/suspend/tree/v2.1.3"
+        },
+        {
             "version": "v2.1.2",
             "tag": "v2.1.2",
             "upstream_commit": "fafc023bc02db918fb7addf50d8e63c4e69a4b99",
