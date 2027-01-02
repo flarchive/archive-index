@@ -1,0 +1,24 @@
+{
+    "package": "wszdb/flarum-notification-policy",
+    "upstream": "https://github.com/wszdb/flarum-notification-policy",
+    "archive_repo": "wszdb-flarum-notification-policy",
+    "archive_repo_url": "https://github.com/flarchive/wszdb-flarum-notification-policy",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null,
+    "packagistUrl": "https://packagist.org/packages/wszdb/flarum-notification-policy",
+    "versions": [
+        {
+            "version": "v0.1.0",
+            "tag": "archive/v0.1.0",
+            "upstream_commit": "3479124c89f4c3d5c5ef4685faedf7ccd22b81ad",
+            "archive_commit": "fdb3a385ff0e2f4809c19df06a4d6c6e953991a1",
+            "released": "2027-01-02T13:50:01+00:00",
+            "archived": "2027-01-02",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
+        }
+    ]
+}
