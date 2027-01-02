@@ -1,0 +1,24 @@
+{
+    "package": "wszdb/flarum-money-reward-chunks",
+    "upstream": "https://github.com/wszdb/flarum-money-reward-chunks",
+    "archive_repo": "wszdb-flarum-money-reward-chunks",
+    "archive_repo_url": "https://github.com/flarchive/wszdb-flarum-money-reward-chunks",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null,
+    "packagistUrl": "https://packagist.org/packages/wszdb/flarum-money-reward-chunks",
+    "versions": [
+        {
+            "version": "1.0.0",
+            "tag": "archive/v1.0.0",
+            "upstream_commit": "743a5ec2c6ea5015d4f9fa875fce49af796ff045",
+            "archive_commit": "8660d63e7072de910e6361770bd2d9eb84947167",
+            "released": "2027-01-02T08:19:30+00:00",
+            "archived": "2027-01-02",
+            "license": "MIT",
+            "flarum": "^2.0.0",
+            "source": "archived",
+            "status": "ok"
+        }
+    ]
+}

@@ -1,0 +1,24 @@
+{
+    "package": "wszdb/flarum-see-past-first-post",
+    "upstream": "https://github.com/wszdb/flarum-see-past-first-post",
+    "archive_repo": "wszdb-flarum-see-past-first-post",
+    "archive_repo_url": "https://github.com/flarchive/wszdb-flarum-see-past-first-post",
+    "is_fork": false,
+    "fork_parent": null,
+    "abandoned": null,
+    "packagistUrl": "https://packagist.org/packages/wszdb/flarum-see-past-first-post",
+    "versions": [
+        {
+            "version": "1.0.0",
+            "tag": "archive/v1.0.0",
+            "upstream_commit": "66d9d3e1728677db9060076bdbefcde40cfc22cc",
+            "archive_commit": "a6f2455b2be0eea4019d48882ea58cfc259a99c2",
+            "released": "2027-01-02T08:09:03+00:00",
+            "archived": "2027-01-02",
+            "license": "MIT",
+            "flarum": "^2.0.0",
+            "source": "archived",
+            "status": "ok"
+        }
+    ]
+}
