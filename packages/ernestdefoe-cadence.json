@@ -182,6 +182,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "1.3.4",
+            "tag": "archive/v1.3.4",
+            "upstream_commit": "2c1a2145622d8ba0a93d6508bec7a38827ed7701",
+            "archive_commit": "4f49d1b200978df69b2c600b3bbd06c7c76dc7d6",
+            "released": "2026-12-29T18:51:41+00:00",
+            "archived": "2027-01-02",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ernestdefoe-cadence",

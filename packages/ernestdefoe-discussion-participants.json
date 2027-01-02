@@ -110,6 +110,18 @@
             "flarum": "^2.0",
             "source": "archived",
             "status": "ok"
+        },
+        {
+            "version": "v1.0.9",
+            "tag": "archive/v1.0.9",
+            "upstream_commit": "9ad97bcc63ccee3e869ae0935de183154be64f0d",
+            "archive_commit": "c78705d9f2891fc282526569ed84984fcddc241c",
+            "released": "2027-01-02T03:24:00+00:00",
+            "archived": "2027-01-02",
+            "license": "MIT",
+            "flarum": "^2.0",
+            "source": "archived",
+            "status": "ok"
         }
     ],
     "archive_repo": "ernestdefoe-discussion-participants",
